@@ -1,4 +1,1392 @@
 {
  "version": "1.0.0",
- "terms": []
+ "terms": [
+  {
+   "id": "albero",
+   "term": "Albero",
+   "branch": "teoria-grafi",
+   "definition": "Un albero è un grafo connesso privo di cicli. Per un grafo finito $G$ con $V$ vertici sono equivalenti: $G$ è un albero; $G$ è connesso e ha $V - 1$ lati; $G$ è privo di cicli e ha $V - 1$ lati; due vertici qualsiasi sono collegati da un unico cammino senza vertici ripetuti. Ogni albero finito con almeno due vertici ha almeno due foglie, e ogni grafo connesso contiene un *albero ricoprente*. Per la formula di Cayley gli alberi sull'insieme di vertici $\\{1, \\dots, n\\}$ sono $n^{n-2}$.",
+   "see": [
+    "grafo-connesso",
+    "cammino"
+   ]
+  },
+  {
+   "id": "algoritmo",
+   "term": "Algoritmo",
+   "branch": "matematica-computazionale",
+   "definition": "Procedimento finito e non ambiguo, composto di passi elementari eseguibili meccanicamente, che a partire da un dato in ingresso produce un risultato. Si richiede di solito che termini su ogni ingresso ammesso. La nozione intuitiva è stata formalizzata negli anni Trenta del Novecento con le macchine di Turing, il lambda-calcolo e le funzioni ricorsive, che si sono rivelati equivalenti (tesi di Church–Turing). Esistono problemi che nessun algoritmo risolve, come il problema della fermata. Un esempio classico è l'algoritmo di Euclide per il massimo comun divisore.",
+   "see": [
+    "complessita-computazionale",
+    "massimo-comun-divisore"
+   ]
+  },
+  {
+   "id": "anello",
+   "term": "Anello",
+   "branch": "algebra-astratta",
+   "definition": "Insieme $A$ con due operazioni, somma e prodotto, tali che $(A,+)$ sia un gruppo abeliano, il prodotto sia associativo e valgano le proprietà distributive. L'anello è commutativo se $ab=ba$ per ogni $a,b$, ed è unitario se possiede un elemento neutro $1$ per il prodotto. Esempi: $\\Z$, $\\mathbb K[x]$, $\\Z/n\\Z$ e, non commutativo, $M_n(\\mathbb K)$. Un dominio d'integrità è un anello commutativo con $1\\neq0$ privo di divisori dello zero.",
+   "see": [
+    "ideale",
+    "campo",
+    "omomorfismo",
+    "gruppo"
+   ]
+  },
+  {
+   "id": "applicazione-lineare",
+   "term": "Applicazione lineare",
+   "branch": "algebra-lineare",
+   "definition": "Funzione $T\\colon V\\to W$ tra spazi vettoriali sullo stesso campo tale che $T(u+v)=T(u)+T(v)$ e $T(av)=aT(v)$ per ogni coppia di vettori $u,v$ e ogni scalare $a$. È determinata dai valori che assume su una base. Tra spazi di dimensione finita, fissate le basi, corrisponde a una matrice $m\\times n$, e la composizione corrisponde al prodotto di matrici. I sottospazi associati sono il nucleo e l'immagine, legati dal teorema del rango.",
+   "see": [
+    "nucleo",
+    "rango",
+    "spazio-vettoriale",
+    "omomorfismo"
+   ]
+  },
+  {
+   "id": "arbitraggio",
+   "term": "Arbitraggio",
+   "branch": "matematica-finanziaria",
+   "definition": "Strategia di investimento a costo iniziale nullo che non può generare perdite e produce un guadagno strettamente positivo con probabilità positiva. In un modello di mercato su uno [[g:spazio-di-probabilita|spazio di probabilità]], detto $V_t$ il valore del portafoglio: $V_0=0$, $V_T\\ge0$ quasi certamente e $\\PP(V_T>0)>0$. L'ipotesi di assenza di arbitraggio è il principio su cui si fonda la valutazione dei derivati: due portafogli con gli stessi flussi futuri devono avere lo stesso prezzo. Il teorema fondamentale della valutazione afferma che, nei modelli a tempo discreto con orizzonte finito, l'assenza di arbitraggio equivale all'esistenza di una [[g:misura-neutrale-al-rischio|misura neutrale al rischio]].",
+   "see": [
+    "misura-neutrale-al-rischio",
+    "valore-attuale",
+    "tasso-di-interesse"
+   ]
+  },
+  {
+   "id": "aritmetica-di-peano",
+   "term": "Aritmetica di Peano",
+   "branch": "logica",
+   "definition": "Teoria del primo ordine $\\mathsf{PA}$ nel linguaggio $\\{0, S, +, \\cdot\\}$, con assiomi che dicono che $S$ è iniettiva e $0$ non è un successore, le definizioni ricorsive $x + 0 = x$, $x + Sy = S(x + y)$, $x \\cdot 0 = 0$, $x \\cdot Sy = x \\cdot y + x$, e lo schema di induzione: per ogni formula $\\varphi(x, \\bar y)$, $\\bigl(\\varphi(0) \\land \\forall x\\, (\\varphi(x) \\to \\varphi(Sx))\\bigr) \\to \\forall x\\, \\varphi(x)$. Il modello standard è $\\N$, ma per compattezza esistono modelli non standard; per il teorema di Gödel $\\mathsf{PA}$ è incompleta. La versione del secondo ordine è invece categorica.",
+   "see": [
+    "teoria-coerente",
+    "struttura-e-modello"
+   ]
+  },
+  {
+   "id": "assioma-della-scelta",
+   "term": "Assioma della scelta",
+   "branch": "teoria-insiemi",
+   "definition": "Per ogni famiglia $\\{A_i\\}_{i \\in I}$ di insiemi non vuoti esiste una funzione di scelta $f$ con $f(i) \\in A_i$ per ogni $i \\in I$. Sugli altri assiomi di ZF è equivalente al lemma di Zorn, al teorema del buon ordinamento e alla confrontabilità di due cardinalità qualsiasi. È indipendente da ZF: Gödel (1938) ne ha dimostrato la coerenza relativa, Cohen (1963) l'indipendenza. Tra le sue conseguenze ci sono l'esistenza di basi in ogni spazio vettoriale, di insiemi non misurabili secondo Lebesgue e il paradosso di Banach–Tarski.",
+   "see": [
+    "ordine-parziale",
+    "cardinalita"
+   ]
+  },
+  {
+   "id": "autovalore",
+   "term": "Autovalore",
+   "branch": "algebra-lineare",
+   "definition": "Sia $T$ un endomorfismo di uno spazio vettoriale $V$ su un campo $\\mathbb K$. Uno scalare $\\lambda\\in\\mathbb K$ è un autovalore di $T$ se esiste $v\\neq0$ con $T(v)=\\lambda v$; un tale $v$ è un autovettore, e $\\ker(T-\\lambda I)$ è l'autospazio relativo a $\\lambda$. In dimensione finita gli autovalori sono le radici in $\\mathbb K$ del polinomio caratteristico. $T$ è diagonalizzabile se e solo se $V$ ha una base formata da autovettori.",
+   "see": [
+    "polinomio-caratteristico",
+    "applicazione-lineare",
+    "nucleo"
+   ]
+  },
+  {
+   "id": "azione-di-gruppo",
+   "term": "Azione di gruppo",
+   "branch": "teoria-gruppi",
+   "definition": "Un'azione di un gruppo $G$ su un insieme $X$ è una mappa $G\\times X\\to X$, $(g,x)\\mapsto g\\cdot x$, con $e\\cdot x=x$ e $g\\cdot(h\\cdot x)=(gh)\\cdot x$; equivalentemente, un omomorfismo da $G$ al gruppo delle permutazioni di $X$. L'orbita di $x$ è $G\\cdot x$, lo stabilizzatore è $G_x=\\{g : g\\cdot x=x\\}$, e per $G$ finito vale la formula orbita–stabilizzatore $|G\\cdot x|=[G:G_x]$. Esempi: la moltiplicazione a sinistra e il coniugio.",
+   "see": [
+    "gruppo",
+    "sottogruppo",
+    "permutazione"
+   ]
+  },
+  {
+   "id": "base",
+   "term": "Base",
+   "branch": "algebra-lineare",
+   "definition": "Famiglia $(v_i)_{i\\in I}$ di vettori di uno spazio vettoriale $V$ che è linearmente indipendente e genera $V$; equivalentemente, ogni vettore di $V$ si scrive in modo unico come combinazione lineare finita dei $v_i$. Due basi hanno sempre la stessa cardinalità, la dimensione di $V$. Ogni insieme linearmente indipendente si completa a una base; in dimensione infinita l'esistenza di una base si dimostra con il lemma di Zorn, equivalente all'assioma della scelta.",
+   "see": [
+    "spazio-vettoriale",
+    "rango",
+    "assioma-della-scelta"
+   ]
+  },
+  {
+   "id": "biforcazione",
+   "term": "Biforcazione",
+   "branch": "sistemi-dinamici",
+   "definition": "Cambiamento qualitativo della dinamica di una famiglia di sistemi $x'=f_\\mu(x)$ o $x_{n+1}=g_\\mu(x_n)$ quando il parametro $\\mu$ attraversa un valore critico $\\mu_0$: nascita o scomparsa di equilibri, cambio della loro stabilità, comparsa di orbite periodiche. Esempi classici sono la biforcazione sella-nodo ($x'=\\mu-x^2$: nessun equilibrio per $\\mu<0$, due per $\\mu>0$), quella a forcone, quella di Hopf, con la nascita di un'orbita periodica, e il raddoppio del periodo nelle mappe, come nella mappa logistica in $r=3$. Nelle biforcazioni locali, al valore critico l'equilibrio coinvolto non è iperbolico.",
+   "see": [
+    "punto-di-equilibrio",
+    "orbita",
+    "caos"
+   ]
+  },
+  {
+   "id": "cammino",
+   "term": "Cammino",
+   "branch": "teoria-grafi",
+   "definition": "Un cammino in un grafo è una successione alternata $v_0, e_1, v_1, \\dots, e_k, v_k$ di vertici e lati in cui ogni $e_i$ ha estremi $v_{i-1}$ e $v_i$; $k$ è la sua lunghezza ed è *chiuso* se $v_0 = v_k$. La terminologia varia tra i testi: spesso si distinguono i cammini senza vertici ripetuti (in inglese *path*), quelli senza lati ripetuti (*trail*) e quelli arbitrari (*walk*). Un *ciclo* è un cammino chiuso di lunghezza almeno 1 senza ripetizioni oltre a $v_0 = v_k$ (almeno 3 nei grafi semplici).",
+   "see": [
+    "grafo-connesso",
+    "grafo"
+   ]
+  },
+  {
+   "id": "campo",
+   "term": "Campo",
+   "branch": "algebra-astratta",
+   "definition": "Anello commutativo con unità $1\\neq0$ in cui ogni elemento non nullo ha un inverso moltiplicativo. Esempi: $\\Q$, $\\R$, $\\C$, $\\F_p=\\Z/p\\Z$ con $p$ primo e, più in generale, i campi finiti $\\F_{p^n}$. Gli unici ideali di un campo sono $0$ e il campo stesso, e la caratteristica è $0$ oppure un numero primo. Se $f\\in\\mathbb K[x]$ è un polinomio irriducibile, $\\mathbb K[x]/(f)$ è un campo che contiene $\\mathbb K$ e una radice di $f$.",
+   "see": [
+    "anello",
+    "ideale",
+    "polinomio-irriducibile",
+    "spazio-vettoriale"
+   ]
+  },
+  {
+   "id": "campo-vettoriale",
+   "term": "Campo vettoriale",
+   "branch": "analisi-3",
+   "definition": "Un campo vettoriale su un aperto $A\\subseteq\\R^n$ è una funzione $F\\colon A\\to\\R^n$, che associa a ogni punto un vettore: un campo di forze, il campo di velocità di un fluido, il gradiente di una funzione. Il campo è conservativo se $F=\\nabla U$ per qualche funzione $U$ (potenziale): in tal caso il lavoro $\\int_\\gamma F\\cdot\\dd s$ dipende solo dagli estremi della curva ed è nullo lungo le curve chiuse. A ogni campo corrisponde la forma differenziale $\\sum_iF_i\\,\\dd x_i$; in $\\R^3$ si definiscono divergenza e rotore.",
+   "see": [
+    "forma-differenziale",
+    "gradiente"
+   ]
+  },
+  {
+   "id": "caos",
+   "term": "Caos (deterministico)",
+   "branch": "sistemi-dinamici",
+   "definition": "Non esiste una definizione universalmente accettata. Una delle più usate, dovuta a Devaney, dice che una mappa continua $g:X\\to X$ su uno spazio metrico è caotica se è topologicamente transitiva, se i suoi punti periodici sono densi e se ha dipendenza sensibile dalle condizioni iniziali: orbite inizialmente vicine quanto si vuole si separano di almeno una quantità fissata. Se $X$ è infinito, le prime due condizioni implicano la terza. Esempi: la duplicazione $\\theta\\mapsto2\\theta\\bmod1$ sulla circonferenza e la mappa logistica con $r=4$. Altri approcci usano esponenti di Lyapunov positivi o l'entropia topologica.",
+   "see": [
+    "orbita",
+    "biforcazione",
+    "punto-di-equilibrio"
+   ]
+  },
+  {
+   "id": "cardinalita",
+   "term": "Cardinalità",
+   "branch": "teoria-insiemi",
+   "definition": "Due insiemi $A$ e $B$ hanno la stessa cardinalità, $|A| = |B|$, se esiste una biiezione $A \\to B$; si scrive $|A| \\le |B|$ se esiste un'iniezione $A \\to B$. Per il teorema di Cantor–Schröder–Bernstein, $|A| \\le |B|$ e $|B| \\le |A|$ implicano $|A| = |B|$. In ZFC ogni insieme è equipotente a un unico numero cardinale (un ordinale iniziale): per esempio $|\\N| = \\aleph_0$ e $|\\R| = 2^{\\aleph_0}$. Per il teorema di Cantor $|X| < |\\mathcal{P}(X)|$ per ogni insieme $X$, quindi non esiste una cardinalità massima.",
+   "see": [
+    "insieme-numerabile",
+    "assioma-della-scelta"
+   ]
+  },
+  {
+   "id": "categoria",
+   "term": "Categoria",
+   "branch": "teoria-categorie",
+   "definition": "Una categoria è formata da oggetti e, per ogni coppia di oggetti $A,B$, da morfismi $f\\colon A\\to B$, con una composizione associativa e un morfismo identità $1_A$ per ogni oggetto, neutro per la composizione. Esempi: insiemi e funzioni, gruppi e omomorfismi, spazi vettoriali e applicazioni lineari, spazi topologici e funzioni continue. Anche un insieme parzialmente ordinato è una categoria, con un morfismo $x\\to y$ se e solo se $x\\le y$, e un gruppo è una categoria con un solo oggetto.",
+   "see": [
+    "funtore",
+    "trasformazione-naturale",
+    "ordine-parziale",
+    "gruppo"
+   ]
+  },
+  {
+   "id": "coefficiente-binomiale",
+   "term": "Coefficiente binomiale",
+   "branch": "matematica-discreta",
+   "definition": "Per interi $0 \\le k \\le n$, il coefficiente binomiale $\\binom{n}{k} = \\frac{n!}{k!\\,(n-k)!}$ è il numero dei sottoinsiemi di $k$ elementi di un insieme di $n$ elementi. Soddisfa la simmetria $\\binom{n}{k} = \\binom{n}{n-k}$ e la relazione di Pascal $\\binom{n}{k} = \\binom{n-1}{k-1} + \\binom{n-1}{k}$, e compare nella formula del binomio $(x + y)^n = \\sum_{k=0}^n \\binom{n}{k} x^k y^{n-k}$. Ponendo $x = -1$, $y = 1$ si ottiene $\\sum_{k=0}^n (-1)^k \\binom{n}{k} = 0$ per $n \\ge 1$, identità alla base del principio di inclusione–esclusione.",
+   "see": [
+    "permutazione",
+    "funzione-generatrice"
+   ]
+  },
+  {
+   "id": "compattezza",
+   "term": "Compattezza",
+   "branch": "topologia",
+   "definition": "Un sottoinsieme $K$ di uno spazio topologico è compatto se ogni ricoprimento di $K$ con aperti ammette un sottoricoprimento finito. L'immagine continua di un compatto è compatta, un chiuso contenuto in un compatto è compatto e, negli spazi di Hausdorff, i compatti sono chiusi. Negli spazi metrici la compattezza equivale alla compattezza per successioni e all'essere completo e totalmente limitato. In $\\R^n$ i compatti sono i chiusi e limitati (teorema di Heine–Borel). Su un compatto non vuoto ogni funzione continua reale ha massimo e minimo.",
+   "see": [
+    "spazio-topologico",
+    "spazio-metrico",
+    "successione-di-cauchy"
+   ]
+  },
+  {
+   "id": "complessita-computazionale",
+   "term": "Complessità computazionale",
+   "branch": "matematica-computazionale",
+   "definition": "Studio delle risorse, tipicamente tempo (numero di operazioni elementari) e spazio (memoria), necessarie per risolvere un problema con un algoritmo, in funzione della dimensione $n$ dell'ingresso. Di solito si considera il caso peggiore e si esprime il costo in notazione O-grande. Per esempio l'algoritmo di Euclide richiede $O(\\log b)$ divisioni e la FFT $O(N \\log N)$ operazioni. La classe P raccoglie i problemi di decisione risolubili in tempo polinomiale, NP quelli le cui soluzioni si verificano in tempo polinomiale; se P = NP è un problema aperto.",
+   "see": [
+    "notazione-o-grande",
+    "algoritmo"
+   ]
+  },
+  {
+   "id": "congruenza",
+   "term": "Congruenza",
+   "branch": "teoria-numeri",
+   "definition": "Dato un intero $n\\ge1$, due interi $a$ e $b$ sono congruenti modulo $n$, e si scrive $a\\equiv b\\pmod n$, se $n$ divide $a-b$. È una relazione di equivalenza compatibile con somma e prodotto, e le sue classi formano l'anello $\\Z/n\\Z$. La congruenza lineare $ax\\equiv b\\pmod n$ è risolubile se e solo se $\\operatorname{mcd}(a,n)$ divide $b$; in particolare la classe di $a$ è invertibile se e solo se $\\operatorname{mcd}(a,n)=1$.",
+   "see": [
+    "numero-primo",
+    "funzione-phi-di-eulero",
+    "massimo-comun-divisore",
+    "ideale"
+   ]
+  },
+  {
+   "id": "conica",
+   "term": "Conica",
+   "branch": "geometria-analitica",
+   "definition": "Luogo degli zeri nel piano di un polinomio di secondo grado $a_{11}x^2+2a_{12}xy+a_{22}y^2+2a_{13}x+2a_{23}y+a_{33}$, con parte quadratica non nulla, considerato a meno di un fattore non nullo. È rappresentata da una matrice simmetrica $A$ di ordine $3$ ed è non degenere se $\\det A\\neq0$. Nel piano euclideo reale le coniche non degeneri sono ellissi (reali o immaginarie), iperboli e parabole, distinte dal segno del determinante della parte quadratica; le degeneri sono coppie di rette, eventualmente complesse coniugate o coincidenti. Le coniche non degeneri con punti reali sono le sezioni piane di un cono circolare.",
+   "see": [
+    "forma-quadratica",
+    "insieme-algebrico",
+    "autovalore"
+   ]
+  },
+  {
+   "id": "connessione",
+   "term": "Connessione",
+   "branch": "topologia",
+   "definition": "Uno spazio topologico $X$ è connesso se non è unione di due aperti non vuoti disgiunti, cioè se gli unici suoi sottoinsiemi insieme aperti e chiusi sono $\\varnothing$ e $X$. È connesso per archi se due punti qualsiasi sono estremi di un cammino continuo; la connessione per archi implica la connessione, ma non viceversa. I connessi di $\\R$ sono gli intervalli, e l'immagine continua di un connesso è connessa: ne segue il teorema dei valori intermedi. Una funzione continua su un connesso a valori in un insieme discreto è costante.",
+   "see": [
+    "spazio-topologico",
+    "omotopia",
+    "continuita"
+   ]
+  },
+  {
+   "id": "conseguenza-logica",
+   "term": "Conseguenza logica",
+   "branch": "logica",
+   "definition": "Un enunciato $\\varphi$ è conseguenza logica di un insieme di enunciati $\\Sigma$, e si scrive $\\Sigma \\models \\varphi$, se ogni modello di $\\Sigma$ soddisfa $\\varphi$. È una nozione semantica, distinta dalla derivabilità $\\Sigma \\vdash \\varphi$ in un calcolo formale. Per la logica del primo ordine le due nozioni coincidono: il teorema di correttezza dà $\\Sigma \\vdash \\varphi \\Rightarrow \\Sigma \\models \\varphi$ e il teorema di completezza di Gödel il viceversa. Ne segue il teorema di compattezza: se $\\Sigma \\models \\varphi$, basta un sottoinsieme finito di $\\Sigma$.",
+   "see": [
+    "formula",
+    "teoria-coerente"
+   ]
+  },
+  {
+   "id": "continuita",
+   "term": "Continuità",
+   "branch": "analisi-1",
+   "definition": "Una funzione $f\\colon A\\to\\R$, con $A\\subseteq\\R$, è continua in $x_0\\in A$ se per ogni $\\varepsilon>0$ esiste $\\delta>0$ tale che $|f(x)-f(x_0)|<\\varepsilon$ per ogni $x\\in A$ con $|x-x_0|<\\delta$; se $x_0$ è di accumulazione per $A$, ciò equivale a $\\lim_{x\\to x_0}f(x)=f(x_0)$. La definizione si estende agli spazi metrici e, in termini di aperti, agli spazi topologici: $f$ è continua se la controimmagine di ogni aperto è aperta. Somme, prodotti e composizioni di funzioni continue sono continue; su un intervallo chiuso e limitato valgono i teoremi di Weierstrass e dei valori intermedi.",
+   "see": [
+    "limite",
+    "spazio-metrico",
+    "spazio-topologico",
+    "compattezza"
+   ]
+  },
+  {
+   "id": "contrazione",
+   "term": "Contrazione",
+   "branch": "analisi-funzionale",
+   "definition": "Un'applicazione $T\\colon X\\to X$ di uno spazio metrico in sé è una contrazione se esiste $q\\in[0,1)$ tale che $d(Tx,Ty)\\le q\\,d(x,y)$ per ogni $x,y\\in X$: è lipschitziana con costante minore di $1$, quindi uniformemente continua. Per il teorema di Banach–Caccioppoli, se $X$ è completo e non vuoto, $T$ ha un unico punto fisso, limite delle iterate $x_{n+1}=Tx_n$ da qualunque punto iniziale. La sola condizione $d(Tx,Ty)<d(x,y)$ per $x\\ne y$ è più debole e non basta. Esempio: $T(x)=x/2+1$ su $\\R$, con $q=1/2$ e punto fisso $2$.",
+   "see": [
+    "spazio-metrico",
+    "funzione-lipschitziana",
+    "spazio-di-banach",
+    "successione-di-cauchy"
+   ]
+  },
+  {
+   "id": "convenzione-di-einstein",
+   "term": "Convenzione di Einstein",
+   "branch": "calcolo-tensoriale",
+   "definition": "Convenzione di scrittura secondo cui un indice che compare due volte in un monomio, una volta in alto e una in basso, si intende sommato su tutti i suoi valori, da 1 a $n$. Per esempio $v=v^ie_i$ significa $\\sum_{i=1}^nv^ie_i$, e il prodotto di matrici si scrive $(AB)^i{}_j=A^i{}_kB^k{}_j$. Gli indici non sommati, detti liberi, devono comparire alla stessa altezza in entrambi i membri di un'uguaglianza, e nessun indice può comparire più di due volte nello stesso termine.",
+   "see": [
+    "tensore",
+    "delta-di-kronecker"
+   ]
+  },
+  {
+   "id": "convergenza-in-distribuzione",
+   "term": "Convergenza in distribuzione",
+   "branch": "probabilita",
+   "definition": "Una successione di [[g:variabile-aleatoria|variabili aleatorie]] reali $X_n$ converge in distribuzione (o in legge) a $X$ se le funzioni di ripartizione soddisfano $F_{X_n}(x)\\to F_X(x)$ in ogni punto $x$ in cui $F_X$ è continua; equivalentemente, se $\\E[g(X_n)]\\to\\E[g(X)]$ per ogni funzione $g\\colon\\R\\to\\R$ continua e limitata. Le variabili possono essere definite su spazi diversi: conta solo la loro legge. È implicata dalla convergenza in probabilità, ma non la implica, salvo quando il limite è una costante. Per il teorema di continuità di Lévy equivale alla convergenza puntuale delle funzioni caratteristiche. L'esempio fondamentale è il teorema del limite centrale.",
+   "see": [
+    "variabile-aleatoria",
+    "valore-atteso",
+    "spazio-di-probabilita"
+   ]
+  },
+  {
+   "id": "convergenza-uniforme",
+   "term": "Convergenza uniforme",
+   "branch": "analisi-3",
+   "definition": "Una successione di funzioni $f_n\\colon E\\to\\R$ converge uniformemente a $f$ su $E$ se\n\n$$\\sup_{x\\in E}|f_n(x)-f(x)|\\longrightarrow0.$$\n\nÈ più forte della convergenza puntuale: $x^n$ tende a $0$ in ogni punto di $[0,1)$ ma non uniformemente. Il limite uniforme di funzioni continue è continuo, e su un intervallo limitato limite e integrale di Riemann si possono scambiare. Per le serie è utile il criterio di Weierstrass: se $|u_k(x)|\\le M_k$ per ogni $x$ e $\\sum M_k<\\infty$, la serie $\\sum u_k$ converge uniformemente e assolutamente.",
+   "see": [
+    "limite",
+    "continuita",
+    "serie-di-fourier",
+    "spazio-di-banach"
+   ]
+  },
+  {
+   "id": "curvatura",
+   "term": "Curvatura (di una curva)",
+   "branch": "geometria-differenziale",
+   "definition": "Per una curva regolare $\\alpha$ di classe $C^2$ parametrizzata per lunghezza d'arco, la curvatura è $\\kappa(s)=\\lVert\\alpha''(s)\\rVert$, la velocità con cui ruota il versore tangente; per un parametro qualsiasi, in $\\R^3$, vale $\\kappa=\\lVert\\alpha'\\times\\alpha''\\rVert/\\lVert\\alpha'\\rVert^3$. Una retta ha curvatura nulla, una circonferenza di raggio $R$ curvatura $1/R$; in generale, se $\\kappa>0$, il numero $1/\\kappa$ è il raggio del cerchio osculatore. Per le curve piane si usa anche una curvatura con segno. Per le superfici si definiscono le curvature principali, la curvatura gaussiana e la curvatura media.",
+   "see": [
+    "torsione",
+    "curvatura-gaussiana"
+   ]
+  },
+  {
+   "id": "curvatura-gaussiana",
+   "term": "Curvatura gaussiana",
+   "branch": "geometria-differenziale",
+   "definition": "Per una superficie regolare, orientata localmente da un versore normale $\\nu$, la curvatura gaussiana in $p$ è il determinante del differenziale della mappa di Gauss in $p$, cioè il prodotto $k_1k_2$ delle curvature principali; in coordinate locali $K=(LN-M^2)/(EG-F^2)$, dove $E,F,G$ e $L,M,N$ sono i coefficienti della prima e della seconda forma fondamentale. Non dipende dall'orientazione scelta. Vale $1/R^2$ sulla sfera di raggio $R$ e $0$ su piano e cilindro. Per il Theorema Egregium di Gauss dipende solo dalla prima forma fondamentale ed è quindi invariante per isometrie locali.",
+   "see": [
+    "superficie-regolare",
+    "prima-forma-fondamentale",
+    "curvatura"
+   ]
+  },
+  {
+   "id": "delta-di-kronecker",
+   "term": "Delta di Kronecker",
+   "branch": "calcolo-tensoriale",
+   "definition": "Il simbolo $\\delta^i_j$ vale $1$ se $i=j$ e $0$ altrimenti. Sono le componenti dell'endomorfismo identità, visto come tensore di tipo $(1,1)$, e hanno lo stesso valore in ogni base. Compare nella definizione della base duale, $e^i(e_j)=\\delta^i_j$, e nella relazione tra la metrica e la sua inversa, $g^{ik}g_{kj}=\\delta^i_j$; inoltre $\\delta^i_i=n$. Il simbolo $\\delta_{ij}$ con due indici bassi rappresenta invece il prodotto scalare euclideo in una base ortonormale, e le sue componenti non sono invarianti per cambiamenti di base arbitrari.",
+   "see": [
+    "tensore",
+    "convenzione-di-einstein",
+    "tensore-metrico"
+   ]
+  },
+  {
+   "id": "derivata",
+   "term": "Derivata",
+   "branch": "analisi-1",
+   "definition": "Sia $f$ definita in un intorno di $x_0\\in\\R$. La derivata di $f$ in $x_0$ è il limite, se esiste finito,\n\n$$f'(x_0)=\\lim_{h\\to0}\\frac{f(x_0+h)-f(x_0)}{h}.$$\n\nGeometricamente è il coefficiente angolare della retta tangente al grafico nel punto $(x_0,f(x_0))$; in fisica è un tasso di variazione istantaneo, come la velocità. Una funzione derivabile in un punto è continua in quel punto, ma non viceversa: $|x|$ è continua e non derivabile in $0$.",
+   "see": [
+    "limite",
+    "continuita",
+    "differenziabilita"
+   ]
+  },
+  {
+   "id": "differenziabilita",
+   "term": "Differenziabilità",
+   "branch": "analisi-2",
+   "definition": "Siano $A\\subseteq\\R^n$ aperto e $f\\colon A\\to\\R^m$. La funzione è differenziabile in $x_0\\in A$ se esiste un'applicazione lineare $L\\colon\\R^n\\to\\R^m$ tale che\n\n$$f(x_0+h)=f(x_0)+L(h)+o(\\lVert h\\rVert)\\qquad(h\\to0).$$\n\nL'applicazione $L=\\dd f(x_0)$ è il differenziale; la sua matrice è la matrice jacobiana delle derivate parziali (per $m=1$, il gradiente). La differenziabilità implica la continuità e l'esistenza di tutte le derivate direzionali; una condizione sufficiente è la continuità delle derivate parziali (teorema del differenziale totale).",
+   "see": [
+    "gradiente",
+    "derivata",
+    "applicazione-lineare",
+    "matrice-hessiana"
+   ]
+  },
+  {
+   "id": "equazione-caratteristica",
+   "term": "Equazione caratteristica",
+   "branch": "equazioni-differenziali",
+   "definition": "Per l'equazione differenziale lineare omogenea a coefficienti costanti $y^{(n)}+a_{n-1}y^{(n-1)}+\\dots+a_0y=0$, l'equazione caratteristica è $p(\\lambda)=\\lambda^n+a_{n-1}\\lambda^{n-1}+\\dots+a_0=0$, che si ottiene sostituendo $y=e^{\\lambda t}$. Ogni radice $\\lambda$ di molteplicità $m$ fornisce le soluzioni $e^{\\lambda t},te^{\\lambda t},\\dots,t^{m-1}e^{\\lambda t}$, e l'insieme di tutte queste funzioni è una base dello spazio delle soluzioni. Per il sistema equivalente $Y'=AY$, con $A$ matrice compagna, $p$ è il [[g:polinomio-caratteristico|polinomio caratteristico]] di $A$ e le sue radici sono gli [[g:autovalore|autovalori]] di $A$. Lo stesso nome si usa per le ricorrenze lineari a coefficienti costanti.",
+   "see": [
+    "polinomio-caratteristico",
+    "autovalore",
+    "relazione-di-ricorrenza"
+   ]
+  },
+  {
+   "id": "errore-di-arrotondamento",
+   "term": "Errore di arrotondamento",
+   "branch": "analisi-numerica",
+   "definition": "Errore introdotto rappresentando un numero reale con un numero finito di cifre. In un sistema in virgola mobile in base $\\beta$ con $t$ cifre di mantissa e arrotondamento al più vicino, ogni $x$ reale nell'intervallo rappresentabile è sostituito da $\\mathrm{fl}(x)=x(1+\\varepsilon)$ con $|\\varepsilon|\\le u=\\frac12\\beta^{1-t}$, la precisione di macchina (o unità di arrotondamento); per la doppia precisione IEEE, con $\\beta=2$ e $t=53$, si ha $u=2^{-53}\\approx1{,}1\\cdot10^{-16}$. Anche le operazioni aritmetiche introducono errori relativi dello stesso ordine. Gli errori si propagano e possono essere amplificati dal [[g:numero-di-condizionamento|condizionamento]] del problema o da algoritmi instabili, per esempio per cancellazione nella sottrazione di numeri vicini.",
+   "see": [
+    "numero-di-condizionamento",
+    "ordine-di-convergenza",
+    "norma-matriciale"
+   ]
+  },
+  {
+   "id": "estremo-superiore",
+   "term": "Estremo superiore",
+   "branch": "analisi-1",
+   "definition": "Sia $A\\subseteq\\R$ non vuoto e superiormente limitato. Il numero $M$ è l'estremo superiore di $A$, $M=\\sup A$, se è il minimo dei maggioranti: (i) $a\\le M$ per ogni $a\\in A$; (ii) per ogni $\\varepsilon>0$ esiste $a\\in A$ con $a>M-\\varepsilon$. L'assioma di completezza afferma che ogni tale insieme ha estremo superiore in $\\R$; in $\\Q$ ciò è falso, come mostra $\\{q\\in\\Q:\\ q^2<2\\}$. Se $A$ ha massimo, questo coincide con $\\sup A$; se $A$ non è limitato superiormente si pone $\\sup A=+\\infty$. In modo simmetrico si definisce l'estremo inferiore.",
+   "see": [
+    "limite",
+    "successione-di-cauchy"
+   ]
+  },
+  {
+   "id": "forma-differenziale",
+   "term": "Forma differenziale",
+   "branch": "analisi-3",
+   "definition": "Una forma differenziale lineare su un aperto $A\\subseteq\\R^n$ è un'espressione $\\omega=\\sum_{i=1}^na_i(x)\\,\\dd x_i$ con coefficienti $a_i$ continui: in ogni punto assegna un funzionale lineare su $\\R^n$. Il suo integrale lungo una curva $\\gamma$ di classe $C^1$ a tratti è $\\int_a^b\\sum_ia_i(\\gamma(t))\\,\\gamma_i'(t)\\,\\dd t$. La forma è esatta se $\\omega=\\dd U$, chiusa se i coefficienti sono $C^1$ e $\\partial_ja_i=\\partial_ia_j$. Ogni forma esatta è chiusa; il viceversa vale sugli aperti semplicemente connessi, ma non in generale: $\\frac{-y\\,\\dd x+x\\,\\dd y}{x^2+y^2}$ è chiusa e non esatta in $\\R^2\\setminus\\{0\\}$.",
+   "see": [
+    "campo-vettoriale",
+    "omotopia",
+    "gruppo-fondamentale"
+   ]
+  },
+  {
+   "id": "forma-quadratica",
+   "term": "Forma quadratica",
+   "branch": "geometria-analitica",
+   "definition": "Su uno spazio vettoriale reale $V$ di dimensione finita, funzione $Q(v)=B(v,v)$ con $B$ forma bilineare simmetrica; in coordinate $Q(x)=x^TAx$ con $A$ matrice simmetrica. Per il teorema spettrale esiste una base ortonormale in cui $Q=\\lambda_1y_1^2+\\dots+\\lambda_ny_n^2$, dove i $\\lambda_i$ sono gli autovalori di $A$. La forma è definita positiva se tutti i $\\lambda_i$ sono positivi, indefinita se ce ne sono di entrambi i segni. Per la legge d'inerzia di Sylvester il numero di coefficienti positivi, negativi e nulli non dipende dalla base diagonalizzante scelta.",
+   "see": [
+    "autovalore",
+    "matrice-hessiana",
+    "conica",
+    "prodotto-scalare"
+   ]
+  },
+  {
+   "id": "formula",
+   "term": "Formula (del primo ordine)",
+   "branch": "logica",
+   "definition": "Dato un linguaggio $L$ (simboli di costante, funzione e relazione), i *termini* si costruiscono da variabili e costanti applicando i simboli di funzione; le *formule atomiche* sono $t_1 = t_2$ e $R(t_1, \\dots, t_n)$; le formule si ottengono dalle atomiche con i connettivi $\\neg, \\land, \\lor, \\to$ e i quantificatori $\\forall x, \\exists x$, dove $x$ varia sugli elementi del dominio. Una variabile è *libera* se non è nel raggio d'azione di un quantificatore che la lega; un *enunciato* è una formula senza variabili libere.",
+   "see": [
+    "struttura-e-modello",
+    "conseguenza-logica"
+   ]
+  },
+  {
+   "id": "funtore",
+   "term": "Funtore",
+   "branch": "teoria-categorie",
+   "definition": "Un funtore $F\\colon\\mathcal C\\to\\mathcal D$ tra categorie associa a ogni oggetto $A$ di $\\mathcal C$ un oggetto $F(A)$ di $\\mathcal D$ e a ogni morfismo $f\\colon A\\to B$ un morfismo $F(f)\\colon F(A)\\to F(B)$, rispettando composizioni e identità. Un funtore controvariante inverte il verso dei morfismi. I funtori mandano isomorfismi in isomorfismi. Esempi: il funtore dimenticante dai gruppi agli insiemi, il duale di uno spazio vettoriale (controvariante), il gruppo fondamentale di uno spazio puntato.",
+   "see": [
+    "categoria",
+    "trasformazione-naturale",
+    "funtore-rappresentabile",
+    "gruppo-fondamentale"
+   ]
+  },
+  {
+   "id": "funtore-rappresentabile",
+   "term": "Funtore rappresentabile",
+   "branch": "teoria-categorie",
+   "definition": "Un funtore $F\\colon\\mathcal C\\to\\mathbf{Set}$, con $\\mathcal C$ localmente piccola, è rappresentabile se è naturalmente isomorfo a $\\operatorname{Hom}(A,-)$ per qualche oggetto $A$; analogamente un funtore controvariante è rappresentabile se è isomorfo a $\\operatorname{Hom}(-,A)$. Per il lemma di Yoneda l'oggetto $A$ è unico a meno di isomorfismo, e l'isomorfismo è determinato da un elemento universale di $F(A)$. Esempi: il funtore dimenticante dai gruppi agli insiemi è rappresentato da $\\Z$; il funtore controvariante delle parti di un insieme da $\\{0,1\\}$.",
+   "see": [
+    "funtore",
+    "categoria",
+    "trasformazione-naturale"
+   ]
+  },
+  {
+   "id": "funzione-di-lyapunov",
+   "term": "Funzione di Lyapunov",
+   "branch": "sistemi-dinamici",
+   "definition": "Per un equilibrio $x^*$ di $x'=f(x)$, una funzione $V$ di classe $C^1$ definita in un intorno di $x^*$, con $V(x^*)=0$, $V>0$ altrove, e derivata lungo le soluzioni $\\dot V=\\nabla V\\cdot f\\le0$. Per il teorema di Lyapunov la sua esistenza implica la stabilità di $x^*$, e se $\\dot V<0$ fuori da $x^*$ l'asintotica stabilità. Esempi tipici sono l'energia meccanica e, per sistemi lineari asintoticamente stabili, le forme quadratiche $x^TPx$ con $P$ definita positiva. Il metodo non richiede di conoscere le soluzioni.",
+   "see": [
+    "punto-di-equilibrio",
+    "gradiente",
+    "forma-quadratica"
+   ]
+  },
+  {
+   "id": "funzione-generatrice",
+   "term": "Funzione generatrice",
+   "branch": "matematica-discreta",
+   "definition": "La funzione generatrice ordinaria di una successione $(a_n)_{n \\ge 0}$ è la serie formale $A(x) = \\sum_{n \\ge 0} a_n x^n$; quella esponenziale è $\\sum_{n \\ge 0} a_n x^n/n!$. Al prodotto di funzioni generatrici ordinarie corrisponde la convoluzione delle successioni, $c_n = \\sum_{k=0}^n a_k b_{n-k}$. Le serie si possono trattare formalmente, senza questioni di convergenza. Esempi: $\\frac{1}{1-x}$ genera la successione costante 1, $\\frac{x}{1 - x - x^2}$ genera i numeri di Fibonacci con $F_0 = 0$, $F_1 = 1$, e $\\frac{e^{-x}}{1-x}$ è la funzione generatrice esponenziale delle dismutazioni.",
+   "see": [
+    "relazione-di-ricorrenza",
+    "coefficiente-binomiale"
+   ]
+  },
+  {
+   "id": "funzione-lipschitziana",
+   "term": "Funzione lipschitziana",
+   "branch": "equazioni-differenziali",
+   "definition": "Una funzione $f\\colon A\\to Y$ fra [[g:spazio-metrico|spazi metrici]] è lipschitziana se esiste $L\\ge0$ tale che $d(f(x),f(x'))\\le L\\,d(x,x')$ per ogni $x,x'\\in A$; il minimo di tali $L$ è la costante di Lipschitz. Le funzioni lipschitziane sono uniformemente continue, e con $L<1$ si ha una [[g:contrazione|contrazione]]. Una funzione di classe $C^1$ su un aperto convesso di $\\R^n$, con differenziale limitato, è lipschitziana con $L=\\sup\\lVert Df\\rVert$, per il teorema del valor medio. Per le equazioni differenziali conta la lipschitzianità locale in $y$, uniforme in $t$: per esempio $\\sqrt{|y|}$ è continua ma non lipschitziana vicino a $0$, mentre $y^2$ è localmente ma non globalmente lipschitziana su $\\R$.",
+   "see": [
+    "contrazione",
+    "spazio-metrico",
+    "problema-di-cauchy"
+   ]
+  },
+  {
+   "id": "funzione-misurabile",
+   "term": "Funzione misurabile",
+   "branch": "teoria-misura",
+   "definition": "Siano $(X,\\mathcal A)$ e $(Y,\\mathcal B)$ spazi misurabili. Una funzione $f\\colon X\\to Y$ è misurabile se $f^{-1}(B)\\in\\mathcal A$ per ogni $B\\in\\mathcal B$. Per funzioni a valori reali, con la σ-algebra di Borel, basta che $\\{x:\\ f(x)>a\\}\\in\\mathcal A$ per ogni $a\\in\\R$. Le funzioni misurabili sono chiuse rispetto a somme, prodotti, composizione con funzioni continue, estremi superiore e inferiore, limiti superiore e inferiore e limiti puntuali di successioni. Le funzioni continue sono misurabili rispetto alla σ-algebra di Borel. In probabilità le funzioni misurabili sono le variabili aleatorie.",
+   "see": [
+    "sigma-algebra",
+    "misura",
+    "integrale-di-lebesgue",
+    "variabile-aleatoria"
+   ]
+  },
+  {
+   "id": "funzione-olomorfa",
+   "term": "Funzione olomorfa",
+   "branch": "analisi-complessa",
+   "definition": "Sia $\\Omega\\subseteq\\C$ aperto. Una funzione $f\\colon\\Omega\\to\\C$ è olomorfa se in ogni punto $z_0\\in\\Omega$ esiste finito il limite $f'(z_0)=\\lim_{h\\to0}\\frac{f(z_0+h)-f(z_0)}{h}$, con $h\\in\\C$; equivalentemente, se è differenziabile in senso reale e soddisfa le equazioni di Cauchy–Riemann. Le funzioni olomorfe sono analitiche (localmente somme di serie di potenze) e quindi infinitamente derivabili; soddisfano il teorema e la formula integrale di Cauchy, il principio d'identità e il principio del massimo modulo. Le funzioni olomorfe su tutto $\\C$ si dicono intere.",
+   "see": [
+    "singolarita-isolata",
+    "residuo",
+    "serie-di-laurent",
+    "differenziabilita"
+   ]
+  },
+  {
+   "id": "funzione-phi-di-eulero",
+   "term": "Funzione phi di Eulero",
+   "branch": "teoria-numeri",
+   "definition": "Per $n\\ge1$, $\\varphi(n)$ è il numero degli interi $k$ con $1\\le k\\le n$ e $\\operatorname{mcd}(k,n)=1$, cioè l'ordine del gruppo $(\\Z/n\\Z)^\\times$. Si ha $\\varphi(p^k)=p^k-p^{k-1}$ per $p$ primo e $\\varphi(mn)=\\varphi(m)\\varphi(n)$ se $\\operatorname{mcd}(m,n)=1$; quindi $\\varphi(n)=n\\prod_{p\\mid n}(1-1/p)$. Vale inoltre $\\sum_{d\\mid n}\\varphi(d)=n$. Esempi: $\\varphi(12)=4$ e $\\varphi(561)=2\\cdot10\\cdot16=320$. È l'esponente che compare nel teorema di Eulero: $a^{\\varphi(n)}\\equiv1\\pmod n$ per ogni intero $a$ coprimo con $n$.",
+   "see": [
+    "congruenza",
+    "numero-primo",
+    "ordine-di-un-gruppo"
+   ]
+  },
+  {
+   "id": "gradiente",
+   "term": "Gradiente",
+   "branch": "analisi-2",
+   "definition": "Se $f\\colon A\\subseteq\\R^n\\to\\R$ ammette derivate parziali in $x_0$, il gradiente è il vettore $\\nabla f(x_0)=\\big(\\partial_1f(x_0),\\dots,\\partial_nf(x_0)\\big)$. Se $f$ è differenziabile in $x_0$, si ha $\\dd f(x_0)(h)=\\nabla f(x_0)\\cdot h$ e la derivata lungo un versore $v$ vale $\\nabla f(x_0)\\cdot v$. Ne segue che, se $\\nabla f(x_0)\\ne0$, il gradiente indica la direzione di massima crescita di $f$, la sua norma è la massima pendenza ed è ortogonale all'insieme di livello passante per $x_0$. Nei punti di estremo locale interni il gradiente si annulla.",
+   "see": [
+    "differenziabilita",
+    "punto-critico",
+    "campo-vettoriale"
+   ]
+  },
+  {
+   "id": "grado-di-un-vertice",
+   "term": "Grado di un vertice",
+   "branch": "teoria-grafi",
+   "definition": "Il grado $\\deg(v)$ di un vertice $v$ di un (multi)grafo è il numero di lati incidenti a $v$, dove un cappio conta due volte. Vale il lemma delle strette di mano $\\sum_{v \\in V} \\deg(v) = 2|E|$, perché ogni lato ha due estremità; in particolare il numero di vertici di grado dispari è pari. Un vertice di grado 0 è *isolato*, uno di grado 1 è una *foglia*. Nei grafi orientati si distinguono grado entrante e grado uscente, la cui somma su tutti i vertici vale in entrambi i casi $|E|$.",
+   "see": [
+    "grafo",
+    "cammino"
+   ]
+  },
+  {
+   "id": "grafo",
+   "term": "Grafo",
+   "branch": "teoria-grafi",
+   "definition": "Un grafo (semplice) è una coppia $G = (V, E)$ dove $V$ è un insieme di vertici ed $E$ è un insieme di sottoinsiemi di $V$ con due elementi, detti lati; due vertici sono *adiacenti* se formano un lato. In un *multigrafo* sono ammessi lati multipli tra gli stessi vertici e cappi; in un *grafo orientato* i lati sono coppie ordinate. Salvo avviso contrario i grafi sono finiti. Esempi fondamentali sono il grafo completo $K_n$, in cui ogni coppia di vertici è un lato, e il grafo bipartito completo $K_{m,n}$.",
+   "see": [
+    "grado-di-un-vertice",
+    "cammino",
+    "grafo-connesso"
+   ]
+  },
+  {
+   "id": "grafo-connesso",
+   "term": "Grafo connesso",
+   "branch": "teoria-grafi",
+   "definition": "Un grafo è connesso se due vertici qualsiasi sono estremi di un cammino. La relazione «essere collegati da un cammino» è di equivalenza, e le sue classi, con i lati tra i loro vertici, sono le *componenti connesse*. Un grafo connesso con $V$ vertici ha almeno $V - 1$ lati, con uguaglianza se e solo se è un albero. Un lato la cui rimozione aumenta il numero di componenti si dice *ponte*; un lato è un ponte se e solo se non appartiene ad alcun ciclo.",
+   "see": [
+    "cammino",
+    "albero"
+   ]
+  },
+  {
+   "id": "grafo-planare",
+   "term": "Grafo planare",
+   "branch": "teoria-grafi",
+   "definition": "Un grafo è planare se si può disegnare nel piano rappresentando i vertici con punti distinti e i lati con archi semplici che si incontrano solo negli estremi comuni. Le componenti connesse del complementare del disegno sono le *facce*. Per un grafo planare connesso vale la formula di Eulero $V - E + F = 2$; ne segue che un grafo planare semplice con $V \\ge 3$ ha al più $3V - 6$ lati. $K_5$ e $K_{3,3}$ non sono planari, e per il teorema di Kuratowski un grafo è planare se e solo se non contiene suddivisioni di questi due grafi.",
+   "see": [
+    "grafo",
+    "grafo-connesso"
+   ]
+  },
+  {
+   "id": "gruppo",
+   "term": "Gruppo",
+   "branch": "teoria-gruppi",
+   "definition": "Insieme $G$ con un'operazione associativa $(x,y)\\mapsto xy$, dotato di un elemento neutro $e$, con $ex=xe=x$, e in cui ogni elemento $x$ ha un inverso $x^{-1}$, con $xx^{-1}=x^{-1}x=e$. Il gruppo è abeliano se l'operazione è commutativa. Esempi: $(\\Z,+)$, il gruppo simmetrico $S_n$ delle permutazioni di $n$ oggetti, il gruppo $\\mathrm{GL}_n(\\mathbb K)$ delle matrici invertibili, il gruppo $(\\Z/n\\Z)^\\times$ delle classi invertibili modulo $n$.",
+   "see": [
+    "sottogruppo",
+    "ordine-di-un-gruppo",
+    "azione-di-gruppo",
+    "omomorfismo"
+   ]
+  },
+  {
+   "id": "gruppo-fondamentale",
+   "term": "Gruppo fondamentale",
+   "branch": "topologia",
+   "definition": "Dati uno spazio topologico $X$ e un punto $x_0$, il gruppo $\\pi_1(X,x_0)$ è l'insieme delle classi di omotopia, a estremi fissi, dei lacci basati in $x_0$, con l'operazione indotta dalla concatenazione. Se $X$ è connesso per archi, i gruppi relativi a punti base diversi sono isomorfi. Ogni applicazione continua che rispetta i punti base induce un omomorfismo, in modo funtoriale. Esempi: $\\pi_1(\\R^n)$ è banale, $\\pi_1(S^1)\\cong\\Z$, $\\pi_1(S^n)$ è banale per $n\\ge2$, e il toro ha gruppo fondamentale $\\Z^2$. Uno spazio connesso per archi con $\\pi_1$ banale si dice semplicemente connesso.",
+   "see": [
+    "omotopia",
+    "gruppo",
+    "funtore",
+    "spazio-topologico"
+   ]
+  },
+  {
+   "id": "ideale",
+   "term": "Ideale",
+   "branch": "algebra-astratta",
+   "definition": "Un ideale di un anello commutativo $A$ è un sottogruppo additivo $I$ tale che $ax\\in I$ per ogni $a\\in A$ e $x\\in I$; negli anelli non commutativi si distinguono ideali sinistri, destri e bilateri. Gli ideali sono esattamente i nuclei degli omomorfismi e permettono di costruire l'anello quoziente $A/I$. Un ideale proprio è primo se $ab\\in I$ implica $a\\in I$ oppure $b\\in I$, ed è massimale se non è contenuto propriamente in nessun altro ideale proprio.",
+   "see": [
+    "anello",
+    "omomorfismo",
+    "radicale-di-un-ideale",
+    "campo"
+   ]
+  },
+  {
+   "id": "indipendenza",
+   "term": "Indipendenza",
+   "branch": "probabilita",
+   "definition": "Due eventi $A,B$ di uno [[g:spazio-di-probabilita|spazio di probabilità]] sono indipendenti se $\\PP(A\\cap B)=\\PP(A)\\,\\PP(B)$. Una famiglia di eventi è indipendente se la relazione vale per ogni sottofamiglia finita: $\\PP(A_{i_1}\\cap\\dots\\cap A_{i_k})=\\PP(A_{i_1})\\cdots\\PP(A_{i_k})$. Le [[g:variabile-aleatoria|variabili aleatorie]] $X_1,\\dots,X_n$ sono indipendenti se gli eventi $\\{X_1\\in B_1\\},\\dots,\\{X_n\\in B_n\\}$ lo sono per ogni scelta dei boreliani $B_i$; equivalentemente, la legge congiunta è il prodotto delle leggi marginali. L'indipendenza a due a due non implica l'indipendenza: in due lanci di una moneta equilibrata, gli eventi «testa al primo lancio», «testa al secondo lancio» e «i due lanci danno lo stesso risultato» sono a due a due indipendenti, ma non indipendenti.",
+   "see": [
+    "spazio-di-probabilita",
+    "variabile-aleatoria",
+    "varianza"
+   ]
+  },
+  {
+   "id": "informazione-di-fisher",
+   "term": "Informazione di Fisher",
+   "branch": "statistica",
+   "definition": "Per un modello regolare con densità $f(x;\\theta)$, $\\theta\\in\\Theta\\subseteq\\R$, l'informazione di Fisher di una osservazione è\n\n$$I(\\theta)=\\E_\\theta\\Big[\\big(\\partial_\\theta\\log f(X;\\theta)\\big)^2\\Big],$$\n\ncioè la [[g:varianza|varianza]] dello score, che ha media nulla. Se si può derivare due volte sotto il segno di integrale, $I(\\theta)=-\\E_\\theta\\big[\\partial_\\theta^2\\log f(X;\\theta)\\big]$. Per $n$ osservazioni indipendenti l'informazione è $nI(\\theta)$. Misura la sensibilità della legge dei dati al parametro: compare nel limite inferiore di Cramér–Rao e nella varianza asintotica $1/(nI(\\theta))$ degli stimatori di massima [[g:verosimiglianza|verosimiglianza]]. Per esempio, per la legge di Bernoulli di parametro $p$ vale $I(p)=1/(p(1-p))$.",
+   "see": [
+    "verosimiglianza",
+    "stimatore-corretto",
+    "varianza"
+   ]
+  },
+  {
+   "id": "insieme-algebrico",
+   "term": "Insieme algebrico affine",
+   "branch": "geometria-algebrica",
+   "definition": "Sottoinsieme di $\\mathbb{A}^n=k^n$, con $k$ campo, della forma $V(S)=\\{P : f(P)=0 \\text{ per ogni } f\\in S\\}$ con $S\\subseteq k[x_1,\\dots,x_n]$. Per il teorema della base di Hilbert si può sempre prendere $S$ finito. Esempi: i punti, i sottospazi affini, le coniche, l'unione $V(xy)$ dei due assi coordinati. Le unioni finite e le intersezioni arbitrarie di insiemi algebrici sono algebriche: gli insiemi algebrici sono i chiusi della topologia di Zariski. Ogni insieme algebrico è unione finita di insiemi algebrici irriducibili.",
+   "see": [
+    "topologia-di-zariski",
+    "varieta-affine",
+    "ideale"
+   ]
+  },
+  {
+   "id": "insieme-numerabile",
+   "term": "Insieme numerabile",
+   "branch": "teoria-insiemi",
+   "definition": "Un insieme è numerabile se è in biiezione con $\\N$, cioè se i suoi elementi si possono elencare in una successione $a_0, a_1, a_2, \\dots$ senza ripetizioni; è *al più numerabile* se è finito o numerabile. Sono numerabili $\\Z$, $\\Q$, $\\N \\times \\N$ e l'insieme dei numeri algebrici; sottoinsiemi e immagini di insiemi al più numerabili sono al più numerabili. L'unione di una famiglia numerabile di insiemi numerabili è numerabile (in generale serve una forma debole dell'assioma della scelta). $\\R$ e $\\mathcal{P}(\\N)$ non sono numerabili.",
+   "see": [
+    "cardinalita"
+   ]
+  },
+  {
+   "id": "integrale-di-lebesgue",
+   "term": "Integrale di Lebesgue",
+   "branch": "teoria-misura",
+   "definition": "Sia $(X,\\mathcal A,\\mu)$ uno spazio di misura. Per una funzione semplice $s=\\sum_ic_i\\mathbf 1_{E_i}\\ge0$ si pone $\\int s\\,\\dd\\mu=\\sum_ic_i\\,\\mu(E_i)$; per $f\\ge0$ misurabile, $\\int f\\,\\dd\\mu$ è l'estremo superiore degli integrali delle funzioni semplici $0\\le s\\le f$. Una funzione misurabile $f$ è integrabile se $\\int|f|<\\infty$, e allora $\\int f=\\int f^+-\\int f^-$. Su un intervallo limitato ogni funzione integrabile secondo Riemann lo è secondo Lebesgue, con lo stesso integrale; la funzione indicatrice di $\\Q\\cap[0,1]$ è integrabile secondo Lebesgue, con integrale $0$, ma non secondo Riemann. Valgono i teoremi di convergenza monotona e dominata e il lemma di Fatou.",
+   "see": [
+    "misura",
+    "funzione-misurabile",
+    "quasi-ovunque"
+   ]
+  },
+  {
+   "id": "limite",
+   "term": "Limite",
+   "branch": "analisi-1",
+   "definition": "Sia $f\\colon A\\to\\R$ e sia $x_0$ un punto di accumulazione di $A\\subseteq\\R$. Si dice che $\\lim_{x\\to x_0}f(x)=L\\in\\R$ se per ogni $\\varepsilon>0$ esiste $\\delta>0$ tale che $|f(x)-L|<\\varepsilon$ per ogni $x\\in A$ con $0<|x-x_0|<\\delta$. Per una successione, $a_n\\to L$ se per ogni $\\varepsilon>0$ esiste $N$ tale che $|a_n-L|<\\varepsilon$ per ogni $n\\ge N$. I limiti infiniti o all'infinito si definiscono sostituendo gli intorni opportuni. Il limite, se esiste, è unico; il valore $f(x_0)$, se definito, non interviene nella definizione.",
+   "see": [
+    "continuita",
+    "derivata",
+    "successione-di-cauchy"
+   ]
+  },
+  {
+   "id": "massimo-comun-divisore",
+   "term": "Massimo comun divisore",
+   "branch": "matematica-computazionale",
+   "definition": "Per interi $a, b$ non entrambi nulli, $\\gcd(a,b)$ è il più grande intero positivo che divide sia $a$ sia $b$. È caratterizzato come il generatore positivo dell'ideale $a\\Z + b\\Z$: in particolare vale l'identità di Bézout $\\gcd(a,b) = sa + tb$ con $s, t \\in \\Z$, e ogni divisore comune di $a$ e $b$ divide $\\gcd(a,b)$. Si calcola con l'algoritmo di Euclide in $O(\\log \\min(|a|,|b|))$ divisioni. Gli interi $a$ e $b$ sono *coprimi* se $\\gcd(a,b) = 1$; per $a, b > 0$ si ha $\\gcd(a,b) \\cdot \\operatorname{mcm}(a,b) = ab$.",
+   "see": [
+    "algoritmo",
+    "congruenza",
+    "ideale"
+   ]
+  },
+  {
+   "id": "matrice-hessiana",
+   "term": "Matrice hessiana",
+   "branch": "analisi-2",
+   "definition": "Sia $f\\in C^2(A)$ con $A\\subseteq\\R^n$ aperto. La matrice hessiana di $f$ in $x$ è la matrice $n\\times n$ delle derivate seconde, $H_f(x)=\\big(\\partial_i\\partial_jf(x)\\big)_{i,j}$, simmetrica per il teorema di Schwarz. Compare nella formula di Taylor al secondo ordine:\n\n$$f(x_0+h)=f(x_0)+\\nabla f(x_0)\\cdot h+\\tfrac12h^{\\mathsf T}H_f(x_0)\\,h+o(\\lVert h\\rVert^2).$$\n\nIn un punto critico: se $H_f$ è definita positiva si ha un minimo locale stretto, se è definita negativa un massimo locale stretto, se è indefinita un punto di sella; se è solo semidefinita il test non decide.",
+   "see": [
+    "punto-critico",
+    "gradiente",
+    "forma-quadratica",
+    "autovalore"
+   ]
+  },
+  {
+   "id": "misura",
+   "term": "Misura",
+   "branch": "teoria-misura",
+   "definition": "Una misura su uno spazio misurabile $(X,\\mathcal A)$ è una funzione $\\mu\\colon\\mathcal A\\to[0,+\\infty]$ con $\\mu(\\emptyset)=0$ e numerabilmente additiva: $\\mu\\big(\\bigcup_kE_k\\big)=\\sum_k\\mu(E_k)$ per ogni successione di insiemi a due a due disgiunti. Ne seguono la monotonia, la subadditività numerabile e la continuità lungo successioni crescenti (e decrescenti, se la misura del primo insieme è finita). Esempi: la misura che conta i punti, la delta di Dirac $\\delta_x$, la misura di Lebesgue su $\\R^n$, le misure di probabilità ($\\mu(X)=1$). La misura è σ-finita se $X$ è unione numerabile di insiemi di misura finita.",
+   "see": [
+    "sigma-algebra",
+    "integrale-di-lebesgue",
+    "quasi-ovunque",
+    "spazio-di-probabilita"
+   ]
+  },
+  {
+   "id": "misura-neutrale-al-rischio",
+   "term": "Misura neutrale al rischio",
+   "branch": "matematica-finanziaria",
+   "definition": "In un modello di mercato su uno spazio di probabilità $(\\Omega,\\mathcal F,\\PP)$, una misura neutrale al rischio (o misura martingala equivalente) è una probabilità $\\mathbb Q$ con gli stessi eventi trascurabili di $\\PP$ sotto cui i prezzi dei titoli, scontati con il titolo privo di rischio, sono martingale; in un periodo, $S_0=\\E_{\\mathbb Q}[S_1]/(1+r)$. Sotto $\\mathbb Q$ ogni titolo rende in media il tasso privo di rischio. Nel modello binomiale la probabilità di rialzo è $q=(1+r-d)/(u-d)$. Il prezzo di non [[g:arbitraggio|arbitraggio]] di un derivato replicabile è il [[g:valore-atteso|valore atteso]] scontato del suo payoff sotto $\\mathbb Q$. Nei modelli discreti finiti senza arbitraggi la misura è unica se e solo se il mercato è completo.",
+   "see": [
+    "arbitraggio",
+    "valore-atteso",
+    "valore-attuale"
+   ]
+  },
+  {
+   "id": "norma-matriciale",
+   "term": "Norma matriciale",
+   "branch": "analisi-numerica",
+   "definition": "Una norma sullo spazio $\\R^{n\\times n}$ delle matrici quadrate si dice matriciale (o submoltiplicativa) se $\\|AB\\|\\le\\|A\\|\\,\\|B\\|$. Data una norma vettoriale su $\\R^n$ (si veda [[g:spazio-normato|spazio normato]]), la norma indotta $\\|A\\|=\\max_{\\|x\\|=1}\\|Ax\\|$ è matriciale, soddisfa $\\|Ax\\|\\le\\|A\\|\\,\\|x\\|$ e $\\|I\\|=1$. Esempi: $\\|A\\|_1=\\max_j\\sum_i|a_{ij}|$, $\\|A\\|_\\infty=\\max_i\\sum_j|a_{ij}|$ e $\\|A\\|_2=\\sqrt{\\rho(A^{\\top}A)}$, dove $\\rho$ è il raggio spettrale, cioè il massimo modulo di un [[g:autovalore|autovalore]]. La norma di Frobenius $\\big(\\sum_{i,j}a_{ij}^2\\big)^{1/2}$ è matriciale ma, per $n\\ge2$, non è indotta, perché $\\|I\\|_F=\\sqrt n$. Ogni norma indotta verifica $\\rho(A)\\le\\|A\\|$.",
+   "see": [
+    "spazio-normato",
+    "numero-di-condizionamento",
+    "autovalore"
+   ]
+  },
+  {
+   "id": "notazione-o-grande",
+   "term": "Notazione O-grande",
+   "branch": "matematica-computazionale",
+   "definition": "Date $f, g$ definite sugli interi positivi, si scrive $f(n) = O(g(n))$ per $n \\to \\infty$ se esistono $C > 0$ e $n_0$ tali che $|f(n)| \\le C\\,|g(n)|$ per ogni $n \\ge n_0$. Si scrive $f = \\Omega(g)$ se $g = O(f)$, e $f = \\Theta(g)$ se valgono entrambe; $f = o(g)$ significa $f(n)/g(n) \\to 0$. Per esempio $3n^2 + 5n = \\Theta(n^2)$ e $\\log_a n = \\Theta(\\log_b n)$ per basi $a, b > 1$, per cui la base dei logaritmi non si indica.",
+   "see": [
+    "complessita-computazionale"
+   ]
+  },
+  {
+   "id": "nucleo",
+   "term": "Nucleo",
+   "branch": "algebra-lineare",
+   "definition": "Il nucleo di un'applicazione lineare $T\\colon V\\to W$ è il sottospazio $\\ker T=\\{v\\in V : T(v)=0\\}$. $T$ è iniettiva se e solo se $\\ker T=\\{0\\}$, e l'insieme delle soluzioni dell'equazione $T(v)=w$, se non è vuoto, è un traslato $v_0+\\ker T$. La stessa nozione si usa per gli omomorfismi: il nucleo di un omomorfismo di gruppi è un sottogruppo normale, quello di un omomorfismo di anelli è un ideale.",
+   "see": [
+    "applicazione-lineare",
+    "rango",
+    "sottogruppo-normale",
+    "ideale"
+   ]
+  },
+  {
+   "id": "numero-di-condizionamento",
+   "term": "Numero di condizionamento",
+   "branch": "analisi-numerica",
+   "definition": "Per una matrice invertibile $A$ e una [[g:norma-matriciale|norma matriciale]] indotta, il numero di condizionamento è $\\kappa(A)=\\|A\\|\\,\\|A^{-1}\\|\\ge1$. Maggiora il fattore di amplificazione dell'errore relativo nella soluzione di $Ax=b$: $\\|\\delta x\\|/\\|x\\|\\le\\kappa(A)\\,\\|\\delta b\\|/\\|b\\|$. Nella norma euclidea $\\kappa_2(A)=\\sigma_{\\max}/\\sigma_{\\min}$ è il rapporto tra il massimo e il minimo valore singolare, e $1/\\kappa_2(A)$ è la distanza relativa di $A$ dall'insieme delle matrici singolari. Più in generale, il condizionamento di un problema misura la sensibilità della soluzione alle perturbazioni dei dati, indipendentemente dall'algoritmo. Con [[g:errore-di-arrotondamento|precisione di macchina]] $u$ ci si deve attendere un errore relativo dell'ordine di $\\kappa(A)\\,u$.",
+   "see": [
+    "norma-matriciale",
+    "errore-di-arrotondamento",
+    "autovalore"
+   ]
+  },
+  {
+   "id": "numero-primo",
+   "term": "Numero primo",
+   "branch": "teoria-numeri",
+   "definition": "Intero $p>1$ i cui unici divisori positivi sono $1$ e $p$. Vale il lemma di Euclide: se $p\\mid ab$, allora $p\\mid a$ oppure $p\\mid b$. Ogni intero maggiore di 1 si scrive in modo unico, a meno dell'ordine dei fattori, come prodotto di primi (teorema fondamentale dell'aritmetica), e i numeri primi sono infiniti (teorema di Euclide). L'anello $\\Z/n\\Z$ è un campo se e solo se $n$ è primo.",
+   "see": [
+    "congruenza",
+    "campo",
+    "massimo-comun-divisore"
+   ]
+  },
+  {
+   "id": "omomorfismo",
+   "term": "Omomorfismo",
+   "branch": "algebra-astratta",
+   "definition": "Applicazione tra due strutture algebriche dello stesso tipo che rispetta le operazioni. Un omomorfismo di gruppi soddisfa $f(xy)=f(x)f(y)$; un omomorfismo di anelli unitari soddisfa $f(a+b)=f(a)+f(b)$, $f(ab)=f(a)f(b)$ e $f(1)=1$. Nucleo e immagine sono sottostrutture, e un omomorfismo è iniettivo se e solo se il suo nucleo è banale. Un isomorfismo è un omomorfismo biiettivo; la sua inversa è automaticamente un omomorfismo.",
+   "see": [
+    "gruppo",
+    "anello",
+    "nucleo",
+    "funtore"
+   ]
+  },
+  {
+   "id": "omotopia",
+   "term": "Omotopia",
+   "branch": "topologia",
+   "definition": "Due applicazioni continue $f,g:X\\to Y$ sono omotope se esiste $H:X\\times[0,1]\\to Y$ continua con $H(\\cdot,0)=f$ e $H(\\cdot,1)=g$; per i cammini si richiede di solito che gli estremi restino fissi durante la deformazione (omotopia relativa agli estremi). L'omotopia è una relazione di equivalenza. Uno spazio è contraibile se l'identità è omotopa a un'applicazione costante, come accade per i convessi di $\\R^n$ con l'omotopia rettilinea $H(x,t)=(1-t)x+tx_0$. Gli invarianti omotopici, come il gruppo fondamentale, non cambiano per deformazioni continue.",
+   "see": [
+    "gruppo-fondamentale",
+    "spazio-topologico",
+    "connessione"
+   ]
+  },
+  {
+   "id": "orbita",
+   "term": "Orbita",
+   "branch": "sistemi-dinamici",
+   "definition": "Per un sistema a tempo continuo con flusso $\\phi_t$, l'orbita, o traiettoria, di $x$ è l'insieme dei punti $\\phi_t(x)$ al variare di $t$ nell'intervallo di esistenza; l'orbita positiva corrisponde a $t\\ge0$. Per una mappa $g$ l'orbita positiva di $x$ è la successione $x,g(x),g^2(x),\\dots$. Un'orbita è periodica se $\\phi_T(x)=x$ per qualche $T>0$, rispettivamente $g^k(x)=x$ per qualche $k\\ge1$. Per l'unicità delle soluzioni, due orbite di un flusso coincidono o sono disgiunte: le orbite formano una partizione dello spazio delle fasi.",
+   "see": [
+    "punto-di-equilibrio",
+    "caos",
+    "biforcazione"
+   ]
+  },
+  {
+   "id": "ordine-di-convergenza",
+   "term": "Ordine di convergenza",
+   "branch": "analisi-numerica",
+   "definition": "Sia $(x_k)$ una successione, prodotta da un metodo iterativo, che converge ad $\\alpha$ con $x_k\\ne\\alpha$. Si dice che converge con ordine $p\\ge1$ se esiste $C>0$ tale che\n\n$$\\lim_{k\\to\\infty}\\frac{|x_{k+1}-\\alpha|}{|x_k-\\alpha|^p}=C,$$\n\ncon la richiesta $C<1$ se $p=1$. Per $p=1$ la convergenza è lineare: l'errore si riduce circa di un fattore $C$ a ogni passo, come nelle iterazioni di punto fisso generiche. Per $p=2$ è quadratica: il numero di cifre corrette circa raddoppia a ogni passo, come nel metodo di Newton per le radici semplici. Il metodo delle secanti, per radici semplici di funzioni regolari con $f''(\\alpha)\\ne0$, ha ordine $(1+\\sqrt5)/2\\approx1{,}618$.",
+   "see": [
+    "contrazione",
+    "errore-di-arrotondamento",
+    "limite"
+   ]
+  },
+  {
+   "id": "ordine-di-un-gruppo",
+   "term": "Ordine di un gruppo",
+   "branch": "teoria-gruppi",
+   "definition": "L'ordine di un gruppo $G$ è la sua cardinalità $|G|$. L'ordine di un elemento $g$ è il minimo intero $m\\ge1$ tale che $g^m=e$, se esiste (altrimenti l'ordine è infinito), e coincide con l'ordine del sottogruppo ciclico $\\langle g\\rangle$. In un gruppo finito, per il teorema di Lagrange, l'ordine di ogni elemento e di ogni sottogruppo divide $|G|$. Per esempio il gruppo $(\\Z/n\\Z)^\\times$ ha ordine $\\varphi(n)$.",
+   "see": [
+    "gruppo",
+    "sottogruppo",
+    "funzione-phi-di-eulero"
+   ]
+  },
+  {
+   "id": "ordine-parziale",
+   "term": "Ordine parziale",
+   "branch": "teoria-insiemi",
+   "definition": "Relazione $\\le$ su un insieme $P$ che è riflessiva ($x \\le x$), antisimmetrica ($x \\le y$ e $y \\le x$ implicano $x = y$) e transitiva. L'ordine è *totale* se due elementi sono sempre confrontabili; una *catena* è un sottoinsieme totalmente ordinato. Un elemento è *massimale* se nessun elemento gli è strettamente maggiore, ed è il *massimo* se è maggiore o uguale di tutti: un massimo è massimale, ma non viceversa. Esempi: $\\mathcal{P}(X)$ con l'inclusione, gli interi positivi con la divisibilità.",
+   "see": [
+    "assioma-della-scelta"
+   ]
+  },
+  {
+   "id": "permutazione",
+   "term": "Permutazione",
+   "branch": "matematica-discreta",
+   "definition": "Una permutazione di un insieme finito $X$ è una biiezione $X \\to X$; le permutazioni di $\\{1, \\dots, n\\}$ sono $n!$ e formano, rispetto alla composizione, il gruppo simmetrico $S_n$. Ogni permutazione si scrive in modo essenzialmente unico come prodotto di cicli disgiunti, ed è prodotto di trasposizioni; la parità del numero di trasposizioni ne determina il segno. Un *punto fisso* di $\\sigma$ è un $x$ con $\\sigma(x) = x$; le permutazioni senza punti fissi si chiamano dismutazioni.",
+   "see": [
+    "coefficiente-binomiale",
+    "gruppo"
+   ]
+  },
+  {
+   "id": "polinomio-caratteristico",
+   "term": "Polinomio caratteristico",
+   "branch": "algebra-lineare",
+   "definition": "Per una matrice $A\\in M_n(\\mathbb K)$ è il polinomio monico di grado $n$\n\n$$p_A(t)=\\det(tI-A)=t^n-\\operatorname{tr}(A)\\,t^{n-1}+\\cdots+(-1)^n\\det A.$$\n\nMatrici simili hanno lo stesso polinomio caratteristico, che è quindi ben definito anche per un endomorfismo di uno spazio di dimensione finita. Le sue radici in $\\mathbb K$ sono gli autovalori. Il teorema di Cayley–Hamilton afferma che $p_A(A)=0$.",
+   "see": [
+    "autovalore",
+    "applicazione-lineare"
+   ]
+  },
+  {
+   "id": "polinomio-irriducibile",
+   "term": "Polinomio irriducibile",
+   "branch": "algebra-astratta",
+   "definition": "Un polinomio $f\\in\\mathbb K[x]$, con $\\mathbb K$ campo, è irriducibile se ha grado almeno 1 e non è prodotto di due polinomi di grado minore. L'irriducibilità dipende dal campo: $x^2+1$ è irriducibile su $\\R$ ma non su $\\C$, e su $\\F_2$ si ha $x^2+1=(x+1)^2$. Un polinomio di grado 2 o 3 è irriducibile se e solo se non ha radici in $\\mathbb K$. Inoltre $f$ è irriducibile se e solo se l'ideale $(f)$ è massimale, cioè se e solo se $\\mathbb K[x]/(f)$ è un campo.",
+   "see": [
+    "campo",
+    "ideale",
+    "anello"
+   ]
+  },
+  {
+   "id": "prima-forma-fondamentale",
+   "term": "Prima forma fondamentale",
+   "branch": "geometria-differenziale",
+   "definition": "Per una superficie regolare $S$, la forma quadratica $I_p(w)=\\langle w,w\\rangle$ sul piano tangente $T_pS$, restrizione del prodotto scalare di $\\R^3$. In una parametrizzazione $\\varphi(u,v)$ si scrive $E\\,\\dd u^2+2F\\,\\dd u\\,\\dd v+G\\,\\dd v^2$, con $E=\\langle\\varphi_u,\\varphi_u\\rangle$, $F=\\langle\\varphi_u,\\varphi_v\\rangle$ e $G=\\langle\\varphi_v,\\varphi_v\\rangle$. Permette di calcolare lunghezze di curve, angoli e aree, con elemento d'area $\\sqrt{EG-F^2}\\,\\dd u\\,\\dd v$, senza uscire dalla superficie: è il primo esempio di tensore metrico.",
+   "see": [
+    "superficie-regolare",
+    "tensore-metrico",
+    "curvatura-gaussiana"
+   ]
+  },
+  {
+   "id": "problema-di-cauchy",
+   "term": "Problema di Cauchy",
+   "branch": "equazioni-differenziali",
+   "definition": "Problema ai valori iniziali per un'equazione differenziale ordinaria: data $f\\colon\\Omega\\to\\R^n$ con $\\Omega\\subseteq\\R\\times\\R^n$ aperto, e dato $(t_0,y_0)\\in\\Omega$, si cerca una funzione $y$ di classe $C^1$ su un intervallo contenente $t_0$ tale che\n\n$$y'(t)=f(t,y(t)),\\qquad y(t_0)=y_0 .$$\n\nUn'equazione di ordine $k$ si riconduce a questa forma prendendo come incognite la funzione e le sue derivate fino all'ordine $k-1$; i dati iniziali sono allora $y(t_0),\\dots,y^{(k-1)}(t_0)$. Se $f$ è continua e localmente [[g:funzione-lipschitziana|lipschitziana]] in $y$, il problema ha un'unica [[g:soluzione-massimale|soluzione massimale]] (teorema di Cauchy–Lipschitz).",
+   "see": [
+    "funzione-lipschitziana",
+    "soluzione-massimale",
+    "equazione-caratteristica"
+   ]
+  },
+  {
+   "id": "prodotto-scalare",
+   "term": "Prodotto scalare",
+   "branch": "geometria-analitica",
+   "definition": "Su uno spazio vettoriale reale $V$, applicazione $\\langle\\cdot,\\cdot\\rangle:V\\times V\\to\\R$ bilineare, simmetrica e definita positiva, cioè con $\\langle v,v\\rangle>0$ per ogni $v\\neq0$. Il prodotto scalare standard di $\\R^n$ è $\\langle u,v\\rangle=\\sum_i u_iv_i$. Induce la norma $\\lVert v\\rVert=\\sqrt{\\langle v,v\\rangle}$, la distanza e l'ortogonalità ($\\langle u,v\\rangle=0$). Vale la disuguaglianza di Cauchy–Schwarz $|\\langle u,v\\rangle|\\le\\lVert u\\rVert\\,\\lVert v\\rVert$, che permette di definire l'angolo tra due vettori non nulli. Sugli spazi complessi si richiede invece la sesquilinearità con simmetria hermitiana.",
+   "see": [
+    "proiezione-ortogonale",
+    "spazio-vettoriale",
+    "forma-quadratica",
+    "spazio-di-hilbert"
+   ]
+  },
+  {
+   "id": "proiezione-ortogonale",
+   "term": "Proiezione ortogonale",
+   "branch": "geometria-analitica",
+   "definition": "Sia $V$ uno spazio vettoriale reale con prodotto scalare e $W\\subseteq V$ un sottospazio di dimensione finita. La proiezione ortogonale di $v\\in V$ su $W$ è l'unico vettore $P_W(v)\\in W$ tale che $v-P_W(v)$ sia ortogonale a ogni vettore di $W$; se $e_1,\\dots,e_k$ è una base ortonormale di $W$, vale $P_W(v)=\\sum_i\\langle v,e_i\\rangle e_i$. Il vettore $P_W(v)$ è il punto di $W$ più vicino a $v$, e l'applicazione $P_W$ è lineare, idempotente ($P_W^2=P_W$) e autoaggiunta. Negli spazi di Hilbert la costruzione si estende ai sottospazi chiusi.",
+   "see": [
+    "prodotto-scalare",
+    "spazio-di-hilbert",
+    "base"
+   ]
+  },
+  {
+   "id": "punto-critico",
+   "term": "Punto critico",
+   "branch": "analisi-2",
+   "definition": "Sia $f\\colon A\\to\\R$ differenziabile sull'aperto $A\\subseteq\\R^n$. Un punto $x_0\\in A$ è critico (o stazionario) se $\\nabla f(x_0)=0$, cioè se il differenziale è nullo. Per il teorema di Fermat ogni punto di estremo locale interno di una funzione differenziabile è critico; il viceversa è falso: $x^3$ in $0$ e $x^2-y^2$ nell'origine hanno punti critici che non sono estremi (nel secondo caso un punto di sella). La natura di un punto critico si studia con la matrice hessiana o con lo studio diretto del segno di $f(x)-f(x_0)$.",
+   "see": [
+    "gradiente",
+    "matrice-hessiana",
+    "differenziabilita"
+   ]
+  },
+  {
+   "id": "punto-di-equilibrio",
+   "term": "Punto di equilibrio",
+   "branch": "sistemi-dinamici",
+   "definition": "Per un sistema autonomo $x'=f(x)$, un punto $x^*$ con $f(x^*)=0$: la funzione costante $x(t)=x^*$ è una soluzione. Per un sistema a tempo discreto $x_{n+1}=g(x_n)$ l'analogo è un punto fisso, $g(x^*)=x^*$. Un equilibrio può essere stabile, asintoticamente stabile o instabile. È iperbolico se la matrice jacobiana $Df(x^*)$ non ha autovalori con parte reale nulla (nel caso discreto, se $Dg(x^*)$ non ha autovalori di modulo $1$); per gli equilibri iperbolici la stabilità è decisa dalla linearizzazione.",
+   "see": [
+    "funzione-di-lyapunov",
+    "orbita",
+    "autovalore",
+    "punto-critico"
+   ]
+  },
+  {
+   "id": "quasi-ovunque",
+   "term": "Quasi ovunque",
+   "branch": "teoria-misura",
+   "definition": "In uno spazio di misura $(X,\\mathcal A,\\mu)$ una proprietà $P(x)$ vale quasi ovunque (q.o.) se l'insieme dei punti in cui è falsa è contenuto in un insieme $N\\in\\mathcal A$ con $\\mu(N)=0$. Per esempio, rispetto alla misura di Lebesgue, l'indicatrice di $\\Q$ è nulla quasi ovunque. Funzioni uguali quasi ovunque hanno lo stesso integrale, e gli spazi $L^p$ sono formati da classi di funzioni uguali q.o. Poiché un'unione numerabile di insiemi di misura nulla ha misura nulla, una quantità numerabile di proprietà valide q.o. vale simultaneamente q.o. In probabilità si dice «quasi certamente».",
+   "see": [
+    "misura",
+    "integrale-di-lebesgue",
+    "funzione-misurabile"
+   ]
+  },
+  {
+   "id": "radicale-di-un-ideale",
+   "term": "Radicale di un ideale",
+   "branch": "geometria-algebrica",
+   "definition": "Per un ideale $I$ di un anello commutativo $A$, il radicale è $\\sqrt I=\\{a\\in A : a^m\\in I \\text{ per qualche } m\\ge1\\}$. È un ideale che contiene $I$ e coincide con l'intersezione degli ideali primi che contengono $I$. L'ideale $I$ si dice radicale se $\\sqrt I=I$: per esempio ogni ideale primo. In $k[x]$ si ha $\\sqrt{(x^2)}=(x)$. Per il Nullstellensatz di Hilbert, su un campo algebricamente chiuso vale $I(V(J))=\\sqrt J$: gli ideali radicali corrispondono biunivocamente agli insiemi algebrici.",
+   "see": [
+    "ideale",
+    "anello",
+    "insieme-algebrico"
+   ]
+  },
+  {
+   "id": "rango",
+   "term": "Rango",
+   "branch": "algebra-lineare",
+   "definition": "Il rango di un'applicazione lineare $T$ è la dimensione della sua immagine, $\\operatorname{rk}T=\\dim\\operatorname{Im}T$. Il rango di una matrice è il massimo numero di colonne linearmente indipendenti; coincide con il massimo numero di righe linearmente indipendenti e con l'ordine massimo di un minore non nullo. Se il dominio $V$ ha dimensione finita, il teorema del rango afferma che $\\dim V=\\dim\\ker T+\\operatorname{rk}T$.",
+   "see": [
+    "nucleo",
+    "applicazione-lineare",
+    "base"
+   ]
+  },
+  {
+   "id": "relazione-di-ricorrenza",
+   "term": "Relazione di ricorrenza",
+   "branch": "matematica-discreta",
+   "definition": "Equazione che esprime il termine $a_n$ di una successione in funzione dei termini precedenti; insieme a un numero opportuno di valori iniziali determina la successione. Le ricorrenze lineari omogenee a coefficienti costanti, $a_n = c_1 a_{n-1} + \\dots + c_k a_{n-k}$ con $c_k \\neq 0$, si risolvono con il polinomio caratteristico $x^k - c_1 x^{k-1} - \\dots - c_k$ o con le funzioni generatrici. Nell'analisi degli algoritmi compaiono ricorrenze del tipo «divide et impera», come $T(n) = 2T(n/2) + cn$, la cui soluzione è $O(n \\log n)$.",
+   "see": [
+    "funzione-generatrice",
+    "polinomio-caratteristico"
+   ]
+  },
+  {
+   "id": "residuo",
+   "term": "Residuo",
+   "branch": "analisi-complessa",
+   "definition": "Se $f$ è olomorfa in un disco bucato $0<|z-z_0|<r$, il residuo di $f$ in $z_0$ è il coefficiente $a_{-1}$ del suo sviluppo di Laurent in $z_0$; equivalentemente\n\n$$\\operatorname{Res}(f,z_0)=\\frac1{2\\pi i}\\oint_{|z-z_0|=\\rho}f(z)\\,\\dd z\\qquad(0<\\rho<r).$$\n\nIn un polo semplice vale $\\lim_{z\\to z_0}(z-z_0)f(z)$; per esempio $\\operatorname{Res}\\big(\\frac1{1+z^2},i\\big)=\\frac1{2i}$. Per la funzione $e^{1/z}$, che ha una singolarità essenziale in $0$, il residuo è $1$. I residui sono l'ingrediente del teorema dei residui.",
+   "see": [
+    "serie-di-laurent",
+    "singolarita-isolata",
+    "funzione-olomorfa"
+   ]
+  },
+  {
+   "id": "residuo-quadratico",
+   "term": "Residuo quadratico",
+   "branch": "teoria-numeri",
+   "definition": "Sia $p$ un primo dispari. Un intero $a$ non divisibile per $p$ è un residuo quadratico modulo $p$ se la congruenza $x^2\\equiv a\\pmod p$ ha soluzione, un non residuo altrimenti. Tra $1,\\dots,p-1$ i residui quadratici sono esattamente $(p-1)/2$; per esempio, modulo 7 sono $1$, $2$ e $4$. Il criterio di Eulero afferma che $a$ è un residuo quadratico se e solo se $a^{(p-1)/2}\\equiv1\\pmod p$.",
+   "see": [
+    "simbolo-di-legendre",
+    "congruenza",
+    "numero-primo"
+   ]
+  },
+  {
+   "id": "serie-di-fourier",
+   "term": "Serie di Fourier",
+   "branch": "analisi-3",
+   "definition": "Data $f$ periodica di periodo $2\\pi$ e integrabile su $[-\\pi,\\pi]$, la sua serie di Fourier è $\\sum_{k\\in\\Z}c_ke^{ikx}$, con $c_k=\\frac1{2\\pi}\\int_{-\\pi}^{\\pi}f(x)e^{-ikx}\\,\\dd x$; in forma reale $\\frac{a_0}2+\\sum_{k\\ge1}(a_k\\cos kx+b_k\\sin kx)$. Il senso della convergenza dipende dalla regolarità di $f$: in media quadratica per $f$ a quadrato integrabile, con l'identità di Parseval $\\frac1{2\\pi}\\int_{-\\pi}^{\\pi}|f|^2=\\sum_k|c_k|^2$; puntuale per $f$ regolare a tratti (teorema di Dirichlet); uniforme per $f$ continua e regolare a tratti.",
+   "see": [
+    "convergenza-uniforme",
+    "spazio-di-hilbert",
+    "prodotto-scalare"
+   ]
+  },
+  {
+   "id": "serie-di-laurent",
+   "term": "Serie di Laurent",
+   "branch": "analisi-complessa",
+   "definition": "Se $f$ è olomorfa nella corona $\\{r<|z-z_0|<R\\}$, con $0\\le r<R\\le+\\infty$, allora si scrive in modo unico come\n\n$$f(z)=\\sum_{n=-\\infty}^{+\\infty}a_n(z-z_0)^n,\\qquad a_n=\\frac1{2\\pi i}\\oint_{|z-z_0|=\\rho}\\frac{f(z)}{(z-z_0)^{n+1}}\\,\\dd z,$$\n\nper ogni $\\rho\\in(r,R)$, con convergenza assoluta e uniforme sui compatti della corona. La somma dei termini con $n<0$ è la parte principale. Esempio: $e^{1/z}=\\sum_{n\\ge0}\\frac{1}{n!\\,z^n}$ in $\\C\\setminus\\{0\\}$. Generalizza la serie di Taylor alle funzioni con singolarità.",
+   "see": [
+    "singolarita-isolata",
+    "residuo",
+    "funzione-olomorfa"
+   ]
+  },
+  {
+   "id": "simbolo-di-legendre",
+   "term": "Simbolo di Legendre",
+   "branch": "teoria-numeri",
+   "definition": "Per $p$ primo dispari e $a$ intero, il simbolo $\\left(\\frac ap\\right)$ vale $1$ se $a$ è un residuo quadratico modulo $p$, $-1$ se è un non residuo e $0$ se $p\\mid a$. Dipende solo dalla classe di $a$ modulo $p$, è completamente moltiplicativo in $a$ e soddisfa il criterio di Eulero $\\left(\\frac ap\\right)\\equiv a^{(p-1)/2}\\pmod p$. Si calcola con la legge di reciprocità quadratica e le leggi complementari; per esempio $\\left(\\frac27\\right)=1$, perché $3^2=9\\equiv2\\pmod7$.",
+   "see": [
+    "residuo-quadratico",
+    "numero-primo",
+    "congruenza"
+   ]
+  },
+  {
+   "id": "singolarita-isolata",
+   "term": "Singolarità isolata",
+   "branch": "analisi-complessa",
+   "definition": "Un punto $z_0$ è una singolarità isolata di $f$ se $f$ è olomorfa in un disco bucato $0<|z-z_0|<r$. Dallo sviluppo di Laurent si distinguono tre casi: **eliminabile**, se non ci sono potenze negative (equivalentemente, $f$ è limitata vicino a $z_0$), come $\\frac{\\sin z}{z}$ in $0$; **polo di ordine $m$**, se le potenze negative si arrestano a $(z-z_0)^{-m}$ con $a_{-m}\\ne0$, e allora $|f(z)|\\to\\infty$, come $1/z^2$ in $0$; **essenziale**, se le potenze negative sono infinite, come $e^{1/z}$ in $0$. Vicino a una singolarità essenziale l'immagine di ogni disco bucato è densa in $\\C$ (teorema di Casorati–Weierstrass).",
+   "see": [
+    "serie-di-laurent",
+    "residuo",
+    "funzione-olomorfa"
+   ]
+  },
+  {
+   "id": "soluzione-massimale",
+   "term": "Soluzione massimale",
+   "branch": "equazioni-differenziali",
+   "definition": "Una soluzione $y\\colon J\\to\\R^n$ di un [[g:problema-di-cauchy|problema di Cauchy]] è massimale se non ammette prolungamenti, cioè se non esiste una soluzione definita su un intervallo $J'\\supsetneq J$ che coincida con $y$ su $J$. Sotto le ipotesi del teorema di Cauchy–Lipschitz la soluzione massimale esiste, è unica ed è definita su un intervallo aperto $(\\alpha,\\omega)$. Se $\\omega<+\\infty$, il grafico di $y$ esce definitivamente da ogni [[g:compattezza|compatto]] del dominio per $t\\to\\omega^-$; quando il dominio è $\\R\\times\\R^n$ ciò significa $|y(t)|\\to\\infty$ (esplosione in tempo finito), come per $y'=y^2$, $y(0)=1$, la cui soluzione massimale $1/(1-t)$ è definita su $(-\\infty,1)$.",
+   "see": [
+    "problema-di-cauchy",
+    "funzione-lipschitziana",
+    "compattezza"
+   ]
+  },
+  {
+   "id": "sottogruppo",
+   "term": "Sottogruppo",
+   "branch": "teoria-gruppi",
+   "definition": "Sottoinsieme $H$ di un gruppo $G$ che è a sua volta un gruppo con l'operazione ristretta; equivalentemente, $H$ è non vuoto e $xy^{-1}\\in H$ per ogni $x,y\\in H$. Le classi laterali $gH$ ripartiscono $G$ in parti equipotenti a $H$, il cui numero è l'indice $[G:H]$; per il teorema di Lagrange, se $G$ è finito, $|H|$ divide $|G|$. Il sottogruppo ciclico generato da $g$ è $\\langle g\\rangle=\\{g^k : k\\in\\Z\\}$.",
+   "see": [
+    "gruppo",
+    "sottogruppo-normale",
+    "ordine-di-un-gruppo"
+   ]
+  },
+  {
+   "id": "sottogruppo-normale",
+   "term": "Sottogruppo normale",
+   "branch": "teoria-gruppi",
+   "definition": "Sottogruppo $N$ di un gruppo $G$ tale che $gNg^{-1}=N$ per ogni $g\\in G$, o equivalentemente $gN=Ng$. I sottogruppi normali sono esattamente i nuclei degli omomorfismi, e per essi l'insieme delle classi laterali $G/N$ è un gruppo, il gruppo quoziente. Nei gruppi abeliani ogni sottogruppo è normale, e un sottogruppo di indice 2 è sempre normale. In $S_3$ il sottogruppo $A_3$ è normale, mentre $\\langle(12)\\rangle$ non lo è.",
+   "see": [
+    "sottogruppo",
+    "gruppo",
+    "nucleo",
+    "ideale"
+   ]
+  },
+  {
+   "id": "spazio-di-banach",
+   "term": "Spazio di Banach",
+   "branch": "analisi-funzionale",
+   "definition": "Uno spazio di Banach è uno spazio normato completo: ogni successione di Cauchy converge. Esempi: $\\R^n$; $C(K)$ con la norma del massimo, per $K$ compatto; gli spazi $\\ell^p$ e $L^p(\\mu)$ per $1\\le p\\le\\infty$. Non sono completi, per esempio, $C([0,1])$ con la norma $\\int_0^1|f|$ e lo spazio dei polinomi con la norma del massimo su $[0,1]$. Uno spazio normato è di Banach se e solo se ogni serie assolutamente convergente è convergente. La completezza rende disponibili il teorema delle contrazioni e il teorema di Baire, con le sue conseguenze: uniforme limitatezza, applicazione aperta, grafico chiuso.",
+   "see": [
+    "spazio-normato",
+    "successione-di-cauchy",
+    "spazio-di-hilbert",
+    "contrazione"
+   ]
+  },
+  {
+   "id": "spazio-di-hilbert",
+   "term": "Spazio di Hilbert",
+   "branch": "analisi-funzionale",
+   "definition": "Uno spazio di Hilbert è uno spazio vettoriale con prodotto scalare $\\langle\\cdot,\\cdot\\rangle$, completo rispetto alla norma $\\lVert x\\rVert=\\sqrt{\\langle x,x\\rangle}$. Esempi: $\\R^n$, $\\C^n$, $\\ell^2$, $L^2(\\mu)$. Valgono la disuguaglianza di Cauchy–Schwarz e l'identità del parallelogramma; ogni sottospazio chiuso ha un complemento ortogonale (teorema della proiezione); esistono basi ortonormali, rispetto alle quali vale l'identità di Parseval; il duale si identifica con lo spazio stesso (teorema di Riesz). Tutti gli spazi di Hilbert separabili di dimensione infinita sono isometricamente isomorfi a $\\ell^2$.",
+   "see": [
+    "spazio-di-banach",
+    "prodotto-scalare",
+    "proiezione-ortogonale",
+    "spazio-duale"
+   ]
+  },
+  {
+   "id": "spazio-di-probabilita",
+   "term": "Spazio di probabilità",
+   "branch": "probabilita",
+   "definition": "Terna $(\\Omega,\\mathcal F,\\PP)$ in cui $\\Omega$ è un insieme non vuoto (lo spazio degli esiti), $\\mathcal F$ è una [[g:sigma-algebra|σ-algebra]] di sottoinsiemi di $\\Omega$ (gli eventi) e $\\PP\\colon\\mathcal F\\to[0,1]$ è una [[g:misura|misura]] con $\\PP(\\Omega)=1$. Esplicitamente, gli assiomi di Kolmogorov richiedono la normalizzazione $\\PP(\\Omega)=1$ e la σ-additività: $\\PP\\big(\\bigcup_kA_k\\big)=\\sum_k\\PP(A_k)$ per ogni successione di eventi a due a due disgiunti. Esempi: $\\Omega=\\{1,\\dots,6\\}$ con la probabilità uniforme, per un dado equilibrato; $\\Omega=[0,1]$ con la misura di Lebesgue sui boreliani, per un punto scelto a caso nell'intervallo.",
+   "see": [
+    "sigma-algebra",
+    "misura",
+    "variabile-aleatoria"
+   ]
+  },
+  {
+   "id": "spazio-duale",
+   "term": "Spazio duale",
+   "branch": "analisi-funzionale",
+   "definition": "Il duale (topologico) di uno spazio normato $X$ su $\\mathbb K$ è lo spazio $X'$ dei funzionali lineari continui $\\varphi\\colon X\\to\\mathbb K$, con la norma $\\lVert\\varphi\\rVert=\\sup_{\\lVert x\\rVert\\le1}|\\varphi(x)|$. È sempre uno spazio di Banach, anche quando $X$ non è completo. Esempi: per $1\\le p<\\infty$ il duale di $\\ell^p$ si identifica con $\\ell^q$, dove $\\frac1p+\\frac1q=1$; il duale di uno spazio di Hilbert si identifica con lo spazio stesso (teorema di Riesz). Il teorema di Hahn–Banach garantisce che $X'$ separi i punti di $X$. In dimensione infinita il duale algebrico, formato da tutti i funzionali lineari, è strettamente più grande.",
+   "see": [
+    "spazio-normato",
+    "spazio-di-banach",
+    "spazio-di-hilbert",
+    "applicazione-lineare"
+   ]
+  },
+  {
+   "id": "spazio-metrico",
+   "term": "Spazio metrico",
+   "branch": "topologia",
+   "definition": "Coppia $(X,d)$ con $d:X\\times X\\to[0,+\\infty)$ tale che $d(x,y)=0$ se e solo se $x=y$, $d(x,y)=d(y,x)$ e $d(x,z)\\le d(x,y)+d(y,z)$ (disuguaglianza triangolare). Le palle aperte $B(x,r)=\\{y : d(x,y)<r\\}$ generano una topologia, in cui un insieme è aperto se contiene una palla centrata in ciascun suo punto. Ogni spazio normato è metrico con $d(x,y)=\\lVert x-y\\rVert$. Negli spazi metrici chiusura, continuità e compattezza si caratterizzano mediante le successioni.",
+   "see": [
+    "spazio-topologico",
+    "spazio-normato",
+    "successione-di-cauchy",
+    "compattezza"
+   ]
+  },
+  {
+   "id": "spazio-normato",
+   "term": "Spazio normato",
+   "branch": "analisi-funzionale",
+   "definition": "Uno spazio normato è uno spazio vettoriale $X$ su $\\mathbb K=\\R$ o $\\C$ dotato di una norma $\\lVert\\cdot\\rVert\\colon X\\to[0,+\\infty)$ tale che: $\\lVert x\\rVert=0$ solo per $x=0$; $\\lVert\\alpha x\\rVert=|\\alpha|\\,\\lVert x\\rVert$; $\\lVert x+y\\rVert\\le\\lVert x\\rVert+\\lVert y\\rVert$. La norma induce la distanza $d(x,y)=\\lVert x-y\\rVert$. Esempi: $\\R^n$ con le norme $p$, $C([a,b])$ con la norma del massimo, gli spazi $L^p$. In dimensione finita tutte le norme sono equivalenti, in dimensione infinita no. Un'applicazione lineare fra spazi normati è continua se e solo se è limitata sulla palla unitaria.",
+   "see": [
+    "spazio-di-banach",
+    "spazio-metrico",
+    "spazio-duale",
+    "spazio-vettoriale"
+   ]
+  },
+  {
+   "id": "spazio-topologico",
+   "term": "Spazio topologico",
+   "branch": "topologia",
+   "definition": "Coppia $(X,\\tau)$ dove $\\tau$ è una famiglia di sottoinsiemi di $X$, detti aperti, che contiene $\\varnothing$ e $X$ ed è chiusa per unioni arbitrarie e per intersezioni finite. I chiusi sono i complementari degli aperti. Una funzione tra spazi topologici è continua se le controimmagini degli aperti sono aperte. Esempi: la topologia indotta da una metrica, la topologia discreta, la topologia di Zariski. Molte nozioni dell'analisi, come limite, compattezza e connessione, dipendono soltanto dalla topologia.",
+   "see": [
+    "spazio-metrico",
+    "compattezza",
+    "connessione"
+   ]
+  },
+  {
+   "id": "spazio-vettoriale",
+   "term": "Spazio vettoriale",
+   "branch": "algebra-lineare",
+   "definition": "Insieme $V$ dotato di una somma e di un prodotto per gli scalari di un campo $\\mathbb K$ tali che $(V,+)$ sia un gruppo abeliano e valgano, per ogni $a,b\\in\\mathbb K$ e $u,v\\in V$, le proprietà $a(u+v)=au+av$, $(a+b)v=av+bv$, $(ab)v=a(bv)$ e $1v=v$. Esempi: $\\mathbb K^n$, lo spazio dei polinomi $\\mathbb K[x]$, le funzioni continue su un intervallo. Tutte le basi di $V$ hanno la stessa cardinalità, detta dimensione di $V$.",
+   "see": [
+    "base",
+    "applicazione-lineare",
+    "campo",
+    "spazio-normato"
+   ]
+  },
+  {
+   "id": "stimatore",
+   "term": "Stimatore",
+   "branch": "statistica",
+   "definition": "In un modello statistico $\\{\\PP_\\theta:\\theta\\in\\Theta\\}$, uno stimatore di una quantità $g(\\theta)$ è una statistica $T=T(X_1,\\dots,X_n)$, cioè una funzione misurabile dei dati che non dipende dal parametro ignoto; il valore che assume sui dati osservati è la stima. La qualità di $T$ si misura, per esempio, con l'errore quadratico medio $\\E_\\theta\\big[(T-g(\\theta))^2\\big]=\\Var_\\theta(T)+\\big(\\E_\\theta[T]-g(\\theta)\\big)^2$, somma della varianza e del quadrato della distorsione. Una successione di stimatori $T_n$ è consistente se $T_n\\to g(\\theta)$ in probabilità per ogni $\\theta$. Esempi: la media campionaria, gli stimatori di massima [[g:verosimiglianza|verosimiglianza]].",
+   "see": [
+    "stimatore-corretto",
+    "verosimiglianza",
+    "informazione-di-fisher"
+   ]
+  },
+  {
+   "id": "stimatore-corretto",
+   "term": "Stimatore corretto",
+   "branch": "statistica",
+   "definition": "Uno [[g:stimatore|stimatore]] $T$ di $g(\\theta)$ è corretto (o non distorto) se $\\E_\\theta[T]=g(\\theta)$ per ogni valore $\\theta$ del parametro; la differenza $\\E_\\theta[T]-g(\\theta)$ è la distorsione. Per un campione i.i.d. con varianza finita la media campionaria è uno stimatore corretto del [[g:valore-atteso|valore atteso]], e $S^2=\\frac{1}{n-1}\\sum_i(X_i-\\overline X)^2$ lo è della varianza, mentre la versione con $\\frac1n$ è distorta. La correttezza non è sempre possibile né desiderabile: talvolta non esistono stimatori corretti, e uno stimatore distorto può avere errore quadratico medio minore. Fra gli stimatori corretti, la varianza è limitata inferiormente dalla disuguaglianza di Cramér–Rao.",
+   "see": [
+    "stimatore",
+    "informazione-di-fisher",
+    "valore-atteso"
+   ]
+  },
+  {
+   "id": "struttura-e-modello",
+   "term": "Struttura e modello",
+   "branch": "logica",
+   "definition": "Una struttura $\\mathcal{M}$ per un linguaggio $L$ è un insieme non vuoto $M$, il dominio, con un'interpretazione di ogni simbolo: un elemento di $M$ per ogni costante, una funzione $M^n \\to M$ per ogni simbolo di funzione $n$-ario, un sottoinsieme di $M^n$ per ogni simbolo di relazione $n$-ario. La relazione di soddisfazione $\\mathcal{M} \\models \\varphi$ è definita per induzione sulle formule (Tarski). $\\mathcal{M}$ è un modello di un insieme di enunciati $\\Sigma$ se soddisfa ogni enunciato di $\\Sigma$; per esempio $(\\N, 0, S, +, \\cdot)$ è il modello standard dell'aritmetica di Peano.",
+   "see": [
+    "formula",
+    "teoria-coerente"
+   ]
+  },
+  {
+   "id": "successione-di-cauchy",
+   "term": "Successione di Cauchy",
+   "branch": "analisi-1",
+   "definition": "Una successione $(x_n)$ in uno spazio metrico $(X,d)$ è di Cauchy se per ogni $\\varepsilon>0$ esiste $N$ tale che $d(x_n,x_m)<\\varepsilon$ per ogni $n,m\\ge N$: i termini diventano arbitrariamente vicini fra loro. Ogni successione convergente è di Cauchy; il viceversa vale esattamente negli spazi completi. In $\\R$ ogni successione di Cauchy converge, mentre in $\\Q$ le approssimazioni decimali troncate di $\\sqrt2$ formano una successione di Cauchy priva di limite. Il criterio di Cauchy permette di dimostrare la convergenza senza conoscere il limite.",
+   "see": [
+    "spazio-metrico",
+    "spazio-di-banach",
+    "limite",
+    "estremo-superiore"
+   ]
+  },
+  {
+   "id": "superficie-regolare",
+   "term": "Superficie regolare",
+   "branch": "geometria-differenziale",
+   "definition": "Sottoinsieme $S\\subset\\R^3$ tale che ogni punto ha un intorno in $S$ che è immagine di una parametrizzazione locale $\\varphi:U\\to S$, con $U\\subseteq\\R^2$ aperto, $\\varphi$ differenziabile, omeomorfismo sull'immagine e con differenziale iniettivo, cioè $\\varphi_u\\times\\varphi_v\\neq0$. In ogni punto $p$ è definito il piano tangente $T_pS$, immagine del differenziale. Esempi: sfere, cilindri, grafici di funzioni differenziabili e, per il teorema della funzione implicita, gli insiemi di livello $\\{F=c\\}$ non vuoti con $\\nabla F\\neq0$ in ogni loro punto. Il cono a due falde non è una superficie regolare nel vertice.",
+   "see": [
+    "prima-forma-fondamentale",
+    "curvatura-gaussiana",
+    "differenziabilita"
+   ]
+  },
+  {
+   "id": "tasso-di-interesse",
+   "term": "Tasso di interesse",
+   "branch": "matematica-finanziaria",
+   "definition": "Rendimento per unità di capitale e per unità di tempo di un prestito o di un investimento. Con tasso annuo effettivo $i$, un capitale $C$ diventa $C(1+i)$ dopo un anno e $C(1+i)^t$ dopo $t$ anni in capitalizzazione composta. Un tasso nominale $j$ convertibile $m$ volte l'anno corrisponde al tasso effettivo $(1+j/m)^m-1$; l'intensità istantanea della capitalizzazione continua è $\\delta=\\ln(1+i)$, con montante $Ce^{\\delta t}$. Per confrontare tassi espressi con convenzioni diverse occorre convertirli in tassi effettivi relativi allo stesso periodo. Il tasso determina il fattore di sconto con cui si calcola il [[g:valore-attuale|valore attuale]].",
+   "see": [
+    "valore-attuale",
+    "arbitraggio"
+   ]
+  },
+  {
+   "id": "tensore",
+   "term": "Tensore",
+   "branch": "calcolo-tensoriale",
+   "definition": "Su uno spazio vettoriale reale $V$ di dimensione finita $n$, un tensore di tipo $(r,s)$ è un'applicazione multilineare da $(V^*)^r\\times V^s$ in $\\R$. Fissata una base, è descritto da $n^{r+s}$ componenti $T^{i_1\\dots i_r}{}_{j_1\\dots j_s}$, che a un cambiamento di base si trasformano con la matrice inversa negli indici alti (controvarianti) e con la matrice di passaggio negli indici bassi (covarianti). Su una varietà si considerano campi tensoriali, e le matrici di passaggio sono le jacobiane dei cambiamenti di coordinate.",
+   "see": [
+    "convenzione-di-einstein",
+    "tensore-metrico",
+    "delta-di-kronecker",
+    "spazio-duale"
+   ]
+  },
+  {
+   "id": "tensore-metrico",
+   "term": "Tensore metrico",
+   "branch": "calcolo-tensoriale",
+   "definition": "Tensore $g$ di tipo $(0,2)$ simmetrico e non degenere su uno spazio vettoriale di dimensione finita, o campo di tali tensori su una varietà. È riemanniano se è definito positivo; la metrica di Minkowski della relatività ha invece segnatura lorentziana. In coordinate si scrive $\\dd s^2=g_{ij}\\,\\dd x^i\\,\\dd x^j$; per esempio la metrica euclidea del piano in coordinate polari è $\\dd r^2+r^2\\,\\dd\\theta^2$. Permette di alzare e abbassare gli indici: $v_i=g_{ij}v^j$ e $\\omega^i=g^{ij}\\omega_j$.",
+   "see": [
+    "tensore",
+    "prodotto-scalare",
+    "prima-forma-fondamentale",
+    "delta-di-kronecker"
+   ]
+  },
+  {
+   "id": "teoria-coerente",
+   "term": "Teoria coerente",
+   "branch": "logica",
+   "definition": "Un insieme di enunciati $T$ è coerente (o consistente) se non esiste un enunciato $\\varphi$ con $T \\vdash \\varphi$ e $T \\vdash \\neg\\varphi$; equivalentemente, se $T$ non dimostra ogni enunciato. Per il teorema di completezza di Gödel, al primo ordine una teoria è coerente se e solo se ha un modello. Per il secondo teorema di incompletezza, una teoria coerente e ricorsivamente assiomatizzabile che estende l'aritmetica di Peano non dimostra l'enunciato che ne esprime la coerenza. L'$\\omega$-coerenza è una condizione più forte.",
+   "see": [
+    "conseguenza-logica",
+    "struttura-e-modello",
+    "aritmetica-di-peano"
+   ]
+  },
+  {
+   "id": "topologia-di-zariski",
+   "term": "Topologia di Zariski",
+   "branch": "geometria-algebrica",
+   "definition": "Topologia sullo spazio affine $\\mathbb{A}^n=k^n$ i cui chiusi sono gli insiemi algebrici. Su $\\mathbb{A}^1$, con $k$ infinito, è la topologia cofinita. Se $k$ è infinito non è di Hausdorff: due aperti non vuoti si intersecano sempre e ogni aperto non vuoto è denso. Per il teorema della base di Hilbert ogni catena discendente di chiusi è stazionaria (spazio noetheriano), e ogni sottoinsieme è quasi-compatto. Per $k=\\C$ è strettamente meno fine della topologia euclidea. La costruzione si estende allo spettro di un anello commutativo.",
+   "see": [
+    "insieme-algebrico",
+    "spazio-topologico",
+    "varieta-affine",
+    "compattezza"
+   ]
+  },
+  {
+   "id": "torsione",
+   "term": "Torsione (di una curva)",
+   "branch": "geometria-differenziale",
+   "definition": "Per una curva di $\\R^3$ di classe $C^3$, parametrizzata per lunghezza d'arco e con curvatura $\\kappa>0$, la torsione $\\tau$ è definita da $B'=-\\tau N$, dove $N$ e $B$ sono i versori normale e binormale; per un parametro qualsiasi $\\tau=\\langle\\alpha'\\times\\alpha'',\\alpha'''\\rangle/\\lVert\\alpha'\\times\\alpha''\\rVert^2$. Misura la velocità con cui il piano osculatore ruota attorno alla tangente: una curva con $\\kappa>0$ è piana se e solo se $\\tau\\equiv0$. Alcuni testi usano la convenzione opposta $B'=\\tau N$, che cambia il segno di $\\tau$.",
+   "see": [
+    "curvatura"
+   ]
+  },
+  {
+   "id": "trasformazione-naturale",
+   "term": "Trasformazione naturale",
+   "branch": "teoria-categorie",
+   "definition": "Dati due funtori $F,G\\colon\\mathcal C\\to\\mathcal D$, una trasformazione naturale $\\eta\\colon F\\Rightarrow G$ è una famiglia di morfismi $\\eta_A\\colon F(A)\\to G(A)$, uno per ogni oggetto $A$, tale che $G(f)\\circ\\eta_A=\\eta_B\\circ F(f)$ per ogni morfismo $f\\colon A\\to B$. Se ogni $\\eta_A$ è un isomorfismo si parla di isomorfismo naturale. Esempio classico: l'isomorfismo canonico tra uno spazio vettoriale di dimensione finita e il suo doppio duale.",
+   "see": [
+    "funtore",
+    "categoria",
+    "spazio-duale"
+   ]
+  },
+  {
+   "id": "valore-atteso",
+   "term": "Valore atteso",
+   "branch": "probabilita",
+   "definition": "Per una [[g:variabile-aleatoria|variabile aleatoria]] reale $X$ su $(\\Omega,\\mathcal F,\\PP)$, il valore atteso (o speranza matematica, o media) è l'[[g:integrale-di-lebesgue|integrale di Lebesgue]] $\\E[X]=\\int_\\Omega X\\,\\dd\\PP$, definito quando $\\E|X|<\\infty$, oppure quando $X\\ge0$, eventualmente con valore $+\\infty$. Per una variabile discreta $\\E[X]=\\sum_kx_k\\,\\PP(X=x_k)$; con densità $f$, $\\E[X]=\\int_\\R xf(x)\\,\\dd x$. Il valore atteso è lineare e monotono, e per variabili [[g:indipendenza|indipendenti]] e integrabili vale $\\E[XY]=\\E[X]\\,\\E[Y]$. La legge di Cauchy è l'esempio classico di legge senza valore atteso.",
+   "see": [
+    "variabile-aleatoria",
+    "varianza",
+    "integrale-di-lebesgue"
+   ]
+  },
+  {
+   "id": "valore-attuale",
+   "term": "Valore attuale",
+   "branch": "matematica-finanziaria",
+   "definition": "Valore al tempo $0$ di una somma $S$ esigibile al tempo $t$: in capitalizzazione composta al [[g:tasso-di-interesse|tasso]] annuo effettivo $i$ è $V=S(1+i)^{-t}$, in capitalizzazione continua con intensità $\\delta$ è $V=Se^{-\\delta t}$. Il valore attuale di un flusso di pagamenti è la somma dei valori attuali dei singoli importi; per $n$ rate annue posticipate costanti $R$ vale $V=R\\,\\frac{1-(1+i)^{-n}}{i}$. Il valore attuale netto di un investimento è la differenza tra il valore attuale delle entrate e quello delle uscite, e il tasso che lo annulla è il tasso interno di rendimento. In assenza di [[g:arbitraggio|arbitraggi]], il prezzo di un flusso certo è il suo valore attuale ai tassi di mercato.",
+   "see": [
+    "tasso-di-interesse",
+    "arbitraggio",
+    "misura-neutrale-al-rischio"
+   ]
+  },
+  {
+   "id": "variabile-aleatoria",
+   "term": "Variabile aleatoria",
+   "branch": "probabilita",
+   "definition": "Funzione $X\\colon\\Omega\\to\\R$, definita su uno [[g:spazio-di-probabilita|spazio di probabilità]] $(\\Omega,\\mathcal F,\\PP)$, che sia [[g:funzione-misurabile|misurabile]]: $\\{X\\le x\\}=\\{\\omega\\in\\Omega:X(\\omega)\\le x\\}\\in\\mathcal F$ per ogni $x\\in\\R$. La misurabilità garantisce che abbia senso $\\PP(X\\in B)$ per ogni boreliano $B$; la misura $B\\mapsto\\PP(X\\in B)$ è la **legge** (o distribuzione) di $X$, descritta dalla funzione di ripartizione $F_X(x)=\\PP(X\\le x)$. La variabile è discreta se assume al più un'infinità numerabile di valori, assolutamente continua se $F_X(x)=\\int_{-\\infty}^xf(s)\\,\\dd s$ per una densità $f$. Analogamente si definiscono i vettori aleatori a valori in $\\R^n$.",
+   "see": [
+    "spazio-di-probabilita",
+    "funzione-misurabile",
+    "valore-atteso"
+   ]
+  },
+  {
+   "id": "varianza",
+   "term": "Varianza",
+   "branch": "probabilita",
+   "definition": "Per una [[g:variabile-aleatoria|variabile aleatoria]] $X$ con $\\E[X^2]<\\infty$ e $\\mu=\\E[X]$, la varianza è\n\n$$\\Var(X)=\\E\\big[(X-\\mu)^2\\big]=\\E[X^2]-\\mu^2\\ge0,$$\n\ne la sua radice quadrata è la deviazione standard. Misura la dispersione attorno al [[g:valore-atteso|valore atteso]]: $\\Var(X)=0$ se e solo se $X$ è quasi certamente costante. Vale $\\Var(aX+b)=a^2\\Var(X)$ e, se $X$ e $Y$ sono non correlate (in particolare se sono [[g:indipendenza|indipendenti]]), $\\Var(X+Y)=\\Var(X)+\\Var(Y)$. La disuguaglianza di Čebyšëv, $\\PP(|X-\\mu|\\ge\\varepsilon)\\le\\Var(X)/\\varepsilon^2$, la rende uno strumento per stimare la probabilità di scarti ampi.",
+   "see": [
+    "valore-atteso",
+    "variabile-aleatoria",
+    "indipendenza"
+   ]
+  },
+  {
+   "id": "varieta-affine",
+   "term": "Varietà affine",
+   "branch": "geometria-algebrica",
+   "definition": "Nella terminologia classica, per esempio in Hartshorne, un insieme algebrico irriducibile di $\\mathbb{A}^n$ su un campo $k$ algebricamente chiuso, cioè un insieme algebrico non vuoto che non è unione di due sottoinsiemi algebrici propri. Equivalentemente l'ideale $I(V)$ è primo, ossia l'anello delle coordinate $k[V]=k[x_1,\\dots,x_n]/I(V)$ è un dominio. Esempi: $\\mathbb{A}^n$ stesso e la parabola $y=x^2$; non lo è l'unione $V(xy)$ dei due assi. Alcuni autori chiamano varietà affine qualunque insieme algebrico: occorre sempre verificare la convenzione adottata.",
+   "see": [
+    "insieme-algebrico",
+    "topologia-di-zariski",
+    "ideale"
+   ]
+  },
+  {
+   "id": "verosimiglianza",
+   "term": "Verosimiglianza",
+   "branch": "statistica",
+   "definition": "Dato un modello parametrico con densità $f(x;\\theta)$ e osservazioni i.i.d. $x_1,\\dots,x_n$, la funzione di verosimiglianza è $L(\\theta)=\\prod_{i=1}^nf(x_i;\\theta)$, considerata come funzione del parametro $\\theta$ a dati fissati; la log-verosimiglianza è $\\ell(\\theta)=\\log L(\\theta)$. Non è una densità in $\\theta$: hanno significato solo i rapporti $L(\\theta)/L(\\theta')$, che confrontano quanto bene due valori del parametro spiegano i dati. Massimizzarla produce lo [[g:stimatore|stimatore]] di massima verosimiglianza; la derivata di $\\ell$ rispetto a $\\theta$ è lo score, il cui momento secondo è l'[[g:informazione-di-fisher|informazione di Fisher]].",
+   "see": [
+    "stimatore",
+    "informazione-di-fisher"
+   ]
+  },
+  {
+   "id": "sigma-algebra",
+   "term": "σ-algebra",
+   "branch": "teoria-misura",
+   "definition": "Una σ-algebra su un insieme $X$ è una famiglia $\\mathcal A$ di sottoinsiemi di $X$ tale che: $X\\in\\mathcal A$; se $E\\in\\mathcal A$ allora $X\\setminus E\\in\\mathcal A$; se $E_1,E_2,\\ldots\\in\\mathcal A$ allora $\\bigcup_kE_k\\in\\mathcal A$. Ne segue la chiusura per intersezioni numerabili e differenze. La coppia $(X,\\mathcal A)$ è uno spazio misurabile. Esempi: $\\{\\emptyset,X\\}$, l'insieme delle parti, la σ-algebra di Borel di $\\R^n$ (la più piccola contenente gli aperti), la σ-algebra di Lebesgue. Data una famiglia qualsiasi di insiemi, esiste la più piccola σ-algebra che la contiene. In probabilità i suoi elementi sono gli eventi.",
+   "see": [
+    "misura",
+    "funzione-misurabile",
+    "spazio-di-probabilita"
+   ]
+  }
+ ]
 }

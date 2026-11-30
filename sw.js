@@ -1,6 +1,6 @@
 /* PiMate Daily — service worker: funzionamento offline e notifiche push.
    Ad ogni pubblicazione incrementa CACHE_VERSION per distribuire l'aggiornamento. */
-const CACHE_VERSION = 'v1.0.0';
+const CACHE_VERSION = 'v1.1.0';
 const CORE = `pimate-core-${CACHE_VERSION}`;
 const RUNTIME = `pimate-runtime-${CACHE_VERSION}`;
 
@@ -29,6 +29,7 @@ const CORE_ASSETS = [
   'js/ui.js',
   'data/pills.json',
   'data/glossary.json',
+  'widget/pimate-widget.js',
   'icons/icon.svg',
   'icons/icon-192.png',
   'icons/icon-512.png',

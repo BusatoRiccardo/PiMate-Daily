@@ -73,20 +73,46 @@ export function rich(text, { inline = false } = {}) {
 
   const blocks = s.split(/\n\s*\n/).map((b) => b.replace(/^\n+|\n+$/g, '')).filter((b) => b.trim());
   const html = blocks.map((block) => {
-    const lines = block.split('\n');
-    if (lines.every((l) => /^\s*[-•]\s+/.test(l))) {
-      return `<ul>${lines.map((l) => `<li>${inlineFormat(esc(l.replace(/^\s*[-•]\s+/, '')))}</li>`).join('')}</ul>`;
-    }
-    if (lines.every((l) => /^\s*\d+[.)]\s+/.test(l))) {
-      const start = parseInt(lines[0], 10);
-      return `<ol${start > 1 ? ` start="${start}"` : ''}>${lines.map((l) => `<li>${inlineFormat(esc(l.replace(/^\s*\d+[.)]\s+/, '')))}</li>`).join('')}</ol>`;
-    }
     const trimmed = block.trim();
     const only = trimmed.match(new RegExp(`^${MATH_OPEN}(\\d+)${MATH_OPEN}$`));
     if (only && math[Number(only[1])] && math[Number(only[1])].display) {
       return `<div class="math-block">${trimmed}</div>`;
     }
-    return `<p>${inlineFormat(esc(block)).replace(/\n/g, '<br>')}</p>`;
+    // Analisi riga per riga: un elenco può seguire una riga di testo anche senza riga vuota.
+    let out = '';
+    let para = [];
+    let list = null;
+    const flushPara = () => {
+      if (para.length) out += `<p>${para.map((l) => inlineFormat(esc(l))).join('<br>')}</p>`;
+      para = [];
+    };
+    const flushList = () => {
+      if (list) {
+        const start = list.type === 'ol' && list.start > 1 ? ` start="${list.start}"` : '';
+        out += `<${list.type}${start}>${list.items.map((i) => `<li>${inlineFormat(esc(i))}</li>`).join('')}</${list.type}>`;
+      }
+      list = null;
+    };
+    for (const line of block.split('\n')) {
+      let m;
+      if ((m = line.match(/^\s*[-•]\s+(.*)$/))) {
+        flushPara();
+        if (!list || list.type !== 'ul') { flushList(); list = { type: 'ul', items: [] }; }
+        list.items.push(m[1]);
+      } else if ((m = line.match(/^\s*(\d+)[.)]\s+(.*)$/))) {
+        flushPara();
+        if (!list || list.type !== 'ol') { flushList(); list = { type: 'ol', items: [], start: Number(m[1]) }; }
+        list.items.push(m[2]);
+      } else if (list && /^\s{2,}\S/.test(line)) {
+        list.items[list.items.length - 1] += ` ${line.trim()}`; // continuazione indentata della voce
+      } else {
+        flushList();
+        para.push(line);
+      }
+    }
+    flushPara();
+    flushList();
+    return out;
   }).join('');
   return restoreMath(html, math);
 }

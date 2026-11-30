@@ -775,6 +775,14 @@ body.focus-mode .prose { line-height: 1.72; }
 .aa { color: var(--text-2); font-weight: 600; font-family: var(--serif); }
 .aa.small { font-size: 13px; }
 .aa.big { font-size: 22px; }
+.widget-code {
+  display: block; margin: 8px 0 2px; padding: 10px 12px;
+  border-radius: 10px; background: var(--fill-2);
+  font: 12px/1.45 var(--mono); color: var(--text-2);
+  word-break: break-all; max-height: 5.8em; overflow: hidden;
+  -webkit-user-select: all; user-select: all;
+}
+.code-area { height: auto; padding: 10px 12px; font: 12px/1.45 var(--mono); resize: none; }
 .scale-preview { margin: 12px 0 0; padding: 12px; border-radius: 10px; background: var(--fill-2); }
 input[type="range"] { accent-color: var(--accent-2); width: 100%; height: 28px; }
 .time-input {

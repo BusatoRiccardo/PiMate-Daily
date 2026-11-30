@@ -79,7 +79,9 @@ const branchOf = (p) => app.db.branchById.get(p.branch) || { id: p.branch, name:
 
 function unlocked() { return daily.unlockedSet(store.state); }
 function canRead(id) {
-  return store.state.settings.encyclopedia || app.preview.has(id) || unlocked().has(id);
+  const s = store.state;
+  // Le pillole già lette o salvate restano sempre accessibili.
+  return s.settings.encyclopedia || app.preview.has(id) || !!s.read[id] || !!s.favorites[id] || unlocked().has(id);
 }
 
 function refreshDaily(now = new Date()) {
@@ -933,6 +935,20 @@ function viewSettings(_arg, v) {
     </div>
     <p class="footnote" id="notify-status">${esc(notify.statusText(store.state))}</p>
 
+    <h2 class="group-label">Widget</h2>
+    <div class="group">
+      <div class="cell cell-col">
+        <span class="cell-label">Il tuo codice del widget</span>
+        <code class="widget-code" id="widget-code">${esc(widgetCode())}</code>
+        <div class="ex-actions">
+          <button type="button" class="btn btn-secondary" data-act="copy-code">Copia il codice</button>
+          <button type="button" class="btn btn-plain" data-act="copy-script">Copia lo script</button>
+        </div>
+      </div>
+      <button type="button" class="cell cell-btn" data-open="widget">${icon('telefono')}<span class="cell-label">Come aggiungere il widget</span>${icon('avanti', 'row-chev')}</button>
+    </div>
+    <p class="footnote">Il widget per la schermata Home e la schermata di blocco usa l'app gratuita Scriptable e mostra la stessa pillola dell'app. Se cambi difficoltà o materie preferite, copia di nuovo il codice nel widget.</p>
+
     <h2 class="group-label">Dati</h2>
     <div class="group">
       <button type="button" class="cell cell-btn" data-act="export">${icon('esporta')}<span class="cell-label">Esporta i progressi</span></button>
@@ -951,11 +967,17 @@ function viewSettings(_arg, v) {
     </div>
     <p class="footnote center">PiMate Daily · matematica universitaria, una pillola al giorno.</p>`;
 
+  prefetchWidgetScript();
+
   // Segmenti (tema, difficoltà).
   v.querySelectorAll('[data-set]').forEach((b) => b.addEventListener('click', () => {
     const key = b.dataset.set;
     const val = key === 'difficulty' ? Number(b.dataset.val) : b.dataset.val;
-    store.update((s) => { s.settings[key] = val; });
+    store.update((s) => {
+      s.settings[key] = val;
+      if (key === 'difficulty') daily.recordPrefs(s, app.today);
+    });
+    if (key === 'difficulty') refreshWidgetCode(v);
     v.querySelectorAll(`[data-set="${key}"]`).forEach((x) => x.setAttribute('aria-checked', String(x === b)));
     if (key === 'theme') applyTheme();
   }));
@@ -1010,6 +1032,9 @@ function viewSettings(_arg, v) {
     if (!t) return;
     if (t.dataset.open === 'branches') openBranchPrefs(v);
     else if (t.dataset.open === 'install') openInstallHelp();
+    else if (t.dataset.open === 'widget') openWidgetHelp();
+    else if (t.dataset.act === 'copy-code') copyText(widgetCode(), 'Codice del widget copiato.');
+    else if (t.dataset.act === 'copy-script') copyWidgetScript();
     else if (t.dataset.act === 'test-notify') {
       if (notify.support().permission !== 'granted') {
         try { await Notification.requestPermission(); } catch { /* ignorato */ }
@@ -1078,11 +1103,72 @@ function openBranchPrefs(settingsView) {
       api.body.addEventListener('change', (e) => {
         if (!e.target.matches('input[type=checkbox]')) return;
         if (e.target.checked) sel.add(e.target.value); else sel.delete(e.target.value);
-        store.update((s) => { s.settings.branches = [...sel]; });
+        store.update((s) => { s.settings.branches = [...sel]; daily.recordPrefs(s, app.today); });
         const cv = $('[data-open="branches"] .cell-value', settingsView);
         if (cv) cv.textContent = sel.size ? `${sel.size} selezionate` : 'Nessuna';
+        refreshWidgetCode(settingsView);
       });
     }
+  });
+}
+
+// ---------- Widget (Scriptable) ----------
+const appBaseUrl = () => new URL('./', location.href).href;
+function widgetCode() { return daily.encodeWidgetCode(appBaseUrl(), store.state); }
+function refreshWidgetCode(root) {
+  const el = root && $('#widget-code', root);
+  if (el) el.textContent = widgetCode();
+}
+
+let widgetScriptText = null;
+function prefetchWidgetScript() {
+  if (widgetScriptText) return;
+  fetch('widget/pimate-widget.js').then((r) => (r.ok ? r.text() : null)).then((t) => { if (t) widgetScriptText = t; }).catch(() => {});
+}
+
+async function copyText(text, okMessage) {
+  try {
+    await navigator.clipboard.writeText(text);
+    toast(okMessage);
+  } catch {
+    openSheet({
+      title: 'Copia manualmente',
+      html: `<p class="muted">Tieni premuto sul testo, scegli “Seleziona tutto” e poi “Copia”.</p><textarea class="input code-area" readonly rows="6">${esc(text)}</textarea>`,
+      onMount: (api) => { const ta = $('textarea', api.body); ta.focus(); ta.select(); }
+    });
+  }
+}
+
+function copyWidgetScript() {
+  if (widgetScriptText) { copyText(widgetScriptText, 'Script copiato: incollalo in un nuovo script di Scriptable.'); return; }
+  // Safari richiede che la copia avvenga nel gesto dell'utente: ClipboardItem accetta una promessa.
+  if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write) {
+    const blob = fetch('widget/pimate-widget.js').then((r) => r.text()).then((t) => { widgetScriptText = t; return new Blob([t], { type: 'text/plain' }); });
+    navigator.clipboard.write([new ClipboardItem({ 'text/plain': blob })])
+      .then(() => toast('Script copiato: incollalo in un nuovo script di Scriptable.'))
+      .catch(() => blob.then((b) => b.text()).then((t) => copyText(t, 'Script copiato.')).catch(() => toast('Impossibile scaricare lo script: controlla la connessione.')));
+    return;
+  }
+  fetch('widget/pimate-widget.js').then((r) => r.text()).then((t) => { widgetScriptText = t; copyText(t, 'Script copiato.'); })
+    .catch(() => toast('Impossibile scaricare lo script: controlla la connessione.'));
+}
+
+function openWidgetHelp() {
+  openSheet({
+    title: 'Widget di PiMate',
+    html: `
+      <p class="muted">iOS non consente alle app web di creare widget. Il widget di PiMate usa <b>Scriptable</b>, un'app gratuita dell'App Store che crea widget a partire da uno script.</p>
+      <ol class="steps">
+        <li>Installa <b>Scriptable</b> dall'App Store.</li>
+        <li>Torna qui e tocca <b>Copia lo script</b>. Apri Scriptable, tocca <b>+</b> in alto a destra e incolla. Tocca il titolo in alto, chiamalo <b>PiMate</b> e tocca <b>Fine</b>.</li>
+        <li>Torna qui e tocca <b>Copia il codice</b>.</li>
+        <li>Sulla schermata Home tieni premuto su uno spazio vuoto, tocca <b>Modifica → Aggiungi widget</b>, cerca <b>Scriptable</b>, scegli la dimensione (piccolo, medio o grande) e tocca <b>Aggiungi widget</b>.</li>
+        <li>Tieni premuto sul nuovo widget e scegli <b>Modifica widget</b>: in <b>Script</b> scegli <b>PiMate</b>, in <b>Parameter</b> incolla il codice.</li>
+        <li>Per la schermata di blocco: tieni premuto sulla schermata di blocco, tocca <b>Personalizza → Schermata di blocco</b>, tocca l'area dei widget, aggiungi <b>Scriptable</b> e configuralo allo stesso modo.</li>
+      </ol>
+      <p class="muted">Il widget mostra la pillola del giorno, la branca, la difficoltà e il conto alla rovescia. Toccandolo si apre la pillola in Safari: per registrare letture e statistiche apri PiMate dall'icona π. iOS aggiorna i widget a sua discrezione, di solito poco dopo la mezzanotte.</p>
+      <p class="muted">Se cambi difficoltà o materie preferite, il codice cambia: copialo di nuovo nel parametro del widget.</p>
+      <a class="btn btn-plain btn-wide" href="widget/pimate-widget.js" target="_blank" rel="noopener">Apri lo script in Safari</a>`
   });
 }
 

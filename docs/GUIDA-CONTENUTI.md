@@ -285,8 +285,11 @@ Questi id sono validi come destinazione di `[[g:...]]`. Ogni termine è redatto 
 
 1. Scegli gli argomenti, bilanciando le branche e i livelli. Assegna id nuovi e stabili.
 2. Redigi le pillole e gli eventuali nuovi termini del glossario secondo questa guida.
-3. Aggiungili in coda a `data/pills.json` e `data/glossary.json` con `"group": N`.
-   Non modificare né riordinare gli id esistenti.
+3. Aggiungili in coda a `data/pills.json` e `data/glossary.json` con `"group": N`, e aggiungi in
+   `groups` la voce `{ "id": N, "released": "AAAA-MM-GG" }` con una data **uguale o successiva**
+   al giorno di pubblicazione. Il calendario è riproducibile: le pillole del gruppo entrano nel
+   percorso solo da quella data, così i giorni passati non cambiano, né nell'app né nel widget.
+   Non modificare, rimuovere o riordinare le pillole esistenti e non cambiarne branca o difficoltà.
 4. Avvia un server locale e apri `tools/validate.html`: correggi tutti gli errori segnalati
    (JSON, campi, link, formule KaTeX, grafici).
 5. Rileggi ogni pillola nell'app, con particolare attenzione a ipotesi, calcoli e riferimenti.

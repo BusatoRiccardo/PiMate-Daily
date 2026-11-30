@@ -30,6 +30,7 @@ function blank() {
     pillTime: {},      // id -> secondi dedicati
     lastNotified: null,
     push: null,        // { endpoint, time, timeZone } se sottoscritto a un server Web Push
+    prefsHistory: [],  // [{ from: 'YYYY-MM-DD', difficulty, branches }] — rende il calendario riproducibile
     settings: { ...DEFAULT_SETTINGS }
   };
 }
@@ -66,6 +67,17 @@ export function sanitize(raw) {
   s.pillTime = cleanMap(raw.pillTime, (v) => Number.isFinite(v) && v >= 0);
   if (typeof raw.lastNotified === 'string' && DATE_RE.test(raw.lastNotified)) s.lastNotified = raw.lastNotified;
   if (isObj(raw.push) && typeof raw.push.endpoint === 'string') s.push = { endpoint: raw.push.endpoint, time: String(raw.push.time || ''), timeZone: String(raw.push.timeZone || '') };
+  s.prefsHistory = Array.isArray(raw.prefsHistory)
+    ? raw.prefsHistory
+      .filter((p) => isObj(p) && typeof p.from === 'string' && DATE_RE.test(p.from))
+      .map((p) => ({
+        from: p.from,
+        difficulty: Number.isInteger(p.difficulty) && p.difficulty >= 0 && p.difficulty <= 5 ? p.difficulty : 0,
+        branches: Array.isArray(p.branches) ? p.branches.filter((x) => typeof x === 'string').slice(0, 40).sort() : []
+      }))
+      .sort((a, b) => (a.from < b.from ? -1 : a.from > b.from ? 1 : 0))
+      .slice(-300)
+    : [];
   // Se lastAssigned manca ma esistono assegnazioni, ricostruiscilo.
   const dates = Object.keys(s.assignments).sort();
   if (dates.length) {
