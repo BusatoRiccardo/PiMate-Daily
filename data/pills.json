@@ -1,0 +1,755 @@
+{
+ "version": "1.0.0",
+ "groups": [
+  {
+   "id": 1,
+   "name": "Gruppo 1",
+   "released": "2026-11-30",
+   "note": "Due pillole per ciascuna delle 27 branche."
+  }
+ ],
+ "branches": [
+  {
+   "id": "analisi-1",
+   "name": "Analisi matematica 1",
+   "symbol": "∫",
+   "description": "Numeri reali, successioni, limiti, continuità, calcolo differenziale e integrale in una variabile."
+  },
+  {
+   "id": "analisi-2",
+   "name": "Analisi matematica 2",
+   "symbol": "∂",
+   "description": "Calcolo differenziale in più variabili, ottimizzazione libera e vincolata, integrali multipli, successioni e serie di funzioni."
+  },
+  {
+   "id": "analisi-3",
+   "name": "Analisi matematica 3",
+   "symbol": "∮",
+   "description": "Serie di Fourier, campi vettoriali e forme differenziali, integrali di linea e di superficie, teoremi di Green, Gauss e Stokes."
+  },
+  {
+   "id": "algebra-lineare",
+   "name": "Algebra lineare",
+   "symbol": "λ",
+   "description": "Spazi vettoriali, applicazioni lineari, matrici, determinanti, autovalori, prodotti scalari e forme quadratiche."
+  },
+  {
+   "id": "algebra-astratta",
+   "name": "Algebra astratta",
+   "symbol": "≅",
+   "description": "Anelli, ideali, campi ed estensioni: le strutture algebriche e gli omomorfismi che le collegano."
+  },
+  {
+   "id": "geometria-analitica",
+   "name": "Geometria analitica",
+   "symbol": "⊥",
+   "description": "Rette, piani, coniche e quadriche descritti con coordinate, vettori e matrici."
+  },
+  {
+   "id": "geometria-differenziale",
+   "name": "Geometria differenziale",
+   "symbol": "κ",
+   "description": "Curve e superfici regolari, curvatura e torsione, forme fondamentali e geometria intrinseca."
+  },
+  {
+   "id": "geometria-algebrica",
+   "name": "Geometria algebrica",
+   "symbol": "ℙ",
+   "description": "Luoghi di zeri di polinomi, ideali e topologia di Zariski: il dizionario tra algebra commutativa e geometria."
+  },
+  {
+   "id": "topologia",
+   "name": "Topologia",
+   "symbol": "τ",
+   "description": "Spazi topologici e metrici, continuità, compattezza, connessione, omotopia e gruppo fondamentale."
+  },
+  {
+   "id": "analisi-funzionale",
+   "name": "Analisi funzionale",
+   "symbol": "ℋ",
+   "description": "Spazi di Banach e di Hilbert, operatori lineari, dualità e i grandi teoremi dell'analisi in dimensione infinita."
+  },
+  {
+   "id": "analisi-complessa",
+   "name": "Analisi complessa",
+   "symbol": "ℂ",
+   "description": "Funzioni olomorfe, integrazione su cammini, serie di Laurent, singolarità e teoria dei residui."
+  },
+  {
+   "id": "analisi-numerica",
+   "name": "Analisi numerica",
+   "symbol": "≈",
+   "description": "Algoritmi per approssimare soluzioni: errori, ordine di convergenza, stabilità e condizionamento."
+  },
+  {
+   "id": "teoria-numeri",
+   "name": "Teoria dei numeri",
+   "symbol": "≡",
+   "description": "Divisibilità, numeri primi, congruenze, residui quadratici e aritmetica modulare."
+  },
+  {
+   "id": "teoria-insiemi",
+   "name": "Teoria degli insiemi",
+   "symbol": "ℵ",
+   "description": "Cardinalità, ordini, assiomi di Zermelo–Fraenkel e assioma della scelta con le sue forme equivalenti."
+  },
+  {
+   "id": "teoria-misura",
+   "name": "Teoria della misura",
+   "symbol": "μ",
+   "description": "σ-algebre, misure, funzioni misurabili, integrale di Lebesgue e teoremi di passaggio al limite."
+  },
+  {
+   "id": "teoria-gruppi",
+   "name": "Teoria dei gruppi",
+   "symbol": "⋊",
+   "description": "Gruppi, sottogruppi, quozienti, azioni di gruppo e struttura dei gruppi finiti."
+  },
+  {
+   "id": "teoria-categorie",
+   "name": "Teoria delle categorie",
+   "symbol": "∘",
+   "description": "Oggetti, morfismi, funtori e trasformazioni naturali: il linguaggio comune delle strutture matematiche."
+  },
+  {
+   "id": "teoria-grafi",
+   "name": "Teoria dei grafi",
+   "symbol": "K₅",
+   "description": "Vertici e lati: cammini, connessione, alberi, planarità e colorazioni."
+  },
+  {
+   "id": "logica",
+   "name": "Logica matematica",
+   "symbol": "⊢",
+   "description": "Linguaggi formali, dimostrazioni e modelli: completezza, compattezza, incompletezza."
+  },
+  {
+   "id": "probabilita",
+   "name": "Calcolo delle probabilità",
+   "symbol": "Ω",
+   "description": "Spazi di probabilità, variabili aleatorie, valore atteso, indipendenza e teoremi limite."
+  },
+  {
+   "id": "statistica",
+   "name": "Statistica matematica",
+   "symbol": "σ",
+   "description": "Inferenza dai dati: modelli statistici, stimatori, verosimiglianza, intervalli e test."
+  },
+  {
+   "id": "equazioni-differenziali",
+   "name": "Equazioni differenziali",
+   "symbol": "y′",
+   "description": "Equazioni differenziali ordinarie: esistenza e unicità, metodi risolutivi, comportamento qualitativo delle soluzioni."
+  },
+  {
+   "id": "matematica-discreta",
+   "name": "Matematica discreta",
+   "symbol": "n!",
+   "description": "Combinatoria, principi di conteggio, ricorrenze e funzioni generatrici."
+  },
+  {
+   "id": "matematica-computazionale",
+   "name": "Matematica computazionale",
+   "symbol": "←",
+   "description": "Algoritmi, complessità computazionale e calcolo efficiente su interi, polinomi e segnali."
+  },
+  {
+   "id": "sistemi-dinamici",
+   "name": "Sistemi dinamici",
+   "symbol": "φ",
+   "description": "Evoluzione di sistemi a tempo continuo e discreto: equilibri, stabilità, biforcazioni e caos."
+  },
+  {
+   "id": "calcolo-tensoriale",
+   "name": "Calcolo tensoriale",
+   "symbol": "⊗",
+   "description": "Tensori, leggi di trasformazione, tensore metrico e notazione indiciale."
+  },
+  {
+   "id": "matematica-finanziaria",
+   "name": "Matematica finanziaria",
+   "symbol": "€",
+   "description": "Interesse e valore attuale, rendite, valutazione di strumenti derivati in assenza di arbitraggio."
+  }
+ ],
+ "pills": [
+  {
+   "id": "acx-cauchy-riemann",
+   "group": 1,
+   "title": "Funzioni olomorfe ed equazioni di Cauchy–Riemann",
+   "branch": "analisi-complessa",
+   "difficulty": 2,
+   "readingTime": 10,
+   "prerequisites": [
+    "Numeri complessi in forma algebrica ed esponenziale",
+    "Differenziabilità in $\\R^2$",
+    "Matrice jacobiana"
+   ],
+   "tags": [
+    "olomorfia",
+    "derivata complessa",
+    "Cauchy-Riemann",
+    "funzioni armoniche",
+    "mappe conformi"
+   ],
+   "intro": "La derivata di una funzione complessa si definisce come quella di una funzione reale, come limite del rapporto incrementale; ma ora l'incremento $h$ tende a zero nel piano complesso, da tutte le direzioni contemporaneamente. Questa richiesta è molto più forte della differenziabilità di una mappa da $\\R^2$ in $\\R^2$. Le equazioni di Cauchy–Riemann esprimono esattamente la differenza: il differenziale deve essere una moltiplicazione per un numero complesso, cioè una rotazione composta con un'omotetia. Da questa rigidità discendono le proprietà sorprendenti delle funzioni olomorfe: sono infinitamente derivabili, sono sviluppabili in serie di potenze, e le loro parti reale e immaginaria sono funzioni armoniche.",
+   "definition": "Siano $\\Omega\\subseteq\\C$ aperto, $f\\colon\\Omega\\to\\C$ e $z_0\\in\\Omega$. La funzione $f$ è **derivabile in senso complesso** in $z_0$ se esiste finito il [[g:limite|limite]]\n\n$$f'(z_0)=\\lim_{\\substack{h\\to0\\\\ h\\in\\C\\setminus\\{0\\}}}\\frac{f(z_0+h)-f(z_0)}{h}.$$\n\nLa funzione è [[g:funzione-olomorfa|olomorfa]] in $\\Omega$ se è derivabile in senso complesso in ogni punto di $\\Omega$.\n\nIdentificando $z=x+iy$ con $(x,y)\\in\\R^2$ e scrivendo $f=u+iv$ con $u,v$ reali, $f$ diventa una mappa $(u,v)\\colon\\Omega\\subseteq\\R^2\\to\\R^2$. Le **equazioni di Cauchy–Riemann** in $(x_0,y_0)$ sono\n\n$$u_x=v_y,\\qquad u_y=-v_x,$$\n\ndove le derivate parziali sono calcolate in $(x_0,y_0)$. In forma compatta: $\\dfrac{\\partial f}{\\partial\\bar z}\\coloneqq\\dfrac12\\big(f_x+i\\,f_y\\big)=0$.",
+   "statement": "**Teorema.** Siano $\\Omega\\subseteq\\C$ aperto, $f=u+iv\\colon\\Omega\\to\\C$ e $z_0=x_0+iy_0\\in\\Omega$. Sono equivalenti:\n\n1. $f$ è derivabile in senso complesso in $z_0$;\n2. la mappa $(u,v)$ è [[g:differenziabilita|differenziabile]] in $(x_0,y_0)$ e $u,v$ soddisfano le equazioni di Cauchy–Riemann in $(x_0,y_0)$.\n\nIn tal caso $f'(z_0)=u_x(x_0,y_0)+i\\,v_x(x_0,y_0)=v_y(x_0,y_0)-i\\,u_y(x_0,y_0)$.\n\n**Corollario.** Se $u,v\\in C^1(\\Omega)$ soddisfano le equazioni di Cauchy–Riemann in ogni punto di $\\Omega$, allora $f$ è olomorfa in $\\Omega$.",
+   "explanation": "Una mappa $\\R$-lineare $L\\colon\\R^2\\to\\R^2$ ha matrice $\\begin{pmatrix}p&q\\\\ r&s\\end{pmatrix}$ qualsiasi; è la moltiplicazione per un numero complesso $\\alpha=a+ib$ (cioè è $\\C$-lineare) se e solo se la matrice ha la forma\n\n$$\\begin{pmatrix}a&-b\\\\ b&a\\end{pmatrix}.$$\n\nApplicata alla matrice jacobiana $\\begin{pmatrix}u_x&u_y\\\\ v_x&v_y\\end{pmatrix}$, questa condizione è esattamente il sistema di Cauchy–Riemann. Dunque: derivabile in senso complesso significa differenziabile in senso reale con differenziale $\\C$-lineare. In termini di [[g:applicazione-lineare|applicazioni lineari]], ogni mappa $\\R$-lineare di $\\C$ in sé si scrive $h\\mapsto\\alpha h+\\beta\\bar h$, e l'olomorfia chiede $\\beta=\\partial f/\\partial\\bar z=0$.\n\n**Ruolo delle ipotesi.** Le equazioni di Cauchy–Riemann in un singolo punto, da sole, non bastano: serve la differenziabilità reale (controesempio di $\\sqrt{|xy|}$). Inoltre la derivabilità in un punto isolato non dà l'olomorfia, che richiede la derivabilità in tutto un aperto. Un teorema profondo (Looman–Menchoff) mostra che su un aperto basta che $f$ sia continua, che le derivate parziali esistano ovunque e che soddisfino Cauchy–Riemann in ogni punto; nella pratica si usa il corollario con funzioni $C^1$.\n\n**Conseguenze.** Con la teoria dell'integrazione complessa si dimostra che ogni funzione olomorfa è $C^\\infty$ e analitica. Ne segue che $u$ e $v$ sono armoniche: $\\Delta u=u_{xx}+u_{yy}=v_{yx}-v_{xy}=0$, e analogamente $\\Delta v=0$. Dove $f'(z_0)\\ne0$, le curve di livello di $u$ e di $v$ si intersecano ortogonalmente, perché $\\nabla u\\cdot\\nabla v=u_xv_x+u_yv_y=u_xv_x-v_xu_x=0$.",
+   "proof": "**(1) ⇒ (2).** Sia $\\alpha=f'(z_0)=a+ib$. Per definizione di derivata,\n\n$$f(z_0+h)-f(z_0)-\\alpha h=o(|h|)\\qquad(h\\to0).$$\n\nLa mappa $h\\mapsto\\alpha h$ è $\\R$-lineare: scrivendo $h=h_1+ih_2$ si ha $\\alpha h=(ah_1-bh_2)+i(bh_1+ah_2)$, con matrice $\\begin{pmatrix}a&-b\\\\ b&a\\end{pmatrix}$. Quindi $(u,v)$ è differenziabile in $(x_0,y_0)$ con questo differenziale. Poiché la matrice del differenziale è la jacobiana, $u_x=a=v_y$ e $u_y=-b=-v_x$: valgono le equazioni di Cauchy–Riemann e $f'(z_0)=a+ib=u_x+iv_x$.\n\n**(2) ⇒ (1).** Se $(u,v)$ è differenziabile in $(x_0,y_0)$, si ha $f(z_0+h)-f(z_0)=J h+o(|h|)$, dove $J$ è la matrice jacobiana. Le equazioni di Cauchy–Riemann dicono che $J=\\begin{pmatrix}a&-b\\\\ b&a\\end{pmatrix}$ con $a=u_x$ e $b=v_x$, cioè che $Jh=\\alpha h$ con $\\alpha=a+ib$. Allora\n\n$$\\frac{f(z_0+h)-f(z_0)}{h}-\\alpha=\\frac{o(|h|)}{h}\\longrightarrow0,$$\n\ne quindi $f'(z_0)=\\alpha$. La seconda espressione di $f'(z_0)$ segue dalle equazioni stesse.\n\n**Corollario.** Se $u,v\\in C^1(\\Omega)$, per il [[p:an2-differenziabilita|teorema del differenziale totale]] la mappa $(u,v)$ è differenziabile in ogni punto; con Cauchy–Riemann si applica (2) ⇒ (1) in ogni punto di $\\Omega$.",
+   "example": "**Polinomi.** Per $f(z)=z^2$ si ha $u=x^2-y^2$ e $v=2xy$. Allora $u_x=2x=v_y$ e $u_y=-2y=-v_x$; le funzioni sono $C^1$, quindi $f$ è olomorfa in $\\C$ con $f'(z)=u_x+iv_x=2x+2iy=2z$.\n\n**Esponenziale.** Per $e^z=e^x\\cos y+i\\,e^x\\sin y$ si ha $u_x=e^x\\cos y=v_y$ e $u_y=-e^x\\sin y=-v_x$: $e^z$ è olomorfa in $\\C$, con $(e^z)'=e^x\\cos y+ie^x\\sin y=e^z$.\n\n**Derivabile in un solo punto.** Per $f(z)=|z|^2=x^2+y^2$ si ha $u=x^2+y^2$ e $v=0$. La mappa è differenziabile ovunque in senso reale, ma le equazioni $u_x=2x=0=v_y$ e $u_y=2y=0=-v_x$ valgono solo in $(0,0)$. Dunque $f$ è derivabile in senso complesso soltanto in $z=0$, con $f'(0)=0$, e non è olomorfa in alcun aperto.",
+   "counterexample": "**Il coniugio.** $f(z)=\\bar z=x-iy$ ha $u=x$, $v=-y$, quindi $u_x=1\\ne-1=v_y$: le equazioni di Cauchy–Riemann falliscono ovunque, benché $f$ sia $\\R$-lineare e dunque $C^\\infty$ in senso reale. Il rapporto incrementale $\\bar h/h$ vale $1$ per $h$ reale e $-1$ per $h$ immaginario puro.\n\n**Cauchy–Riemann senza differenziabilità.** Sia $f(x+iy)=\\sqrt{|xy|}$, quindi $u=\\sqrt{|xy|}$ e $v=0$. Poiché $u(x,0)=u(0,y)=0$, nell'origine tutte le derivate parziali sono nulle e le equazioni di Cauchy–Riemann sono soddisfatte. Ma lungo $h=t(1+i)$ con $t>0$ si ha $\\dfrac{f(h)-f(0)}{h}=\\dfrac{t}{t(1+i)}=\\dfrac{1}{1+i}\\ne0$, mentre lungo l'asse reale il rapporto è $0$: $f$ non è derivabile in senso complesso in $0$. Infatti non è nemmeno differenziabile in senso reale.",
+   "geometric": "Se $f'(z_0)=re^{i\\theta}\\ne0$, il differenziale agisce sui vettori infinitesimi come moltiplicazione per $re^{i\\theta}$: una rotazione di angolo $\\theta$ composta con una dilatazione di fattore $r$. Piccoli cerchi centrati in $z_0$ vanno, al primo ordine, in cerchi, e gli angoli fra curve passanti per $z_0$ sono conservati in ampiezza e verso: $f$ è **conforme** in $z_0$. Il coniugio $\\bar z$ è una riflessione: conserva l'ampiezza degli angoli ma ne inverte il verso, coerentemente con la sua non olomorfia. Dove $f'(z_0)=0$ la conformità si perde: $z^2$ raddoppia gli angoli nell'origine.",
+   "applications": "- **Problemi al contorno per l'equazione di Laplace.** Le parti reale e immaginaria di una funzione olomorfa sono armoniche, e le trasformazioni conformi permettono di trasportare problemi in domini complicati su domini semplici: elettrostatica piana, conduzione stazionaria del calore, flussi irrotazionali di fluidi ideali (potenziale complesso, profili alari di Joukowski).\n- **Integrazione complessa.** Il teorema integrale di Cauchy, la formula di Cauchy e il [[p:acx-residui|teorema dei residui]] si basano sull'olomorfia; per funzioni $C^1$ il teorema di Cauchy segue dal [[p:an3-green|teorema di Green]] e dalle equazioni di Cauchy–Riemann.\n- **Costruzione di coniugate armoniche.** Data $u$ armonica su un dominio semplicemente connesso, le equazioni di Cauchy–Riemann determinano $v$ a meno di una costante (si veda l'esercizio).",
+   "connections": [
+    {
+     "pill": "an2-differenziabilita",
+     "note": "La derivabilità complessa è differenziabilità reale con differenziale $\\C$-lineare; il differenziale totale fornisce il criterio pratico."
+    },
+    {
+     "pill": "an3-green",
+     "note": "Per $f$ olomorfa di classe $C^1$, Green e Cauchy–Riemann danno $\\oint f\\,\\dd z=0$ lungo il bordo di un dominio regolare."
+    },
+    {
+     "pill": "acx-residui",
+     "note": "La teoria dell'integrazione delle funzioni olomorfe culmina nel calcolo degli integrali tramite i residui."
+    },
+    {
+     "label": "Funzioni armoniche",
+     "note": "Parte reale e immaginaria di una funzione olomorfa risolvono l'equazione di Laplace $\\Delta u=0$."
+    }
+   ],
+   "exercise": {
+    "question": "Verificare che $u(x,y)=x^3-3xy^2$ è armonica in $\\R^2$ e determinare tutte le funzioni $v$ tali che $f=u+iv$ sia olomorfa in $\\C$. Riconoscere $f$.",
+    "solution": "Si ha $u_{xx}=6x$ e $u_{yy}=-6x$, quindi $\\Delta u=0$. Dalla prima equazione di Cauchy–Riemann, $v_y=u_x=3x^2-3y^2$, dunque $v=3x^2y-y^3+c(x)$. Dalla seconda, $v_x=-u_y=6xy$; ma $v_x=6xy+c'(x)$, quindi $c'(x)=0$ e $c$ è una costante reale. Le soluzioni sono $v=3x^2y-y^3+c$, con $u,v\\in C^1$: per il corollario $f$ è olomorfa. Poiché\n\n$$(x+iy)^3=x^3-3xy^2+i\\,(3x^2y-y^3),$$\n\nsi ha $f(z)=z^3+ic$."
+   },
+   "references": [
+    {
+     "author": "L. V. Ahlfors",
+     "title": "Complex Analysis",
+     "publisher": "McGraw-Hill",
+     "year": 1979,
+     "edition": "3ª ed.",
+     "location": "Cap. 2"
+    },
+    {
+     "author": "E. M. Stein, R. Shakarchi",
+     "title": "Complex Analysis",
+     "publisher": "Princeton University Press",
+     "year": 2003,
+     "location": "Cap. 1"
+    }
+   ]
+  },
+  {
+   "id": "an1-lagrange",
+   "group": 1,
+   "title": "Teorema di Lagrange (del valor medio)",
+   "branch": "analisi-1",
+   "difficulty": 2,
+   "readingTime": 9,
+   "prerequisites": [
+    "Teorema di Weierstrass sui massimi e minimi",
+    "Derivata e teorema di Fermat sui punti di estremo",
+    "Continuità su un intervallo chiuso"
+   ],
+   "tags": [
+    "valor medio",
+    "Rolle",
+    "derivata",
+    "monotonia",
+    "lipschitzianità"
+   ],
+   "intro": "Se un'auto percorre 120 km in un'ora e mezza, la sua velocità media è di 80 km/h: in almeno un istante il tachimetro deve aver segnato esattamente 80 km/h. Il teorema di Lagrange formalizza questa osservazione: per una funzione derivabile, il rapporto incrementale su un intervallo coincide con la derivata in qualche punto interno. È il ponte fra un'informazione globale (l'incremento della funzione) e una locale (la derivata). Da esso discendono fatti usati di continuo: una funzione con derivata nulla su un intervallo è costante, il segno della derivata determina la monotonia, una derivata limitata dà una stima di tipo lipschitziano.",
+   "definition": "Sia $f$ definita in un intorno di $x_0\\in\\R$. La funzione è derivabile in $x_0$ se esiste finito il [[g:limite|limite]] del rapporto incrementale\n\n$$f'(x_0)=\\lim_{h\\to0}\\frac{f(x_0+h)-f(x_0)}{h}.$$\n\nIl numero $f'(x_0)$ è la [[g:derivata|derivata]] di $f$ in $x_0$. Un punto $x_0$ interno al dominio è di massimo locale se $f(x)\\le f(x_0)$ per ogni $x$ in un intorno di $x_0$ (analogamente per il minimo). I punti in cui la derivata si annulla si dicono stazionari: sono i [[g:punto-critico|punti critici]] di una funzione di una variabile.\n\nData $f\\colon[a,b]\\to\\R$, la **retta secante** al grafico negli estremi passa per $(a,f(a))$ e $(b,f(b))$ e ha coefficiente angolare $\\dfrac{f(b)-f(a)}{b-a}$.",
+   "statement": "**Teorema di Rolle.** Siano $a<b$ e $f\\colon[a,b]\\to\\R$ [[g:continuita|continua]] su $[a,b]$, derivabile in $(a,b)$, con $f(a)=f(b)$. Allora esiste $\\xi\\in(a,b)$ tale che $f'(\\xi)=0$.\n\n**Teorema di Lagrange.** Siano $a<b$ e $f\\colon[a,b]\\to\\R$ continua su $[a,b]$ e derivabile in $(a,b)$. Allora esiste $\\xi\\in(a,b)$ tale che\n\n$$f(b)-f(a)=f'(\\xi)\\,(b-a).$$",
+   "explanation": "Le ipotesi sono calibrate con precisione.\n\n- **Continuità sull'intervallo chiuso.** Serve agli estremi: la funzione $f(x)=x$ per $x\\in[0,1)$, $f(1)=0$ è derivabile in $(0,1)$ e ha $f(0)=f(1)$, ma $f'\\equiv1$; il teorema di Rolle fallisce.\n- **Derivabilità solo all'interno.** Negli estremi non serve: $f(x)=\\sqrt x$ su $[0,1]$ non è derivabile in $0$, ma il teorema vale con $\\xi=1/4$, perché $f'(1/4)=1=f(1)-f(0)$.\n- **Derivabilità in ogni punto interno.** Un solo punto angoloso basta a far fallire la tesi (controesempio di $|x|$).\n- **Funzioni a valori reali.** Per $f(t)=e^{it}$ su $[0,2\\pi]$ si ha $f(2\\pi)-f(0)=0$ ma $|f'(t)|=1$ per ogni $t$: per funzioni a valori complessi o vettoriali resta vera solo la disuguaglianza $|f(b)-f(a)|\\le(b-a)\\sup|f'|$.\n\nIl punto $\\xi$ in generale non è unico e non è calcolabile esplicitamente; la forza del teorema sta nel fatto che ne garantisce l'esistenza in $(a,b)$, il che basta a trasferire stime sulla derivata in stime sulla funzione. Conseguenze immediate, per $f$ continua su un intervallo $I$ e derivabile nei punti interni:\n\n1. se $f'=0$ all'interno di $I$, allora $f$ è costante su $I$;\n2. se $f'\\ge0$ (risp. $f'>0$), allora $f$ è crescente (risp. strettamente crescente);\n3. se $|f'|\\le L$, allora $|f(x)-f(y)|\\le L|x-y|$: $f$ è [[g:funzione-lipschitziana|lipschitziana]].\n\nNella prima conseguenza è essenziale che il dominio sia un intervallo: la funzione segno su $\\R\\setminus\\{0\\}$ ha derivata nulla ma non è costante.",
+   "proof": "**Rolle.** La funzione $f$ è continua sul compatto $[a,b]$; per il teorema di Weierstrass assume un massimo $M$ e un minimo $m$. Se $M=m$, $f$ è costante e $f'(\\xi)=0$ per ogni $\\xi\\in(a,b)$. Se $M>m$, poiché $f(a)=f(b)$, almeno uno dei due valori $M$, $m$ è assunto in un punto $\\xi\\in(a,b)$: altrimenti entrambi sarebbero assunti solo negli estremi e varrebbe $M=m$.\n\nSia, per esempio, $f(\\xi)=M$ con $\\xi$ interno (il caso del minimo è analogo). Per $h>0$ piccolo, $\\dfrac{f(\\xi+h)-f(\\xi)}{h}\\le0$; per $h<0$, $\\dfrac{f(\\xi+h)-f(\\xi)}{h}\\ge0$. Poiché $f$ è derivabile in $\\xi$, i limiti destro e sinistro coincidono con $f'(\\xi)$, che risulta quindi $\\le0$ e $\\ge0$: $f'(\\xi)=0$ (teorema di Fermat).\n\n**Lagrange.** Sottraiamo a $f$ la secante: poniamo\n\n$$g(x)=f(x)-\\frac{f(b)-f(a)}{b-a}\\,(x-a).$$\n\nLa funzione $g$ è continua su $[a,b]$ e derivabile in $(a,b)$, con $g(a)=f(a)$ e $g(b)=f(b)-\\big(f(b)-f(a)\\big)=f(a)$. Per il teorema di Rolle esiste $\\xi\\in(a,b)$ con\n\n$$0=g'(\\xi)=f'(\\xi)-\\frac{f(b)-f(a)}{b-a},$$\n\nche è la tesi.",
+   "example": "**Determinazione di $\\xi$.** Sia $f(x)=x^3-3x$ su $[-2,2]$. Si ha $f(-2)=-2$ e $f(2)=2$, quindi la secante ha coefficiente angolare $\\dfrac{2-(-2)}{4}=1$. L'equazione $f'(\\xi)=3\\xi^2-3=1$ dà $\\xi^2=4/3$, cioè $\\xi=\\pm\\dfrac{2}{\\sqrt3}\\approx\\pm1{,}155$: due punti, entrambi in $(-2,2)$. Il punto di Lagrange non è unico.\n\n**Una disuguaglianza.** Per $x>0$ applichiamo il teorema a $\\log(1+t)$ su $[0,x]$: esiste $\\xi\\in(0,x)$ con\n\n$$\\log(1+x)=\\frac{x}{1+\\xi}.$$\n\nPoiché $0<\\xi<x$, si ha $\\dfrac{1}{1+x}<\\dfrac{1}{1+\\xi}<1$, e quindi\n\n$$\\frac{x}{1+x}<\\log(1+x)<x\\qquad(x>0).$$\n\n**Una stima lipschitziana.** Per ogni $x,y\\in\\R$ si ha $\\sin x-\\sin y=\\cos\\xi\\,(x-y)$ per qualche $\\xi$ fra $x$ e $y$, quindi $|\\sin x-\\sin y|\\le|x-y|$.",
+   "counterexample": "Sia $f(x)=|x|$ su $[-1,1]$. La funzione è continua su $[-1,1]$ e derivabile in ogni punto di $(-1,1)$ tranne $x=0$. La secante ha coefficiente angolare $\\dfrac{f(1)-f(-1)}{2}=0$, ma $f'(x)=-1$ per $x<0$ e $f'(x)=1$ per $x>0$: non esiste alcun $\\xi$ con $f'(\\xi)=0$. L'unica ipotesi violata è la derivabilità in un solo punto interno, e questo basta a far cadere la tesi. Geometricamente, il grafico ha uno spigolo in cui la «tangente» passa bruscamente dalla pendenza $-1$ alla pendenza $1$ senza mai essere orizzontale.",
+   "geometric": "Il teorema afferma che esiste un punto interno in cui la retta tangente al grafico è parallela alla retta secante che congiunge gli estremi $(a,f(a))$ e $(b,f(b))$. La dimostrazione ha la stessa lettura: sottraendo la secante, il grafico diventa una curva con estremi alla stessa quota, che deve avere una tangente orizzontale (Rolle). Nel grafico interattivo, muovendo il punto di tangenza $c$ si vede che la tangente diventa parallela alla secante $y=x$ esattamente per $c=\\pm2/\\sqrt3$. In cinematica: la velocità istantanea coincide in qualche istante con la velocità media.",
+   "applications": "- **Studio di funzione.** Il legame fra segno della derivata e monotonia, e l'unicità della primitiva a meno di costanti (base del teorema fondamentale del calcolo), sono conseguenze dirette.\n- **Stime e disuguaglianze.** Disuguaglianze come $|\\sin x-\\sin y|\\le|x-y|$ o $e^x\\ge1+x$ si ottengono controllando la derivata.\n- **Formula di Taylor.** Iterando l'argomento di Rolle si ottiene il resto di Lagrange $\\dfrac{f^{(n+1)}(\\xi)}{(n+1)!}(x-x_0)^{n+1}$.\n- **Equazioni differenziali e analisi numerica.** Una derivata limitata implica la condizione di Lipschitz richiesta dal [[p:ed-cauchy-lipschitz|teorema di Cauchy–Lipschitz]]; il teorema di Lagrange è anche lo strumento base per stimare l'errore nei metodi iterativi, come il [[p:num-newton|metodo di Newton]].",
+   "connections": [
+    {
+     "pill": "an1-zeri",
+     "note": "Entrambi i teoremi si basano sulla completezza di $\\R$; qui interviene tramite il teorema di Weierstrass sui massimi e minimi."
+    },
+    {
+     "pill": "an2-differenziabilita",
+     "note": "Applicato lungo i segmenti coordinati, il teorema di Lagrange è il cuore della dimostrazione del teorema del differenziale totale."
+    },
+    {
+     "pill": "ed-cauchy-lipschitz",
+     "note": "Una derivata parziale limitata rispetto alla variabile di stato implica la lipschitzianità richiesta per esistenza e unicità."
+    },
+    {
+     "label": "Teorema di Cauchy (del valor medio)",
+     "note": "Generalizzazione a due funzioni: $(f(b)-f(a))\\,g'(\\xi)=(g(b)-g(a))\\,f'(\\xi)$; da esso si ricava la regola di de l'Hôpital."
+    }
+   ],
+   "exercise": {
+    "question": "Siano $0<a<b$. Dimostrare che\n\n$$\\frac{b-a}{b}<\\log\\frac{b}{a}<\\frac{b-a}{a}.$$",
+    "solution": "La funzione $\\log$ è continua su $[a,b]$ e derivabile in $(a,b)$, con derivata $1/x$. Per il teorema di Lagrange esiste $\\xi\\in(a,b)$ tale che\n\n$$\\log b-\\log a=\\frac{b-a}{\\xi}.$$\n\nPoiché $a<\\xi<b$, si ha $\\dfrac1b<\\dfrac1\\xi<\\dfrac1a$; moltiplicando per $b-a>0$ si ottiene la tesi, ricordando che $\\log b-\\log a=\\log\\dfrac ba$."
+   },
+   "references": [
+    {
+     "author": "W. Rudin",
+     "title": "Principles of Mathematical Analysis",
+     "publisher": "McGraw-Hill",
+     "year": 1976,
+     "edition": "3ª ed.",
+     "location": "Cap. 5"
+    },
+    {
+     "author": "E. Giusti",
+     "title": "Analisi matematica 1",
+     "publisher": "Bollati Boringhieri"
+    }
+   ],
+   "plot": {
+    "caption": "Grafico di $f(x)=x^3-3x$, secante $y=x$ tra $A=(-2,-2)$ e $B=(2,2)$ e tangente nel punto di ascissa $c$",
+    "x": [
+     -2.8,
+     2.8
+    ],
+    "y": [
+     -4,
+     4
+    ],
+    "param": {
+     "name": "c",
+     "label": "Punto di tangenza $c$",
+     "min": -2,
+     "max": 2,
+     "step": 0.01,
+     "value": 0.5
+    },
+    "functions": [
+     {
+      "expr": "x*x*x - 3*x",
+      "label": "$f(x)=x^3-3x$"
+     },
+     {
+      "expr": "x",
+      "label": "secante",
+      "muted": true
+     },
+     {
+      "expr": "c*c*c - 3*c + (3*c*c - 3)*(x - c)",
+      "label": "tangente in $c$"
+     }
+    ],
+    "points": [
+     {
+      "x": "-2",
+      "y": "-2",
+      "label": "A"
+     },
+     {
+      "x": "2",
+      "y": "2",
+      "label": "B"
+     },
+     {
+      "x": "c",
+      "y": "c*c*c - 3*c",
+      "label": "P"
+     }
+    ]
+   }
+  },
+  {
+   "id": "an1-zeri",
+   "group": 1,
+   "title": "Teorema degli zeri e dei valori intermedi",
+   "branch": "analisi-1",
+   "difficulty": 1,
+   "readingTime": 9,
+   "prerequisites": [
+    "Assioma di completezza di $\\R$",
+    "Funzioni continue su un intervallo",
+    "Successioni monotone e limitate"
+   ],
+   "tags": [
+    "continuità",
+    "Bolzano",
+    "bisezione",
+    "valori intermedi",
+    "completezza"
+   ],
+   "intro": "Se una funzione continua è negativa in un punto e positiva in un altro, il suo grafico deve attraversare l'asse delle ascisse: una curva tracciata «senza staccare la penna» non può saltare da sotto a sopra l'asse. Questa intuizione, che sembra ovvia, è in realtà un teorema che dipende in modo essenziale dalla completezza dei numeri reali: sui razionali è falsa. Il teorema degli zeri, dovuto a Bolzano, è uno dei primi risultati di pura esistenza dell'analisi: garantisce che un'equazione ha una soluzione senza fornirla esplicitamente. La sua dimostrazione per bisezione, però, è anche un algoritmo che approssima lo zero con precisione arbitraria.",
+   "definition": "Sia $I\\subseteq\\R$ un intervallo e $f\\colon I\\to\\R$. La funzione $f$ è [[g:continuita|continua]] in $x_0\\in I$ se per ogni $\\varepsilon>0$ esiste $\\delta>0$ tale che $|f(x)-f(x_0)|<\\varepsilon$ per ogni $x\\in I$ con $|x-x_0|<\\delta$; equivalentemente, se $f(x_n)\\to f(x_0)$ per ogni successione $(x_n)\\subseteq I$ con [[g:limite|limite]] $x_0$. La funzione è continua su $I$ se è continua in ogni punto di $I$.\n\nUno **zero** di $f$ è un punto $c\\in I$ tale che $f(c)=0$.\n\n**Assioma di completezza.** Ogni sottoinsieme non vuoto e superiormente limitato di $\\R$ ammette [[g:estremo-superiore|estremo superiore]] in $\\R$. Ne segue che ogni successione monotona e limitata di numeri reali è convergente (al suo estremo superiore se crescente, al suo estremo inferiore se decrescente).",
+   "statement": "**Teorema degli zeri (Bolzano).** Siano $a<b$ e $f\\colon[a,b]\\to\\R$ continua, con $f(a)\\,f(b)<0$. Allora esiste $c\\in(a,b)$ tale che $f(c)=0$.\n\n**Teorema dei valori intermedi.** Sia $I\\subseteq\\R$ un intervallo e $f\\colon I\\to\\R$ continua. Se $x_1,x_2\\in I$ e $y$ è un numero compreso tra $f(x_1)$ e $f(x_2)$, allora esiste $c$ compreso tra $x_1$ e $x_2$ tale che $f(c)=y$. Di conseguenza l'immagine $f(I)$ è un intervallo.",
+   "explanation": "Ciascuna ipotesi è indispensabile.\n\n- **Continuità su tutto $[a,b]$.** Basta un solo punto di salto perché la funzione passi da valori negativi a valori positivi senza annullarsi (vedi il controesempio).\n- **Il dominio è un intervallo.** La funzione uguale a $-1$ su $[0,1]$ e a $1$ su $[2,3]$ è continua sul suo dominio e cambia segno, ma non ha zeri: il dominio è «spezzato».\n- **Completezza.** Su $\\Q$ il teorema è falso: la dimostrazione costruisce lo zero come limite di una successione, e serve che il limite esista nell'insieme in cui si lavora.\n\nIl teorema non dice né quanti zeri ci sono né dove si trovano. Se però $f$ è anche strettamente monotona, lo zero è unico. La condizione $f(a)f(b)<0$ è sufficiente ma non necessaria: $x^2$ si annulla in $[-1,1]$ senza cambiare segno.\n\nIl teorema dei valori intermedi è un corollario immediato: basta applicare il teorema degli zeri a $g(x)=f(x)-y$. Esso afferma che una funzione continua non può «saltare» valori.\n\nDal punto di vista topologico, il teorema esprime il fatto che l'immagine continua di un insieme connesso è connessa e che i sottoinsiemi connessi di $\\R$ sono esattamente gli intervalli: è la manifestazione unidimensionale della [[g:connessione|connessione]]. La completezza di $\\R$ è proprio ciò che rende connessi gli intervalli.",
+   "proof": "**Teorema degli zeri.** A meno di sostituire $f$ con $-f$, possiamo supporre $f(a)<0<f(b)$. Costruiamo per induzione intervalli $[a_n,b_n]$ con $f(a_n)<0<f(b_n)$. Poniamo $a_0=a$, $b_0=b$. Dato $[a_n,b_n]$, sia $m_n=(a_n+b_n)/2$.\n\n- Se $f(m_n)=0$, abbiamo trovato lo zero $c=m_n$, che sta in $(a,b)$ perché $a\\le a_n<m_n<b_n\\le b$.\n- Se $f(m_n)<0$, poniamo $a_{n+1}=m_n$ e $b_{n+1}=b_n$.\n- Se $f(m_n)>0$, poniamo $a_{n+1}=a_n$ e $b_{n+1}=m_n$.\n\nSe il procedimento non si arresta, otteniamo una successione $(a_n)$ crescente, una successione $(b_n)$ decrescente, con $a_n<b_n$, $b_n-a_n=(b-a)/2^n$ e $f(a_n)<0<f(b_n)$ per ogni $n$.\n\nLa successione $(a_n)$ è crescente e limitata superiormente da $b$: per la completezza di $\\R$ converge a un numero $c\\in[a,b]$. Poiché $b_n=a_n+(b-a)/2^n$, anche $b_n\\to c$. Per la continuità di $f$ in $c$ si ha $f(a_n)\\to f(c)$ e $f(b_n)\\to f(c)$. Passando al limite nelle disuguaglianze $f(a_n)<0$ e $f(b_n)>0$ si ottiene $f(c)\\le 0$ e $f(c)\\ge 0$, cioè $f(c)=0$. Infine $c\\ne a$ e $c\\ne b$ perché $f(a)\\ne 0\\ne f(b)$; quindi $c\\in(a,b)$.\n\n**Valori intermedi.** Supponiamo $x_1<x_2$ (il caso $x_1=x_2$ è banale) e $y$ strettamente compreso tra $f(x_1)$ e $f(x_2)$ (se $y$ coincide con uno dei due valori non c'è nulla da dimostrare). Poiché $I$ è un intervallo, $[x_1,x_2]\\subseteq I$. La funzione $g(x)=f(x)-y$ è continua su $[x_1,x_2]$ e $g(x_1)\\,g(x_2)<0$; per il teorema degli zeri esiste $c\\in(x_1,x_2)$ con $g(c)=0$, cioè $f(c)=y$. Dunque $f(I)$ contiene, insieme a due suoi punti, tutti i punti compresi fra essi: questa proprietà caratterizza gli intervalli di $\\R$.",
+   "example": "Consideriamo $f(x)=x^3+x-1$ su $[0,1]$. Si ha $f(0)=-1<0$ e $f(1)=1>0$, e $f$ è continua: esiste uno zero in $(0,1)$. È unico, perché $f'(x)=3x^2+1>0$ e quindi $f$ è strettamente crescente.\n\nApplichiamo la bisezione:\n\n1. $m=0{,}5$: $f(0{,}5)=0{,}125+0{,}5-1=-0{,}375<0$, nuovo intervallo $[0{,}5;\\,1]$.\n2. $m=0{,}75$: $f(0{,}75)=0{,}421875+0{,}75-1=0{,}171875>0$, nuovo intervallo $[0{,}5;\\,0{,}75]$.\n3. $m=0{,}625$: $f(0{,}625)=0{,}244140625+0{,}625-1\\approx-0{,}1309<0$, nuovo intervallo $[0{,}625;\\,0{,}75]$.\n4. $m=0{,}6875$: $f(0{,}6875)\\approx 0{,}3250+0{,}6875-1\\approx 0{,}0125>0$, nuovo intervallo $[0{,}625;\\,0{,}6875]$.\n\nLo zero vale circa $0{,}68233$. Dopo $n$ passi l'errore commesso prendendo un estremo dell'intervallo è al più $(b-a)/2^n=2^{-n}$: per un errore inferiore a $10^{-6}$ bastano $n=20$ passi, perché $2^{20}=1\\,048\\,576>10^6$.",
+   "counterexample": "**Senza completezza.** Sia $f(x)=x^2-2$ definita su $[0,2]\\cap\\Q$. È continua (restrizione di un polinomio), $f(0)=-2<0$ e $f(2)=2>0$, ma non esiste $c\\in\\Q$ con $c^2=2$, perché $\\sqrt2$ è irrazionale. Nella dimostrazione, la successione crescente $(a_n)$ converge in $\\R$ a $\\sqrt2\\notin\\Q$: in $\\Q$ manca il limite.\n\n**Senza continuità.** Su $[-1,1]$ sia $f(x)=-1$ per $x<0$ e $f(x)=1$ per $x\\ge0$. Si ha $f(-1)f(1)=-1<0$, ma $f$ non si annulla mai: il salto in $0$ permette di cambiare segno senza passare per lo zero.",
+   "geometric": "Il grafico di una funzione continua su un intervallo è una curva senza strappi che congiunge il punto $(a,f(a))$, situato sotto l'asse delle ascisse, con il punto $(b,f(b))$, situato sopra: la curva deve tagliare l'asse in almeno un punto. Nella forma dei valori intermedi: ogni retta orizzontale $y=k$, con $k$ compreso tra $f(x_1)$ e $f(x_2)$, interseca il grafico ristretto all'intervallo di estremi $x_1$ e $x_2$. La bisezione corrisponde a «stringere» lo zero in una sequenza di rettangoli sempre più stretti, di base dimezzata a ogni passo.",
+   "applications": "- **Radici di polinomi.** Ogni polinomio reale di grado dispari ha almeno una radice reale: i limiti a $\\pm\\infty$ hanno segni opposti, quindi il polinomio cambia segno su un intervallo abbastanza grande.\n- **Metodo di bisezione.** In analisi numerica è il metodo più robusto per risolvere $f(x)=0$: converge sempre, anche se lentamente (l'errore si dimezza a ogni passo). Viene spesso usato per avvicinarsi allo zero prima di passare al [[p:num-newton|metodo di Newton]].\n- **Punti fissi.** Ogni funzione continua $f\\colon[0,1]\\to[0,1]$ ha un punto fisso: si ha $g(0)\\ge0\\ge g(1)$ per $g(x)=f(x)-x$; se una delle due disuguaglianze è un'uguaglianza il punto fisso è un estremo, altrimenti si applica il teorema degli zeri a $g$.\n- **Funzioni inverse.** Una funzione continua e strettamente monotona su un intervallo ha per immagine un intervallo; da qui segue che la sua inversa è continua.",
+   "connections": [
+    {
+     "pill": "an1-lagrange",
+     "note": "Un altro teorema fondamentale sulle funzioni continue su un intervallo chiuso, che sfrutta anch'esso la completezza di $\\R$ (tramite il teorema di Weierstrass)."
+    },
+    {
+     "pill": "num-newton",
+     "note": "La bisezione converge sempre ma linearmente; il metodo di Newton converge quadraticamente vicino a uno zero semplice: spesso si usano insieme."
+    },
+    {
+     "pill": "afu-contrazioni",
+     "note": "Un altro teorema di esistenza costruttivo: il punto fisso si ottiene come limite di iterate, con una stima esplicita dell'errore."
+    },
+    {
+     "label": "Connessione",
+     "note": "Il teorema degli zeri è il caso unidimensionale del fatto che l'immagine continua di uno spazio connesso è connessa."
+    }
+   ],
+   "exercise": {
+    "question": "Sia $f\\colon[0,1]\\to\\R$ continua con $f(0)=f(1)$. Dimostrare che esiste $x\\in[0,\\tfrac12]$ tale che $f(x+\\tfrac12)=f(x)$.",
+    "solution": "Consideriamo $g(x)=f(x+\\tfrac12)-f(x)$, continua su $[0,\\tfrac12]$. Si ha\n\n$$g(0)+g(\\tfrac12)=\\big(f(\\tfrac12)-f(0)\\big)+\\big(f(1)-f(\\tfrac12)\\big)=f(1)-f(0)=0.$$\n\nSe $g(0)=0$, basta prendere $x=0$. Altrimenti $g(\\tfrac12)=-g(0)$ e quindi $g(0)\\,g(\\tfrac12)=-g(0)^2<0$: per il teorema degli zeri esiste $x\\in(0,\\tfrac12)$ con $g(x)=0$, cioè $f(x+\\tfrac12)=f(x)$. Interpretazione: se in un percorso di un'ora si torna alla quota di partenza, ci sono due istanti a distanza di mezz'ora con la stessa quota."
+   },
+   "references": [
+    {
+     "author": "W. Rudin",
+     "title": "Principles of Mathematical Analysis",
+     "publisher": "McGraw-Hill",
+     "year": 1976,
+     "edition": "3ª ed.",
+     "location": "Cap. 4"
+    },
+    {
+     "author": "E. Giusti",
+     "title": "Analisi matematica 1",
+     "publisher": "Bollati Boringhieri"
+    }
+   ]
+  },
+  {
+   "id": "an2-differenziabilita",
+   "group": 1,
+   "title": "Differenziabilità in ℝⁿ e teorema del differenziale totale",
+   "branch": "analisi-2",
+   "difficulty": 2,
+   "readingTime": 10,
+   "prerequisites": [
+    "Limiti e continuità in $\\R^n$",
+    "Derivate parziali e direzionali",
+    "Teorema di Lagrange in una variabile"
+   ],
+   "tags": [
+    "differenziale",
+    "derivate parziali",
+    "gradiente",
+    "piano tangente",
+    "classe C1"
+   ],
+   "intro": "In una variabile essere derivabili significa ammettere una buona approssimazione lineare: vicino a $x_0$, $f(x_0+h)\\approx f(x_0)+f'(x_0)h$. In più variabili le derivate parziali osservano la funzione soltanto lungo le direzioni degli assi e possono esistere anche quando la funzione non è nemmeno continua. Il concetto corretto è la differenziabilità: un'approssimazione lineare con errore trascurabile rispetto a $\\lVert h\\rVert$ simultaneamente in tutte le direzioni. Verificarla dalla definizione è spesso laborioso; il teorema del differenziale totale fornisce un criterio semplice, basato sulla continuità delle derivate parziali, che si applica alla grande maggioranza delle funzioni che si incontrano.",
+   "definition": "Siano $A\\subseteq\\R^n$ aperto, $f\\colon A\\to\\R$ e $x_0\\in A$. La funzione $f$ è **differenziabile** in $x_0$ se esiste un'[[g:applicazione-lineare|applicazione lineare]] $L\\colon\\R^n\\to\\R$ tale che\n\n$$\\lim_{h\\to0}\\frac{f(x_0+h)-f(x_0)-L(h)}{\\lVert h\\rVert}=0.$$\n\nL'applicazione $L=\\dd f(x_0)$ si chiama differenziale di $f$ in $x_0$ (si veda [[g:differenziabilita|differenziabilità]]).\n\nLa **derivata parziale** $i$-esima è $\\dfrac{\\partial f}{\\partial x_i}(x_0)=\\displaystyle\\lim_{t\\to0}\\frac{f(x_0+te_i)-f(x_0)}{t}$, dove $e_i$ è l'$i$-esimo vettore della base canonica; sostituendo $e_i$ con un versore $v$ si ottiene la derivata direzionale $D_vf(x_0)$. Il [[g:gradiente|gradiente]] è il vettore $\\nabla f(x_0)=\\big(\\partial_1f(x_0),\\dots,\\partial_nf(x_0)\\big)$. Si dice che $f\\in C^1(A)$ se tutte le derivate parziali esistono e sono continue in $A$.",
+   "statement": "**Proprietà del differenziale.** Se $f$ è differenziabile in $x_0$, allora $f$ è continua in $x_0$, ammette derivata direzionale lungo ogni versore $v$, e\n\n$$\\dd f(x_0)(h)=\\nabla f(x_0)\\cdot h,\\qquad D_vf(x_0)=\\nabla f(x_0)\\cdot v.$$\n\n**Teorema del differenziale totale.** Siano $A\\subseteq\\R^n$ aperto, $f\\colon A\\to\\R$ e $x_0\\in A$. Supponiamo che esista un intorno $U\\subseteq A$ di $x_0$ in cui esistono tutte le derivate parziali $\\partial_1f,\\dots,\\partial_nf$, e che queste siano continue nel punto $x_0$. Allora $f$ è differenziabile in $x_0$. In particolare ogni $f\\in C^1(A)$ è differenziabile in ogni punto di $A$.",
+   "explanation": "Fra le varie nozioni vale la catena di implicazioni\n\n$$C^1\\ \\Longrightarrow\\ \\text{differenziabile}\\ \\Longrightarrow\\ \\text{continua e con tutte le derivate direzionali}\\ \\Longrightarrow\\ \\text{derivate parziali},$$\n\ne nessuna si inverte.\n\n- $f(x,y)=\\dfrac{xy}{x^2+y^2}$ (con $f(0,0)=0$) ha derivate parziali nell'origine ma non è continua (controesempio).\n- $f(x,y)=\\dfrac{x^2y}{x^4+y^2}$ (con $f(0,0)=0$) ha tutte le derivate direzionali nell'origine, ma lungo la parabola $y=x^2$ vale costantemente $1/2$: non è continua in $(0,0)$.\n- $f(x)=\\lVert x\\rVert^2\\sin(1/\\lVert x\\rVert)$ (con $f(0)=0$) è differenziabile nell'origine, perché $|f(h)|\\le\\lVert h\\rVert^2$, ma le sue derivate parziali non sono continue in $0$.\n\nL'ultimo esempio mostra che il teorema del differenziale totale dà una condizione **sufficiente**, non necessaria.\n\nRuolo delle ipotesi: l'esistenza delle derivate parziali in un intorno serve per applicare il teorema di Lagrange in una variabile lungo segmenti paralleli agli assi; la continuità in $x_0$ serve per sostituire le derivate calcolate in punti intermedi con quelle calcolate in $x_0$. L'idea chiave è scomporre l'incremento totale in una somma di incrementi lungo una coordinata alla volta.\n\nIn pratica: le funzioni costruite con operazioni elementari a partire da funzioni $C^1$ sono $C^1$ dove definite, quindi differenziabili. La definizione va usata solo nei punti «sospetti», tipicamente dove la formula cambia o il denominatore si annulla.",
+   "proof": "**Proprietà.** Se $f$ è differenziabile, $f(x_0+h)-f(x_0)=L(h)+o(\\lVert h\\rVert)\\to0$, quindi $f$ è continua in $x_0$. Ponendo $h=tv$ con $t\\to0$ si ottiene $\\dfrac{f(x_0+tv)-f(x_0)}{t}\\to L(v)$; con $v=e_i$ si trova $L(e_i)=\\partial_if(x_0)$ e, per linearità, $L(h)=\\nabla f(x_0)\\cdot h$.\n\n**Teorema del differenziale totale.** Trattiamo il caso $n=2$; il caso generale è identico, con $n$ passi invece di due. Sia $x_0=(a,b)$ e sia $r>0$ tale che la palla $B(x_0,r)$ sia contenuta in $U$. Per $h=(h_1,h_2)$ con $\\lVert h\\rVert<r$ scriviamo\n\n$$f(a+h_1,b+h_2)-f(a,b)=\\big[f(a+h_1,b+h_2)-f(a+h_1,b)\\big]+\\big[f(a+h_1,b)-f(a,b)\\big].$$\n\nI segmenti da $(a,b)$ a $(a+h_1,b)$ e da $(a+h_1,b)$ a $(a+h_1,b+h_2)$ sono contenuti in $B(x_0,r)$. La funzione $t\\mapsto f(a+t,b)$ è derivabile su tutto l'intervallo di estremi $0$ e $h_1$, con derivata $\\partial_xf(a+t,b)$; per il teorema di Lagrange esiste $\\theta_1\\in(0,1)$ con\n\n$$f(a+h_1,b)-f(a,b)=\\partial_xf(\\xi_1)\\,h_1,\\qquad \\xi_1=(a+\\theta_1h_1,\\,b).$$\n\nAnalogamente esiste $\\theta_2\\in(0,1)$ con $f(a+h_1,b+h_2)-f(a+h_1,b)=\\partial_yf(\\xi_2)\\,h_2$, dove $\\xi_2=(a+h_1,\\,b+\\theta_2h_2)$. Posto $L(h)=\\partial_xf(x_0)h_1+\\partial_yf(x_0)h_2$, si ottiene\n\n$$\\frac{|f(x_0+h)-f(x_0)-L(h)|}{\\lVert h\\rVert}\\le\\big|\\partial_xf(\\xi_1)-\\partial_xf(x_0)\\big|+\\big|\\partial_yf(\\xi_2)-\\partial_yf(x_0)\\big|,$$\n\nperché $|h_i|\\le\\lVert h\\rVert$. Poiché $\\lVert\\xi_i-x_0\\rVert\\le\\lVert h\\rVert$, per $h\\to0$ si ha $\\xi_i\\to x_0$ e, per la continuità delle derivate parziali in $x_0$, il secondo membro tende a $0$.",
+   "example": "Sia $f(x,y)=e^x\\sin y+x^2y$. Le derivate parziali\n\n$$\\partial_xf=e^x\\sin y+2xy,\\qquad \\partial_yf=e^x\\cos y+x^2$$\n\nesistono e sono continue su tutto $\\R^2$: $f\\in C^1(\\R^2)$ e quindi è differenziabile in ogni punto.\n\nNell'origine: $f(0,0)=0$ e $\\nabla f(0,0)=(0,1)$. Il piano tangente al grafico è $z=y$. La derivata direzionale lungo $v=\\big(\\tfrac1{\\sqrt2},\\tfrac1{\\sqrt2}\\big)$ vale $\\nabla f(0,0)\\cdot v=\\tfrac1{\\sqrt2}\\approx0{,}707$.\n\nApprossimazione lineare: $f(0{,}1;\\,0{,}2)\\approx 0+0\\cdot0{,}1+1\\cdot0{,}2=0{,}2$. Il valore esatto è $e^{0{,}1}\\sin(0{,}2)+0{,}002\\approx 1{,}10517\\cdot0{,}19867+0{,}002\\approx0{,}2216$. L'errore, circa $0{,}022$, è dell'ordine di $\\lVert h\\rVert^2=0{,}05$, in accordo con il fatto che è $o(\\lVert h\\rVert)$ (qui $\\lVert h\\rVert\\approx0{,}224$).",
+   "counterexample": "Sia $f(x,y)=\\dfrac{xy}{x^2+y^2}$ per $(x,y)\\ne(0,0)$ e $f(0,0)=0$. Poiché $f(x,0)=0$ e $f(0,y)=0$ per ogni $x$ e $y$, le derivate parziali in $(0,0)$ esistono e sono nulle. Tuttavia lungo la retta $y=mx$ si ha $f(x,mx)=\\dfrac{m}{1+m^2}$, costante e diversa da $0$ per $m\\ne0$: $f$ non è continua nell'origine, quindi non è differenziabile.\n\nLe derivate parziali esistono in tutto $\\R^2$, ma non sono continue in $(0,0)$: per esempio $\\partial_xf(x,y)=\\dfrac{y(y^2-x^2)}{(x^2+y^2)^2}$ e $\\partial_xf(0,y)=1/y$, che non è limitata vicino all'origine. È proprio l'ipotesi di continuità del teorema a mancare.",
+   "geometric": "Per $n=2$, la differenziabilità in $(x_0,y_0)$ significa che il grafico di $f$ ammette un piano tangente non verticale\n\n$$z=f(x_0,y_0)+\\nabla f(x_0,y_0)\\cdot(x-x_0,\\,y-y_0),$$\n\nche approssima la superficie con errore infinitesimo di ordine superiore alla distanza dal punto. Il gradiente indica la direzione di massima crescita, è ortogonale alle curve di livello e la sua norma è la massima pendenza. Nel controesempio, il grafico vicino all'origine contiene semirette orizzontali a quote diverse, comprese tra $-1/2$ e $1/2$: nessun piano può approssimarlo.",
+   "applications": "- **Regola della catena.** La formula $\\nabla(f\\circ\\gamma)$ e, più in generale, la derivazione di funzioni composte richiedono la differenziabilità, non la sola esistenza delle derivate parziali.\n- **Approssimazione lineare e propagazione degli errori** in fisica e ingegneria.\n- **Ottimizzazione.** Nei [[g:punto-critico|punti critici]] il gradiente si annulla; la classificazione al secondo ordine usa la [[g:matrice-hessiana|matrice hessiana]], e i metodi di discesa del gradiente si basano sull'approssimazione lineare.\n- **Teoremi della funzione implicita e inversa**, e quindi i [[p:an2-moltiplicatori|moltiplicatori di Lagrange]], richiedono funzioni di classe $C^1$: il teorema del differenziale totale garantisce che queste siano differenziabili.",
+   "connections": [
+    {
+     "pill": "an1-lagrange",
+     "note": "Il teorema del valor medio in una variabile, applicato lungo segmenti paralleli agli assi, è lo strumento chiave della dimostrazione."
+    },
+    {
+     "pill": "an2-moltiplicatori",
+     "note": "Gli estremi vincolati si studiano con funzioni di classe $C^1$, differenziabili grazie a questo teorema."
+    },
+    {
+     "pill": "acx-cauchy-riemann",
+     "note": "La derivabilità in senso complesso equivale alla differenziabilità reale più le equazioni di Cauchy–Riemann."
+    }
+   ],
+   "exercise": {
+    "question": "Sia $f(x,y)=\\dfrac{x^2y}{x^2+y^2}$ per $(x,y)\\ne(0,0)$ e $f(0,0)=0$. Mostrare che $f$ è continua in $(0,0)$ e ha tutte le derivate direzionali, ma non è differenziabile in $(0,0)$.",
+    "solution": "**Continuità.** Poiché $x^2\\le x^2+y^2$, si ha $|f(x,y)|\\le|y|\\to0$.\n\n**Derivate direzionali.** Per un versore $v=(a,b)$ e $t\\ne0$ si ha $f(ta,tb)=\\dfrac{t^3a^2b}{t^2(a^2+b^2)}=ta^2b$, quindi $D_vf(0,0)=a^2b$. In particolare $\\partial_xf(0,0)=0$ e $\\partial_yf(0,0)=0$.\n\n**Non differenziabilità.** Se $f$ fosse differenziabile, il differenziale sarebbe $L=\\nabla f(0,0)\\cdot h=0$ e dovrebbe valere $D_vf(0,0)=\\nabla f(0,0)\\cdot v=0$ per ogni $v$. Ma per $v=\\big(\\tfrac1{\\sqrt2},\\tfrac1{\\sqrt2}\\big)$ si ha $D_vf(0,0)=\\tfrac12\\cdot\\tfrac1{\\sqrt2}=\\tfrac{1}{2\\sqrt2}\\ne0$. Equivalentemente, la mappa $v\\mapsto D_vf(0,0)=a^2b$ non è lineare."
+   },
+   "references": [
+    {
+     "author": "W. Rudin",
+     "title": "Principles of Mathematical Analysis",
+     "publisher": "McGraw-Hill",
+     "year": 1976,
+     "edition": "3ª ed.",
+     "location": "Cap. 9"
+    },
+    {
+     "author": "E. Giusti",
+     "title": "Analisi matematica 2",
+     "publisher": "Bollati Boringhieri"
+    },
+    {
+     "author": "C. D. Pagani, S. Salsa",
+     "title": "Analisi matematica 2",
+     "publisher": "Zanichelli"
+    }
+   ]
+  },
+  {
+   "id": "an2-moltiplicatori",
+   "group": 1,
+   "title": "Moltiplicatori di Lagrange",
+   "branch": "analisi-2",
+   "difficulty": 3,
+   "readingTime": 11,
+   "prerequisites": [
+    "Differenziabilità e gradiente in $\\R^n$",
+    "Teorema della funzione implicita (Dini)",
+    "Teorema di Weierstrass in $\\R^n$"
+   ],
+   "tags": [
+    "estremi vincolati",
+    "vincoli",
+    "gradiente",
+    "funzione implicita",
+    "ottimizzazione"
+   ],
+   "intro": "Molti problemi di ottimizzazione non chiedono di massimizzare una funzione su un aperto, ma su un insieme definito da equazioni: il rettangolo di area massima con perimetro assegnato, il punto di una superficie più vicino all'origine, la distribuzione di massima entropia a energia fissata. Annullare il gradiente non basta, perché un estremo sul vincolo in generale non è un punto critico della funzione. Il metodo dei moltiplicatori di Lagrange trasforma il problema vincolato in un sistema di equazioni: in un estremo vincolato regolare, il gradiente della funzione è combinazione lineare dei gradienti dei vincoli. Geometricamente, le superfici di livello della funzione sono tangenti all'insieme dei vincoli.",
+   "definition": "Siano $A\\subseteq\\R^n$ aperto, $1\\le m<n$ e $f,g_1,\\dots,g_m\\in C^1(A)$. Poniamo $g=(g_1,\\dots,g_m)\\colon A\\to\\R^m$ e consideriamo l'insieme vincolato\n\n$$M=\\{x\\in A:\\ g_1(x)=\\dots=g_m(x)=0\\}.$$\n\nUn punto $x_0\\in M$ è di **massimo locale vincolato** per $f$ se esiste un intorno $U$ di $x_0$ tale che $f(x)\\le f(x_0)$ per ogni $x\\in U\\cap M$ (analogamente per il minimo). Il punto $x_0\\in M$ è **regolare** per il vincolo se la matrice jacobiana $Dg(x_0)$, di tipo $m\\times n$, ha [[g:rango|rango]] $m$, cioè se i [[g:gradiente|gradienti]] $\\nabla g_1(x_0),\\dots,\\nabla g_m(x_0)$ sono linearmente indipendenti; per $m=1$ la condizione è $\\nabla g(x_0)\\ne0$.\n\nLa **lagrangiana** è la funzione $\\mathcal L(x,\\lambda)=f(x)-\\sum_{j=1}^m\\lambda_jg_j(x)$, definita su $A\\times\\R^m$; i numeri $\\lambda_j$ si chiamano moltiplicatori.",
+   "statement": "**Teorema dei moltiplicatori di Lagrange.** Siano $A\\subseteq\\R^n$ aperto, $1\\le m<n$, $f,g_1,\\dots,g_m\\in C^1(A)$ e $M$ come sopra. Sia $x_0\\in M$ un punto di estremo locale di $f$ ristretta a $M$, e supponiamo che $Dg(x_0)$ abbia rango $m$. Allora esistono, e sono unici, $\\lambda_1,\\dots,\\lambda_m\\in\\R$ tali che\n\n$$\\nabla f(x_0)=\\sum_{j=1}^m\\lambda_j\\,\\nabla g_j(x_0).$$\n\nEquivalentemente, $(x_0,\\lambda)$ è un [[g:punto-critico|punto critico]] della lagrangiana $\\mathcal L$. Nel caso di un solo vincolo ($m=1$) con $\\nabla g(x_0)\\ne0$ la tesi è $\\nabla f(x_0)=\\lambda\\nabla g(x_0)$.",
+   "explanation": "Il teorema fornisce una **condizione necessaria**: produce un sistema di $n+m$ equazioni ($\\nabla f=\\sum\\lambda_j\\nabla g_j$ e $g=0$) in $n+m$ incognite, le cui soluzioni sono i candidati. Per decidere quali siano davvero estremi servono altri argomenti: il teorema di Weierstrass se $M$ è compatto, condizioni del secondo ordine (hessiana della lagrangiana ristretta allo spazio tangente), oppure uno studio diretto.\n\nL'ipotesi di regolarità è essenziale (si veda il controesempio): i punti di $M$ in cui il rango di $Dg$ non è massimo vanno esaminati a parte, così come gli eventuali punti di estremo che non appartengono all'aperto $A$.\n\nL'idea chiave è geometrica. Nei punti regolari, per il teorema della funzione implicita, $M$ è localmente una superficie di dimensione $n-m$ di classe $C^1$, il cui spazio tangente in $x_0$ è\n\n$$T=\\ker Dg(x_0)=\\{v\\in\\R^n:\\ \\nabla g_j(x_0)\\cdot v=0\\ \\text{per ogni } j\\}.$$\n\nSe $x_0$ è un estremo su $M$, la derivata di $f$ lungo ogni curva in $M$ passante per $x_0$ si annulla, quindi $\\nabla f(x_0)$ è ortogonale a $T$. Per l'algebra lineare il complemento ortogonale di $\\ker Dg(x_0)$ è lo spazio generato dalle righe di $Dg(x_0)$, cioè dai gradienti $\\nabla g_j(x_0)$: da qui la combinazione lineare. L'unicità dei $\\lambda_j$ segue dall'indipendenza lineare dei gradienti dei vincoli.\n\nI moltiplicatori hanno un significato: sotto opportune ipotesi di regolarità, se il vincolo è $g=c$ e $V(c)$ è il valore ottimo, allora $\\partial V/\\partial c_j=\\lambda_j$. In economia $\\lambda$ è il «prezzo ombra» del vincolo.",
+   "proof": "Dimostriamo per esteso il caso di un solo vincolo ($m=1$); il caso generale si tratta allo stesso modo.\n\nPoiché $\\nabla g(x_0)\\ne0$, a meno di rinumerare le variabili possiamo supporre $\\partial_ng(x_0)\\ne0$. Scriviamo $x=(x',x_n)$ con $x'\\in\\R^{n-1}$ e $x_0=(x_0',x_{0,n})$. Per il teorema della funzione implicita esistono un intorno aperto $V$ di $x_0'$, un intorno $W$ di $x_{0,n}$ e una funzione $\\varphi\\in C^1(V)$ a valori in $W$ tali che $\\varphi(x_0')=x_{0,n}$ e\n\n$$M\\cap(V\\times W)=\\{(x',\\varphi(x')):\\ x'\\in V\\}.$$\n\nLa funzione $F(x')=f(x',\\varphi(x'))$ ha un estremo locale nel punto interno $x_0'$ dell'aperto $V$, quindi le sue derivate parziali si annullano in $x_0'$. Per la regola della catena, per $i=1,\\dots,n-1$:\n\n$$\\partial_if(x_0)+\\partial_nf(x_0)\\,\\partial_i\\varphi(x_0')=0.$$\n\nDerivando l'identità $g(x',\\varphi(x'))=0$ si ottiene invece\n\n$$\\partial_ig(x_0)+\\partial_ng(x_0)\\,\\partial_i\\varphi(x_0')=0.$$\n\nPoniamo $\\lambda=\\partial_nf(x_0)/\\partial_ng(x_0)$. Dalla seconda relazione $\\partial_i\\varphi(x_0')=-\\partial_ig(x_0)/\\partial_ng(x_0)$; sostituendo nella prima si trova $\\partial_if(x_0)=\\lambda\\,\\partial_ig(x_0)$ per $i<n$, mentre per $i=n$ l'uguaglianza vale per definizione di $\\lambda$. Quindi $\\nabla f(x_0)=\\lambda\\nabla g(x_0)$; $\\lambda$ è unico perché $\\nabla g(x_0)\\ne0$.\n\n**Caso generale (schema).** Se $Dg(x_0)$ ha rango $m$, un minore $m\\times m$ è invertibile e il teorema della funzione implicita esprime $m$ variabili come funzioni $C^1$ delle altre $n-m$. Ne segue che ogni $v\\in\\ker Dg(x_0)$ è il vettore velocità $\\gamma'(0)$ di una curva $C^1$ contenuta in $M$ con $\\gamma(0)=x_0$; da $(f\\circ\\gamma)'(0)=\\nabla f(x_0)\\cdot v=0$ si deduce $\\nabla f(x_0)\\in(\\ker Dg(x_0))^\\perp$, che è lo spazio generato dai $\\nabla g_j(x_0)$. I dettagli sono in Giusti, *Analisi matematica 2*, o in Apostol, *Mathematical Analysis*.",
+   "example": "Cerchiamo massimo e minimo di $f(x,y,z)=x+2y+2z$ sulla sfera $x^2+y^2+z^2=1$. Poniamo $g(x,y,z)=x^2+y^2+z^2-1$; si ha $\\nabla g=(2x,2y,2z)\\ne0$ su tutta la sfera, quindi ogni punto del vincolo è regolare.\n\nLe equazioni di Lagrange sono\n\n$$1=2\\lambda x,\\qquad 2=2\\lambda y,\\qquad 2=2\\lambda z,\\qquad x^2+y^2+z^2=1.$$\n\nDalla prima $\\lambda\\ne0$, e quindi $(x,y,z)=\\dfrac{1}{2\\lambda}(1,2,2)$. Sostituendo nel vincolo: $\\dfrac{9}{4\\lambda^2}=1$, cioè $\\lambda=\\pm\\tfrac32$. I candidati sono\n\n$$P_\\pm=\\pm\\tfrac13(1,2,2),\\qquad f(P_\\pm)=\\pm\\tfrac{1+4+4}{3}=\\pm3.$$\n\nLa sfera è compatta e $f$ è continua: per il teorema di Weierstrass massimo e minimo esistono e, essendo tutti i punti regolari, sono fra i candidati. Quindi il massimo è $3$, assunto in $P_+$, e il minimo è $-3$, assunto in $P_-$. Il risultato è coerente con la disuguaglianza di Cauchy–Schwarz: $|(1,2,2)\\cdot(x,y,z)|\\le\\lVert(1,2,2)\\rVert=3$ sulla sfera unitaria.",
+   "counterexample": "Siano $f(x,y)=x$ e $g(x,y)=y^2-x^3$. Il vincolo $M=\\{y^2=x^3\\}$ è una curva con una cuspide nell'origine ed è contenuto nel semipiano $x\\ge0$; quindi $f\\ge0$ su $M$ e $f(0,0)=0$: l'origine è il punto di minimo di $f$ su $M$.\n\nTuttavia $\\nabla f(0,0)=(1,0)$, mentre $\\nabla g(x,y)=(-3x^2,2y)$ si annulla nell'origine: non esiste alcun $\\lambda$ con $(1,0)=\\lambda(0,0)$. Il teorema non si applica perché il punto non è regolare. Anzi, applicando il metodo alla cieca il minimo sfugge: dal sistema $1=-3\\lambda x^2$, $0=2\\lambda y$, $y^2=x^3$ si ricava $\\lambda\\ne0$, quindi $y=0$, $x=0$ e infine $1=0$, assurdo.",
+   "geometric": "Nel caso $n=2$, $m=1$, si disegnino le curve di livello di $f$ e la curva vincolo $M$. Muovendosi lungo $M$, il valore di $f$ cresce o decresce finché $M$ attraversa trasversalmente le curve di livello; in un estremo vincolato la curva di livello $\\{f=f(x_0)\\}$ è tangente a $M$, cioè i due gradienti, entrambi normali alle rispettive curve, sono paralleli. In $\\R^3$ con un vincolo la superficie di livello di $f$ è tangente alla superficie $M$; con due vincoli $M$ è una curva e $\\nabla f(x_0)$ giace nel piano normale alla curva, generato da $\\nabla g_1(x_0)$ e $\\nabla g_2(x_0)$.",
+   "applications": "- **Algebra lineare.** Massimizzando $x^{\\mathsf T}Ax$ sulla sfera unitaria, con $A$ simmetrica, la condizione $2Ax=2\\lambda x$ mostra che i punti critici sono autovettori e che il massimo è il più grande autovalore: è una via al [[p:al-spettrale|teorema spettrale]].\n- **Statistica.** La stima di massima verosimiglianza per una distribuzione multinomiale massimizza $\\sum_i n_i\\log p_i$ col vincolo $\\sum_ip_i=1$ e dà $p_i=n_i/n$.\n- **Disuguaglianze.** La disuguaglianza fra media aritmetica e geometrica, Cauchy–Schwarz e Hölder si possono dimostrare come problemi di estremo vincolato.\n- **Economia e fisica.** Massimizzazione dell'utilità con vincolo di bilancio; in meccanica statistica, la massimizzazione dell'entropia a energia media fissata porta alla distribuzione di Boltzmann.\n- **Ottimizzazione.** Le condizioni di Karush–Kuhn–Tucker estendono il metodo ai vincoli di disuguaglianza.",
+   "connections": [
+    {
+     "pill": "an2-differenziabilita",
+     "note": "Il metodo richiede funzioni di classe $C^1$; la differenziabilità garantisce la regola della catena usata nella dimostrazione."
+    },
+    {
+     "pill": "al-spettrale",
+     "note": "Gli estremi della forma quadratica $x^{\\mathsf T}Ax$ sulla sfera unitaria sono autovettori: il quoziente di Rayleigh."
+    },
+    {
+     "pill": "st-max-verosimiglianza",
+     "note": "La verosimiglianza multinomiale si massimizza col vincolo $\\sum p_i=1$ tramite un moltiplicatore."
+    },
+    {
+     "pill": "ga-distanza-piano",
+     "note": "Minimizzando $\\lVert x-p\\rVert^2$ sul piano $a\\cdot x=d$ si ottiene $x-p=\\lambda a$: la proiezione ortogonale."
+    }
+   ],
+   "exercise": {
+    "question": "Determinare i punti dell'iperbole $xy=1$ di minima distanza dall'origine.",
+    "solution": "Minimizziamo $f(x,y)=x^2+y^2$ col vincolo $g(x,y)=xy-1=0$. Si ha $\\nabla g=(y,x)\\ne0$ su $M$ (l'origine non sta sull'iperbole), quindi tutti i punti sono regolari. Le equazioni di Lagrange sono $2x=\\lambda y$ e $2y=\\lambda x$. Moltiplicandole si ottiene $4xy=\\lambda^2xy$ e, poiché $xy=1$, $\\lambda^2=4$.\n\n- Se $\\lambda=2$: $x=y$ e $x^2=1$, quindi i punti $(1,1)$ e $(-1,-1)$, con $f=2$.\n- Se $\\lambda=-2$: $x=-y$ e $xy=-x^2=1$, impossibile.\n\nIl vincolo non è compatto, quindi l'esistenza del minimo va giustificata: per esempio $x^2+y^2\\ge2|xy|=2$ su $M$, con uguaglianza se e solo se $|x|=|y|$. Il minimo vale $2$ ed è assunto in $(1,1)$ e $(-1,-1)$, a distanza $\\sqrt2$ dall'origine."
+   },
+   "references": [
+    {
+     "author": "E. Giusti",
+     "title": "Analisi matematica 2",
+     "publisher": "Bollati Boringhieri"
+    },
+    {
+     "author": "T. M. Apostol",
+     "title": "Mathematical Analysis",
+     "publisher": "Addison-Wesley",
+     "year": 1974,
+     "edition": "2ª ed.",
+     "location": "Cap. 13"
+    },
+    {
+     "author": "C. D. Pagani, S. Salsa",
+     "title": "Analisi matematica 2",
+     "publisher": "Zanichelli"
+    }
+   ]
+  },
+  {
+   "id": "an3-fourier",
+   "group": 1,
+   "title": "Serie di Fourier e teorema di convergenza puntuale",
+   "branch": "analisi-3",
+   "difficulty": 3,
+   "readingTime": 13,
+   "prerequisites": [
+    "Integrale di Riemann su un intervallo",
+    "Serie di funzioni e convergenza uniforme",
+    "Formule trigonometriche e numeri complessi"
+   ],
+   "tags": [
+    "serie di Fourier",
+    "Dirichlet",
+    "nucleo di Dirichlet",
+    "Riemann-Lebesgue",
+    "fenomeno di Gibbs"
+   ],
+   "intro": "Studiando la propagazione del calore, Fourier propose di scrivere una funzione periodica come somma di seni e coseni. Capire in quale senso la serie rappresenti davvero la funzione ha impegnato l'analisi per oltre un secolo: esistono perfino funzioni continue la cui serie di Fourier diverge in un punto (du Bois-Reymond, 1873). Il teorema di Dirichlet fornisce una condizione semplice e facilmente verificabile: se la funzione è regolare a tratti, la serie converge in ogni punto, e converge alla media dei limiti destro e sinistro. Vicino ai salti, però, le somme parziali presentano un'oscillazione che non scompare mai: il fenomeno di Gibbs.",
+   "definition": "Sia $f\\colon\\R\\to\\R$ periodica di periodo $2\\pi$ e integrabile su $[-\\pi,\\pi]$. I **coefficienti di Fourier** di $f$ sono\n\n$$a_k=\\frac1\\pi\\int_{-\\pi}^{\\pi}f(x)\\cos(kx)\\,\\dd x\\ \\ (k\\ge0),\\qquad b_k=\\frac1\\pi\\int_{-\\pi}^{\\pi}f(x)\\sin(kx)\\,\\dd x\\ \\ (k\\ge1),$$\n\ne la [[g:serie-di-fourier|serie di Fourier]] di $f$ ha somme parziali\n\n$$S_Nf(x)=\\frac{a_0}{2}+\\sum_{k=1}^N\\big(a_k\\cos(kx)+b_k\\sin(kx)\\big)=\\sum_{k=-N}^{N}c_ke^{ikx},\\quad c_k=\\frac1{2\\pi}\\int_{-\\pi}^{\\pi}f(x)e^{-ikx}\\,\\dd x.$$\n\nLa funzione $f$ è **regolare a tratti** su $[-\\pi,\\pi]$ se esiste una partizione $-\\pi=x_0<x_1<\\dots<x_m=\\pi$ tale che, su ciascun intervallo aperto $(x_{j-1},x_j)$, $f$ è di classe $C^1$ e $f$ e $f'$ hanno limiti finiti negli estremi. In ogni punto esistono allora i limiti unilaterali $f(x^\\pm)=\\lim_{t\\to0^+}f(x\\pm t)$.",
+   "statement": "**Teorema di Dirichlet.** Sia $f\\colon\\R\\to\\R$ periodica di periodo $2\\pi$ e regolare a tratti su $[-\\pi,\\pi]$. Allora per ogni $x\\in\\R$ la serie di Fourier di $f$ converge e\n\n$$\\lim_{N\\to\\infty}S_Nf(x)=\\frac{f(x^+)+f(x^-)}{2}.$$\n\nIn particolare $S_Nf(x)\\to f(x)$ in ogni punto in cui $f$ è continua. Se inoltre $f$ è continua su tutto $\\R$, la convergenza è [[g:convergenza-uniforme|uniforme]] su $\\R$.",
+   "explanation": "**Le ipotesi.** La periodicità non è restrittiva: una funzione data su $[-\\pi,\\pi)$ si prolunga per periodicità. Attenzione però: se $f(-\\pi^+)\\ne f(\\pi^-)$, il prolungamento ha un salto in $\\pm\\pi$ e lì la serie converge alla media dei due valori. La regolarità a tratti garantisce che in ogni punto esistano i limiti unilaterali e che i rapporti incrementali unilaterali siano limitati; è esattamente ciò che la dimostrazione usa. La sola continuità non basta.\n\n**Le idee chiave.**\n\n1. La somma parziale è una convoluzione: $S_Nf(x)=\\int_{-\\pi}^{\\pi}f(x-t)\\,D_N(t)\\,\\dd t$, con il **nucleo di Dirichlet** $D_N(t)=\\dfrac{\\sin((N+\\frac12)t)}{2\\pi\\sin(t/2)}$.\n2. Il **lemma di Riemann–Lebesgue**: se $g$ è integrabile su $[a,b]$, allora $\\int_a^bg(t)\\sin(\\lambda t)\\,\\dd t\\to0$ per $\\lambda\\to+\\infty$. Le oscillazioni rapide si compensano.\n3. **Localizzazione**: il comportamento di $S_Nf(x)$ per $N\\to\\infty$ dipende solo dai valori di $f$ vicino a $x$.\n\nIl nucleo $D_N$ ha integrale $1$ ma non è positivo e $\\int|D_N|$ cresce come $\\log N$: è la ragione profonda per cui la sola continuità non garantisce la convergenza.\n\n**Il fenomeno di Gibbs.** In un punto di salto la convergenza non può essere uniforme, perché le somme parziali sono continue. Più precisamente, vicino al salto $S_Nf$ supera il valore limite di una quantità che tende a circa il $9\\%$ dell'ampiezza del salto: il picco si restringe e si avvicina al salto, ma non si abbassa.",
+   "proof": "**Schema di dimostrazione.** Dimostrazioni complete si trovano in Rudin, *Principles of Mathematical Analysis*, Cap. 8, e in Stein–Shakarchi, *Fourier Analysis*.\n\n1. **Forma integrale.** Sostituendo l'espressione dei $c_k$ e usando la periodicità,\n\n$$S_Nf(x)=\\int_{-\\pi}^{\\pi}f(x-t)D_N(t)\\,\\dd t,\\qquad D_N(t)=\\frac1{2\\pi}\\sum_{k=-N}^Ne^{ikt}=\\frac{\\sin((N+\\frac12)t)}{2\\pi\\sin(t/2)},$$\n\ndove l'ultima uguaglianza è la somma di una progressione geometrica. Il nucleo $D_N$ è pari e $\\int_{-\\pi}^{\\pi}D_N=1$ (sopravvive solo il termine $k=0$), quindi $\\int_0^\\pi D_N=\\frac12$.\n\n2. **Riduzione.** Sia $\\ell=\\frac12\\big(f(x^+)+f(x^-)\\big)$. Per la parità di $D_N$,\n\n$$S_Nf(x)-\\ell=\\frac1{2\\pi}\\int_0^\\pi g(t)\\,\\sin\\big((N+\\tfrac12)t\\big)\\,\\dd t,\\qquad g(t)=\\frac{f(x+t)-f(x^+)+f(x-t)-f(x^-)}{\\sin(t/2)}.$$\n\n3. **Limitatezza di $g$.** Per $t>0$ piccolo, il teorema di Lagrange applicato al prolungamento $C^1$ di $f$ su $[x,x+t]$ dà $\\big|f(x+t)-f(x^+)\\big|\\le Ct$, e analogamente a sinistra; poiché $t/\\sin(t/2)\\to2$, $g$ è limitata vicino a $0$. Lontano da $0$, $\\sin(t/2)$ è minorato da una costante positiva. Quindi $g$ è integrabile su $[0,\\pi]$.\n\n4. **Conclusione.** Per il lemma di Riemann–Lebesgue, l'integrale al punto 2 tende a $0$ per $N\\to\\infty$.\n\n5. **Convergenza uniforme.** Se $f$ è continua e regolare a tratti, integrando per parti i coefficienti di $f'$ sono $(kb_k,\\,-ka_k)$. La disuguaglianza di Bessel per $f'$ dà $\\sum k^2(a_k^2+b_k^2)<\\infty$ e, per Cauchy–Schwarz, $\\sum(|a_k|+|b_k|)<\\infty$. Il criterio di Weierstrass dà la convergenza uniforme, e il limite è $f$ per il punto 4.",
+   "example": "**L'onda quadra.** Sia $f(x)=\\operatorname{sign}(\\sin x)$: vale $1$ su $(0,\\pi)$, $-1$ su $(-\\pi,0)$ e $0$ nei multipli di $\\pi$. È dispari, quindi $a_k=0$ per ogni $k$, e\n\n$$b_k=\\frac2\\pi\\int_0^\\pi\\sin(kx)\\,\\dd x=\\frac{2\\,(1-(-1)^k)}{\\pi k}=\\begin{cases}\\dfrac{4}{\\pi k}&k\\text{ dispari},\\\\ 0&k\\text{ pari}.\\end{cases}$$\n\nLa serie di Fourier è quindi\n\n$$\\frac4\\pi\\sum_{k=1}^{\\infty}\\frac{\\sin((2k-1)x)}{2k-1}.$$\n\nLa funzione è regolare a tratti, e il teorema di Dirichlet si applica.\n\n- In $x=\\pi/2$, dove $f$ è continua e vale $1$: $1=\\frac4\\pi\\big(1-\\frac13+\\frac15-\\dots\\big)$, cioè $\\sum_{k\\ge0}\\frac{(-1)^k}{2k+1}=\\frac\\pi4$ (serie di Leibniz).\n- In $x=0$, punto di salto: la serie vale $0=\\frac{1+(-1)}{2}$, come previsto.\n\nNel grafico interattivo si vede che, aumentando il numero di armoniche, il primo massimo dopo il salto si sposta verso $0$ ma la sua altezza tende a $\\frac2\\pi\\int_0^\\pi\\frac{\\sin t}{t}\\,\\dd t\\approx1{,}179$: il salto vale $2$ e la sovraelongazione $0{,}179$ ne è circa il $9\\%$.",
+   "counterexample": "**Senza continuità, niente convergenza uniforme.** Per l'onda quadra le somme parziali sono continue e il limite puntuale è discontinuo: la convergenza non può essere uniforme. Quantitativamente, per il fenomeno di Gibbs, $\\sup_{0<x<\\pi}|S_Nf(x)-f(x)|$ non tende a $0$ ma a circa $0{,}179$.\n\n**La continuità da sola non basta.** L'ipotesi di regolarità a tratti non può essere sostituita dalla semplice continuità: esistono funzioni continue e $2\\pi$-periodiche la cui serie di Fourier diverge in un punto. Il primo esempio è di du Bois-Reymond; una costruzione esplicita si trova in Stein–Shakarchi, *Fourier Analysis*.",
+   "geometric": "Nello spazio delle funzioni a quadrato integrabile su $[-\\pi,\\pi]$, dotato del [[g:prodotto-scalare|prodotto scalare]] $\\langle f,g\\rangle=\\int_{-\\pi}^{\\pi}fg$, le funzioni $1,\\cos(kx),\\sin(kx)$ sono a due a due ortogonali. La somma parziale $S_Nf$ è la proiezione ortogonale di $f$ sul sottospazio dei polinomi trigonometrici di grado $\\le N$, cioè la migliore approssimazione di $f$ in media quadratica con tali polinomi. Ogni armonica è un modo di vibrazione: la successione dei coefficienti è lo «spettro» di $f$. Il grafico mostra le somme parziali dell'onda quadra al variare del numero di armoniche.",
+   "applications": "- **Equazioni alle derivate parziali.** Le equazioni del calore e delle onde su un intervallo si risolvono per separazione delle variabili, sviluppando il dato iniziale in serie di Fourier: è il problema da cui Fourier partì.\n- **Calcolo di serie numeriche.** Sviluppando funzioni elementari si ottengono somme come $\\sum1/k^2=\\pi^2/6$ (si veda l'esercizio).\n- **Segnali.** Analisi spettrale, filtri e compressione si basano sulla decomposizione in frequenze; la versione discreta si calcola con la [[p:mc-fft|trasformata di Fourier veloce]].\n- **Equazioni differenziali ordinarie** con forzante periodica: ogni armonica si tratta separatamente, come nelle [[p:ed-coefficienti-costanti|equazioni lineari a coefficienti costanti]].",
+   "connections": [
+    {
+     "pill": "mc-fft",
+     "note": "La FFT calcola in $O(N\\log N)$ operazioni i coefficienti della versione discreta della serie di Fourier."
+    },
+    {
+     "pill": "afu-riesz",
+     "note": "Nello spazio di Hilbert $L^2$ i coefficienti sono prodotti scalari con una base ortonormale; vale l'identità di Parseval."
+    },
+    {
+     "pill": "ed-coefficienti-costanti",
+     "note": "Le soluzioni periodiche di equazioni lineari con forzante periodica si ottengono armonica per armonica."
+    },
+    {
+     "label": "Teorema di Fejér",
+     "note": "Le medie aritmetiche delle somme parziali di una funzione continua periodica convergono uniformemente: il nucleo di Fejér, a differenza di quello di Dirichlet, è positivo."
+    }
+   ],
+   "exercise": {
+    "question": "Sia $f$ la funzione $2\\pi$-periodica che coincide con $x^2$ su $[-\\pi,\\pi]$. Calcolarne la serie di Fourier e dedurre che $\\displaystyle\\sum_{k=1}^\\infty\\frac1{k^2}=\\frac{\\pi^2}6$.",
+    "solution": "La funzione è pari, quindi $b_k=0$. Si ha $a_0=\\frac1\\pi\\int_{-\\pi}^{\\pi}x^2\\,\\dd x=\\frac{2\\pi^2}3$. Per $k\\ge1$, integrando due volte per parti,\n\n$$\\int_{-\\pi}^{\\pi}x^2\\cos(kx)\\,\\dd x=-\\frac2k\\int_{-\\pi}^{\\pi}x\\sin(kx)\\,\\dd x=-\\frac2k\\cdot\\Big(-\\frac{2\\pi(-1)^k}{k}\\Big)=\\frac{4\\pi(-1)^k}{k^2},$$\n\nquindi $a_k=\\dfrac{4(-1)^k}{k^2}$. Il prolungamento periodico è continuo (perché $f(-\\pi)=f(\\pi)$) e regolare a tratti; per il teorema di Dirichlet, per ogni $x\\in[-\\pi,\\pi]$,\n\n$$x^2=\\frac{\\pi^2}3+4\\sum_{k=1}^\\infty\\frac{(-1)^k\\cos(kx)}{k^2}.$$\n\nIn $x=\\pi$ si ha $\\cos(k\\pi)=(-1)^k$, dunque $\\pi^2=\\frac{\\pi^2}3+4\\sum_{k\\ge1}\\frac1{k^2}$, da cui $\\sum_{k\\ge1}\\frac1{k^2}=\\frac14\\cdot\\frac{2\\pi^2}3=\\frac{\\pi^2}6$."
+   },
+   "references": [
+    {
+     "author": "W. Rudin",
+     "title": "Principles of Mathematical Analysis",
+     "publisher": "McGraw-Hill",
+     "year": 1976,
+     "edition": "3ª ed.",
+     "location": "Cap. 8"
+    },
+    {
+     "author": "E. M. Stein, R. Shakarchi",
+     "title": "Fourier Analysis: An Introduction",
+     "publisher": "Princeton University Press",
+     "year": 2003
+    },
+    {
+     "author": "T. W. Körner",
+     "title": "Fourier Analysis",
+     "publisher": "Cambridge University Press",
+     "year": 1988
+    }
+   ],
+   "plot": {
+    "caption": "Somme parziali della serie di Fourier dell'onda quadra: vicino ai salti il picco non si abbassa (fenomeno di Gibbs)",
+    "x": [
+     -6.3,
+     6.3
+    ],
+    "y": [
+     -1.6,
+     1.6
+    ],
+    "param": {
+     "name": "N",
+     "label": "Numero di armoniche non nulle $N$",
+     "min": 1,
+     "max": 40,
+     "step": 1,
+     "value": 3
+    },
+    "functions": [
+     {
+      "expr": "sign(sin(x))",
+      "label": "onda quadra",
+      "muted": true
+     },
+     {
+      "expr": "1.179",
+      "label": "livello $1{,}179$",
+      "muted": true
+     },
+     {
+      "expr": "sum(1, N, k => 4/(PI*(2*k-1))*sin((2*k-1)*x))",
+      "label": "$S_{2N-1}f(x)$"
+     }
+    ],
+    "points": [
+     {
+      "x": "PI/(2*N)",
+      "y": "sum(1, N, k => 4/(PI*(2*k-1))*sin((2*k-1)*PI/(2*N)))",
+      "label": "primo massimo"
+     }
+    ]
+   }
+  },
+  {
+   "id": "an3-green",
+   "group": 1,
+   "title": "Teorema di Green nel piano",
+   "branch": "analisi-3",
+   "difficulty": 3,
+   "readingTime": 11,
+   "prerequisites": [
+    "Integrali doppi e formule di riduzione",
+    "Integrali curvilinei di forme differenziali",
+    "Teorema fondamentale del calcolo integrale"
+   ],
+   "tags": [
+    "Green",
+    "integrale curvilineo",
+    "forme differenziali",
+    "circolazione",
+    "area"
+   ],
+   "intro": "Il teorema fondamentale del calcolo dice che l'integrale di una derivata su un intervallo dipende solo dai valori agli estremi: $\\int_a^bF'=F(b)-F(a)$. Il teorema di Green è l'analogo nel piano: l'integrale doppio su un dominio di una opportuna combinazione di derivate parziali coincide con un integrale curvilineo lungo il bordo. È il prototipo dei teoremi della divergenza e di Stokes, collega il calcolo integrale in più variabili alla topologia del dominio e permette di calcolare un'area percorrendo soltanto il suo contorno, come fa uno strumento meccanico, il planimetro.",
+   "definition": "Siano $A\\subseteq\\R^2$ aperto e $P,Q\\colon A\\to\\R$ continue. La [[g:forma-differenziale|forma differenziale]] $\\omega=P\\,\\dd x+Q\\,\\dd y$ corrisponde al [[g:campo-vettoriale|campo vettoriale]] $F=(P,Q)$. Se $\\gamma\\colon[a,b]\\to A$, $\\gamma=(\\gamma_1,\\gamma_2)$, è una curva di classe $C^1$ a tratti, l'**integrale curvilineo** di $\\omega$ lungo $\\gamma$ è\n\n$$\\int_\\gamma\\omega=\\int_a^b\\Big[P(\\gamma(t))\\,\\gamma_1'(t)+Q(\\gamma(t))\\,\\gamma_2'(t)\\Big]\\,\\dd t.$$\n\nUn **dominio regolare** è un insieme $D\\subseteq\\R^2$ compatto, chiusura del suo interno, la cui frontiera $\\partial D$ è unione di un numero finito di curve chiuse semplici, disgiunte, di classe $C^1$ a tratti. Il bordo è **orientato positivamente** ($\\partial^+D$) se, percorrendolo, $D$ resta alla sinistra: il contorno esterno in senso antiorario, quelli degli eventuali «buchi» in senso orario.\n\nUn dominio è **normale rispetto all'asse $x$** se è della forma $\\{(x,y):\\ a\\le x\\le b,\\ \\alpha(x)\\le y\\le\\beta(x)\\}$ con $\\alpha\\le\\beta$ continue (analogamente rispetto all'asse $y$).",
+   "statement": "**Teorema di Green.** Sia $D\\subseteq\\R^2$ un dominio regolare con bordo orientato positivamente, e siano $P,Q$ di classe $C^1$ in un aperto $A$ contenente $D$. Allora\n\n$$\\iint_D\\Big(\\frac{\\partial Q}{\\partial x}-\\frac{\\partial P}{\\partial y}\\Big)\\,\\dd x\\,\\dd y=\\oint_{\\partial^+D}P\\,\\dd x+Q\\,\\dd y.$$\n\n**Corollario (formula dell'area).** Nelle stesse ipotesi su $D$,\n\n$$|D|=\\oint_{\\partial^+D}x\\,\\dd y=-\\oint_{\\partial^+D}y\\,\\dd x=\\frac12\\oint_{\\partial^+D}\\big(x\\,\\dd y-y\\,\\dd x\\big).$$",
+   "explanation": "Le ipotesi hanno ruoli distinti.\n\n- **Regolarità di $P$ e $Q$ su tutto $D$.** Le derivate parziali devono esistere ed essere continue in ogni punto di $D$, interno compreso: un solo punto singolare all'interno può far fallire la formula (controesempio).\n- **Bordo $C^1$ a tratti e orientato.** Serve a dare senso all'integrale curvilineo; cambiando orientazione l'integrale cambia segno. Nei domini con buchi il bordo comprende anche i contorni interni, percorsi in senso orario.\n\nLa quantità $\\partial_xQ-\\partial_yP$ è il **rotore scalare** del campo $(P,Q)$. Se è identicamente nulla (forma chiusa), il teorema dà $\\oint_{\\partial^+D}\\omega=0$ per ogni dominio regolare contenuto in $A$: è uno degli ingredienti per dimostrare che in un aperto semplicemente connesso le forme chiuse sono esatte. Quando $A$ ha dei buchi, invece, il teorema applicato a una corona circolare mostra che l'integrale di una forma chiusa lungo una curva che gira attorno al buco non dipende dalla curva, ma può essere diverso da zero: l'integrale «vede» la topologia di $A$ (si collega all'[[g:omotopia|omotopia]] fra curve).\n\nIl caso dei domini normali è un'applicazione diretta delle formule di riduzione e del teorema fondamentale del calcolo. Per un dominio generale lo si decompone in pezzi normali: gli integrali sui tagli interni compaiono due volte con orientazioni opposte e si cancellano. Solo i contributi del bordo vero sopravvivono, proprio come in una somma telescopica.\n\nScambiando i ruoli delle componenti si ottiene la forma «di flusso»: se $n$ è la normale esterna e $s$ l'ascissa curvilinea, $\\oint_{\\partial D}F\\cdot n\\,\\dd s=\\iint_D(\\partial_xP+\\partial_yQ)$, cioè il teorema della divergenza nel piano.",
+   "proof": "**Schema di dimostrazione.** Dimostriamo per intero il caso in cui $D$ è normale rispetto a entrambi gli assi, con funzioni di bordo di classe $C^1$ a tratti; il caso generale si ottiene per decomposizione (Pagani–Salsa, *Analisi matematica 2*; Apostol, *Calculus*, vol. II).\n\n**Passo 1: $-\\iint_D\\partial_yP=\\oint_{\\partial^+D}P\\,\\dd x$.** Sia $D=\\{a\\le x\\le b,\\ \\alpha(x)\\le y\\le\\beta(x)\\}$. Per la formula di riduzione e il teorema fondamentale del calcolo in $y$:\n\n$$\\iint_D\\partial_yP\\,\\dd x\\,\\dd y=\\int_a^b\\big[P(x,\\beta(x))-P(x,\\alpha(x))\\big]\\,\\dd x.$$\n\nIl bordo positivo è formato da: il grafico inferiore $t\\mapsto(t,\\alpha(t))$, $t$ da $a$ a $b$; il segmento verticale $x=b$ percorso verso l'alto; il grafico superiore percorso da $b$ ad $a$; il segmento verticale $x=a$ percorso verso il basso (i segmenti possono ridursi a un punto). Sui segmenti verticali $\\dd x=0$, quindi danno contributo nullo. Si ottiene\n\n$$\\oint_{\\partial^+D}P\\,\\dd x=\\int_a^bP(t,\\alpha(t))\\,\\dd t-\\int_a^bP(t,\\beta(t))\\,\\dd t=-\\iint_D\\partial_yP\\,\\dd x\\,\\dd y.$$\n\n**Passo 2: $\\iint_D\\partial_xQ=\\oint_{\\partial^+D}Q\\,\\dd y$.** Si scrive $D=\\{c\\le y\\le d,\\ \\varphi(y)\\le x\\le\\psi(y)\\}$ e si ragiona allo stesso modo: $\\iint_D\\partial_xQ=\\int_c^d\\big[Q(\\psi(y),y)-Q(\\varphi(y),y)\\big]\\,\\dd y$; nel bordo positivo il grafico destro $x=\\psi(y)$ è percorso verso l'alto, quello sinistro verso il basso, e i tratti orizzontali hanno $\\dd y=0$.\n\nSommando i due passi si ottiene la formula di Green.\n\n**Passo 3: decomposizione.** Se $D=D_1\\cup\\dots\\cup D_k$ con i $D_i$ normali rispetto a entrambi gli assi e a due a due con interni disgiunti, si somma la formula sui singoli $D_i$: gli integrali doppi si sommano, mentre i tratti di bordo comuni a due pezzi sono percorsi in versi opposti e si cancellano.\n\n**Area.** Con $P=0$, $Q=x$ (oppure $P=-y$, $Q=0$) si ha $\\partial_xQ-\\partial_yP=1$; la media delle due formule dà la terza.",
+   "example": "**Area dell'ellisse.** Sia $D=\\{x^2/a^2+y^2/b^2\\le1\\}$, con bordo parametrizzato in senso antiorario da $\\gamma(t)=(a\\cos t,\\,b\\sin t)$, $t\\in[0,2\\pi]$. Per la formula dell'area\n\n$$|D|=\\frac12\\int_0^{2\\pi}\\big(a\\cos t\\cdot b\\cos t-b\\sin t\\cdot(-a\\sin t)\\big)\\,\\dd t=\\frac12\\int_0^{2\\pi}ab\\,\\dd t=\\pi ab.$$\n\n**Una verifica diretta.** Siano $P=x^2-y$ e $Q=x+y^2$, e $D$ il disco unitario. Si ha $\\partial_xQ-\\partial_yP=1-(-1)=2$, quindi il primo membro vale $2\\pi$. Lungo $\\gamma(t)=(\\cos t,\\sin t)$:\n\n$$P\\,\\dd x+Q\\,\\dd y=\\big[(\\cos^2t-\\sin t)(-\\sin t)+(\\cos t+\\sin^2t)\\cos t\\big]\\,\\dd t=\\big[1-\\cos^2t\\sin t+\\sin^2t\\cos t\\big]\\,\\dd t.$$\n\nGli ultimi due termini hanno integrale nullo su $[0,2\\pi]$, quindi anche il secondo membro vale $2\\pi$.",
+   "counterexample": "Sia $\\omega=\\dfrac{-y\\,\\dd x+x\\,\\dd y}{x^2+y^2}$ su $A=\\R^2\\setminus\\{(0,0)\\}$. Con $P=\\dfrac{-y}{x^2+y^2}$ e $Q=\\dfrac{x}{x^2+y^2}$ si calcola\n\n$$\\partial_xQ=\\frac{y^2-x^2}{(x^2+y^2)^2}=\\partial_yP,$$\n\nquindi la forma è chiusa e l'integrando del primo membro è nullo. Lungo la circonferenza unitaria, invece, $\\oint\\omega=\\int_0^{2\\pi}(\\sin^2t+\\cos^2t)\\,\\dd t=2\\pi\\ne0$. Il teorema non si applica al disco unitario perché $P$ e $Q$ non sono definite, né tanto meno $C^1$, nell'origine. Applicato alla corona $\\{r\\le|(x,y)|\\le1\\}$, dove le ipotesi valgono, mostra che l'integrale vale $2\\pi$ su ogni circonferenza centrata nell'origine: $\\omega$ è chiusa ma non esatta in $A$.",
+   "geometric": "Il rotore scalare $\\partial_xQ-\\partial_yP$ misura la circolazione infinitesima del campo: lungo una piccola circonferenza di raggio $r$ centrata in $p$, la circolazione è circa $\\pi r^2\\,(\\partial_xQ-\\partial_yP)(p)$. Il teorema di Green dice che la circolazione totale lungo il bordo è la somma delle circolazioni microscopiche: suddividendo $D$ in tante piccole celle, i contributi dei lati interni si cancellano a coppie e resta solo il bordo. Nel controesempio, la forma $\\omega$ coincide localmente con il differenziale dell'angolo polare $\\theta$: il suo integrale conta i giri della curva attorno all'origine, moltiplicati per $2\\pi$.",
+   "applications": "- **Aree.** La formula dell'area è alla base del planimetro e della formula di Gauss per l'area di un poligono (detta anche «del laccio»): se i vertici $(x_1,y_1),\\dots,(x_n,y_n)$ sono elencati in senso antiorario e si pone $(x_{n+1},y_{n+1})=(x_1,y_1)$, l'area è $\\frac12\\sum_{i=1}^n(x_iy_{i+1}-x_{i+1}y_i)$.\n- **Analisi complessa.** Combinato con le [[p:acx-cauchy-riemann|equazioni di Cauchy–Riemann]], fornisce il teorema integrale di Cauchy per funzioni olomorfe di classe $C^1$, punto di partenza del [[p:acx-residui|teorema dei residui]].\n- **Fisica.** Circolazione e vorticità di un fluido piano, flusso attraverso una curva, lavoro di un campo di forze lungo un percorso chiuso.\n- **Topologia.** L'integrale della forma $\\omega$ del controesempio definisce l'indice di avvolgimento di una curva chiusa attorno a un punto.",
+   "connections": [
+    {
+     "pill": "acx-cauchy-riemann",
+     "note": "Green e le equazioni di Cauchy–Riemann danno il teorema integrale di Cauchy per funzioni olomorfe di classe $C^1$."
+    },
+    {
+     "pill": "top-pi1-cerchio",
+     "note": "La forma chiusa non esatta $\\omega$ conta i giri attorno all'origine: è legata all'isomorfismo $\\pi_1(S^1)\\cong\\Z$."
+    },
+    {
+     "pill": "acx-residui",
+     "note": "L'indice di avvolgimento, che pesa i residui, è l'integrale di $\\dd z/(z-a)$, analogo complesso della forma $\\omega$."
+    },
+    {
+     "label": "Teorema di Stokes",
+     "note": "Green è il caso piano della formula generale $\\int_M\\dd\\omega=\\int_{\\partial M}\\omega$ per forme differenziali su varietà con bordo."
+    }
+   ],
+   "exercise": {
+    "question": "Calcolare l'area della regione racchiusa da un arco di cicloide $\\gamma(t)=(t-\\sin t,\\,1-\\cos t)$, $t\\in[0,2\\pi]$, e dal segmento $[0,2\\pi]$ dell'asse $x$.",
+    "solution": "Usiamo $|D|=-\\oint_{\\partial^+D}y\\,\\dd x$. Il bordo positivo è formato dal segmento da $(0,0)$ a $(2\\pi,0)$, su cui $y=0$ e il contributo è nullo, e dall'arco di cicloide percorso da $t=2\\pi$ a $t=0$ (in senso antiorario la regione resta a sinistra). Quindi\n\n$$|D|=-\\int_{2\\pi}^{0}(1-\\cos t)(1-\\cos t)\\,\\dd t=\\int_0^{2\\pi}(1-\\cos t)^2\\,\\dd t.$$\n\nSviluppando, $(1-\\cos t)^2=1-2\\cos t+\\cos^2t$, e su $[0,2\\pi]$ gli integrali dei tre termini valgono $2\\pi$, $0$ e $\\pi$. L'area è $3\\pi$, cioè tre volte l'area del cerchio generatore di raggio $1$."
+   },
+   "references": [
+    {
+     "author": "C. D. Pagani, S. Salsa",
+     "title": "Analisi matematica 2",
+     "publisher": "Zanichelli"
+    },
+    {
+     "author": "T. M. Apostol",
+     "title": "Calculus, Volume II",
+     "publisher": "Wiley",
+     "year": 1969,
+     "edition": "2ª ed.",
+     "location": "Cap. 11"
+    },
+    {
+     "author": "W. Rudin",
+     "title": "Principles of Mathematical Analysis",
+     "publisher": "McGraw-Hill",
+     "year": 1976,
+     "edition": "3ª ed.",
+     "location": "Cap. 10"
+    }
+   ]
+  }
+ ]
+}

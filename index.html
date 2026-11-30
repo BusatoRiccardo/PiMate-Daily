@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="it" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PiMate Daily</title>
+  <meta name="description" content="Una pillola di matematica universitaria al giorno: definizioni, teoremi, dimostrazioni ed esempi, con formule in LaTeX.">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark light">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="PiMate">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Applica tema e dimensione del testo prima del primo disegno, per evitare lampi.
+    (function () {
+      try {
+        var s = JSON.parse(localStorage.getItem('pimate.daily.v1') || '{}').settings || {};
+        if (s.theme === 'light' || s.theme === 'auto' || s.theme === 'dark') document.documentElement.setAttribute('data-theme', s.theme);
+        if (typeof s.textScale === 'number') document.documentElement.style.setProperty('--text-scale', String(s.textScale));
+      } catch (e) { /* storage non disponibile */ }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#view">Vai al contenuto</a>
+
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-left"></div>
+      <div class="nav-title" aria-hidden="true"></div>
+      <div class="nav-right"></div>
+    </div>
+  </header>
+
+  <main id="view" class="view" tabindex="-1">
+    <div class="boot" aria-live="polite">
+      <span class="boot-pi serif" aria-hidden="true">π</span>
+      <span>Caricamento della pillola di oggi…</span>
+    </div>
+    <noscript><p class="noscript">PiMate Daily richiede JavaScript attivo.</p></noscript>
+  </main>
+
+  <nav class="tabbar" id="tabbar" aria-label="Sezioni principali"></nav>
+
+  <button type="button" id="focus-exit" class="focus-exit" hidden aria-label="Esci dalla modalità lettura">Esci dalla lettura</button>
+  <div id="sheet-root"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="vendor/katex/katex.min.js" defer></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
